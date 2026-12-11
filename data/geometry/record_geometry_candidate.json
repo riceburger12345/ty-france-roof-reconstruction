@@ -1,0 +1,256 @@
+{
+  "status": "candidate_geometry_pending_registration_and_contact_review",
+  "units": "feet",
+  "field_elevation_drawing_ft": 601.0,
+  "world_axes": {
+    "origin": "back tip of home plate",
+    "x": "right field",
+    "y": "center field",
+    "z": "up"
+  },
+  "plan_registration": {
+    "home_pdf_point": [
+      1441.91,
+      928.35
+    ],
+    "pdf_points_per_foot": 2.25,
+    "scale_basis": "S207 printed 1/32 inch = 1 foot; checked against dimensioned plan",
+    "xy_conversion": "(pdf_xy - home_pdf_xy) * [-1,+1] / 2.25"
+  },
+  "source_hashes": {
+    "structural_core/s207.pdf": "f2113d33a62024bc93ec9f74989ffa6c7c034a445b2052b105e37f3995f69931",
+    "structural_core/s603b.pdf": "880061b0755c5753125dcda500f911e8804f5cb22f2e737b2ae272cc3ab06d8d",
+    "structural_core/s604b.pdf": "919122478d4e115090f922104c3acc3d27f746763146762aa8fc70c8ad842d3a",
+    "structural_core/s682.pdf": "d0ac8fbab4110b85e4ec590ee0f8f3b409d4e92339eb7652a84f32e2df3453ea",
+    "architectural_plt/A3-12-Layout1.PLT": "f774cb3cad555f8a7b2fc4d7e9ada28cf8927cdb240587530bcb6f2855ffb991",
+    "architectural_plt/A3-15-Layout1.PLT": "e0cff7f5abc319436d602223ec548f359791f396dc92bc245fb467f9cf4d53b9"
+  },
+  "profiles": {
+    "2BL": {
+      "sheet": "s602b.pdf",
+      "bearing": [
+        1604.98,
+        1802.55
+      ],
+      "angle": 83.2811653864,
+      "baseline": 773.6666666666666,
+      "lengths": [
+        88.8203125,
+        80.40885416666667,
+        82.0703125,
+        81.97916666666667,
+        80.16015625,
+        80.12369791666667
+      ],
+      "rises": [
+        3.3541666666666665,
+        6.139322916666667,
+        8.475260416666666,
+        9.684895833333334,
+        8.828125,
+        5.486979166666667
+      ]
+    },
+    "3BL": {
+      "sheet": "s603b.pdf",
+      "bearing": [
+        1912.82,
+        1702.49
+      ],
+      "angle": 69.8503591235,
+      "baseline": 756.6666666666666,
+      "lengths": [
+        86.83854166666667,
+        78.24479166666667,
+        79.88802083333333,
+        79.74348958333333,
+        78.44270833333333,
+        77.78515625
+      ],
+      "rises": [
+        3.1888020833333335,
+        6.0390625,
+        8.295572916666666,
+        9.345052083333334,
+        8.311197916666666,
+        4.934895833333333
+      ]
+    },
+    "4BL": {
+      "sheet": "s604b.pdf",
+      "bearing": [
+        2181.9,
+        1544.6
+      ],
+      "angle": 56.4313103262,
+      "baseline": 740.0,
+      "lengths": [
+        87.84765625,
+        75.74348958333333,
+        75.79557291666667,
+        75.81380208333333,
+        75.79557291666667,
+        75.74348958333333
+      ],
+      "rises": [
+        4.895833333333333,
+        8.161458333333334,
+        9.795572916666666,
+        9.795572916666666,
+        8.161458333333334,
+        4.895833333333333
+      ]
+    }
+  },
+  "nodes": {
+    "2BL": [
+      [
+        -62.083826639617286,
+        300.3230171410913,
+        176.0208333333333
+      ],
+      [
+        -52.67621489606245,
+        220.46639143176898,
+        178.8059895833333
+      ],
+      [
+        -43.07421715994394,
+        138.95971788092882,
+        181.1419270833333
+      ],
+      [
+        -33.48288323219492,
+        57.54356419600259,
+        182.35156249999997
+      ],
+      [
+        -24.1043684514768,
+        -22.066071593468678,
+        181.49479166666663
+      ],
+      [
+        -14.730119194106472,
+        -101.6394994365744,
+        178.1536458333333
+      ]
+    ],
+    "3BL": [
+      [
+        -179.37978354933384,
+        262.5385332838922,
+        158.85546874999997
+      ],
+      [
+        -152.42655027367718,
+        189.08262379426634,
+        161.70572916666663
+      ],
+      [
+        -124.90726859900103,
+        114.08405708278221,
+        163.9622395833333
+      ],
+      [
+        -97.43777406560157,
+        39.22117575293538,
+        165.01171874999997
+      ],
+      [
+        -70.41636380369218,
+        -34.42053714217576,
+        163.9778645833333
+      ],
+      [
+        -43.62146260795143,
+        -107.44494267037845,
+        160.60156249999997
+      ]
+    ],
+    "4BL": [
+      [
+        -280.3102862935605,
+        200.69215488694667,
+        143.89583333333334
+      ],
+      [
+        -238.42896129326306,
+        137.5808973295189,
+        147.16145833333334
+      ],
+      [
+        -196.51883752725738,
+        74.42624271337979,
+        148.79557291666666
+      ],
+      [
+        -154.59863419325384,
+        11.256399126691747,
+        148.79557291666666
+      ],
+      [
+        -112.68851042724819,
+        -51.898255489447365,
+        147.16145833333334
+      ],
+      [
+        -70.8071854269507,
+        -115.00951304687516,
+        143.89583333333334
+      ]
+    ]
+  },
+  "new_structural_annotations": {
+    "frame": 368,
+    "native_image_size": [
+      1920,
+      1080
+    ],
+    "feature": "visible saddle assembly center, not ball",
+    "pixels": [
+      [
+        956.0,
+        80.0
+      ],
+      [
+        1150.0,
+        473.0
+      ],
+      [
+        1277.0,
+        730.0
+      ],
+      [
+        104.0,
+        294.0
+      ],
+      [
+        317.0,
+        638.0
+      ],
+      [
+        463.0,
+        874.0
+      ]
+    ],
+    "node_order": [
+      "3BL_H3",
+      "3BL_H2",
+      "3BL_H1",
+      "4BL_H3",
+      "4BL_H2",
+      "4BL_H1"
+    ],
+    "nominal_error_scale_px": 5,
+    "error_scale_is_assumption": true
+  },
+  "contact_geometry_caveats": [
+    "Single elevation profile interpreted as cable-group center; member-specific confirmation remains required.",
+    "S682 saddle arrangement has 3-foot separation in both directions.",
+    "4-inch cable diameter is nominal Arup information, not a member-specific measured diameter.",
+    "Straight segments between hanger stations; source does not establish loaded subspan sag.",
+    "Plan-bearing locations digitized from source vectors; not survey coordinates."
+  ],
+  "candidate_member": "Panel 3L / truss 3BL lower four-cable tie, between H2 and H3 counted from outfield bearing",
+  "candidate_strand": "upper center-field-side, pending replay registration"
+}

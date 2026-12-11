@@ -1,0 +1,1735 @@
+{
+  "title": "Ty France: no-roof trajectory reconstruction",
+  "version": "1.0.0-public",
+  "scientific_source_date": "2026-11-07",
+  "public_preparation_date": "2026-11-11",
+  "author": "Evan Su",
+  "pages": [
+    {
+      "title": "Ty France roof reconstruction",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "Public technical report • Version 1.0.0"
+        },
+        {
+          "type": "p",
+          "text": "<b>Evan Su</b><br/>Independent research by a UC Santa Barbara student. This personal study is not sponsored, reviewed or endorsed by the university."
+        },
+        {
+          "type": "box",
+          "text": "<b>Conditional nominal-geometry finding:</b><br/>351.3 ft median no-roof ground range; 333.6–367.6 ft central 90% interval; 25.2% joint fair-wall clearance.<br/><br/><b>Excluded uncertainty:</b> the installed/loaded positions of the struck 3BL cable and the 3BL/4BL camera anchors are not established or bounded. The result does not incorporate a probability distribution over that unresolved geometry."
+        },
+        {
+          "type": "p",
+          "text": "This report brings together the drawing-based reconstruction, its conditional uncertainty, numerical validation, structural-source findings and completed geometry-sensitivity analysis. It does not turn hypothetical perturbations into deformation bounds or a combined event posterior."
+        },
+        {
+          "type": "sub",
+          "text": "Public-edition scope"
+        },
+        {
+          "type": "p",
+          "text": "Scientific content follows the completed 7 November 2026 technical synthesis. Two broadcast-containing illustrations are omitted; author/event provenance, public-file navigation and tested reproduction instructions are added. The original private report and research checkpoints remain unchanged. Editorial changes are listed in docs/public_edition_changes.md."
+        },
+        {
+          "type": "p",
+          "text": "The event identity and official MLB source links are documented in docs/event_provenance.md. Raw video, archival drawings, the full lifting paper and private correspondence are not embedded here. This limits independent visual source review from the repository alone; it does not change the saved observations or numerical findings."
+        },
+        {
+          "type": "sub",
+          "text": "Reading guide"
+        },
+        {
+          "type": "p",
+          "text": "Start with the following principal-result page and definitions. Sections 2–8 explain evidence and inference; 9–11 report results and validation; 12–15 review structural limitations; 16–19 report hypothetical sensitivity; 20–24 reconcile provenance, reproduction and source references."
+        },
+        {
+          "type": "p",
+          "text": "Licensing update: 15 November 2026 (Pacific date). Copyright (c) 2026 Evan Su. Original report prose, documentation and figures are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/. Original derived-data contributions are covered only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material is claimed. Third-party notices, including font terms, remain applicable. Original code is separately licensed under MIT. Full texts and file scopes: LICENSES/, LICENSE_SCOPE.md and LICENSE_MAP.json."
+        },
+        {
+          "type": "p",
+          "text": "Repository: <link href=\"https://github.com/riceburger12345/ty-france-roof-reconstruction\" color=\"#007c83\">github.com/riceburger12345/ty-france-roof-reconstruction</link><br/>Repository-address preparation: 10 December 2026 (Pacific date). No actual release date is assigned in this preparation."
+        }
+      ]
+    },
+    {
+      "title": "Ty France: no-roof trajectory reconstruction",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "Technical synthesis, scientific Version 1 • Public edition • Original synthesis: 7 November 2026"
+        },
+        {
+          "type": "box",
+          "text": "<b>Principal result, conditional on the nominal drawing geometry:</b><br/>351.3 ft median no-roof range; 333.6–367.6 ft central 90% interval; 25.2% joint fair-wall-clearance probability.<br/><br/><b>Limitation beside the result:</b> the installed, normally supported geometry of the struck 3BL cable and the relevant 3BL/4BL camera anchors is not established or bounded by the reviewed records. That uncertainty is excluded from these numbers. This is a completed conditional reconstruction, not a certified unconditional probability for the actual event."
+        },
+        {
+          "type": "p",
+          "text": "The preserved video supports a strike on the lower four-cable tie of Panel 3L, truss 3BL, between the second and third hanger stations counted from the outfield bearing, on the upper visible strand. The record drawings make a defensible nominal metric reconstruction possible. They do not, by themselves, identify how its reference profile maps into the installed, loaded cable positions. [E1, G1–G4, M1]"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Reconstruction",
+            "Median / central 90%",
+            "Fair-wall clearance"
+          ],
+          "rows": [
+            [
+              "Preserved no-camera comparison",
+              "313.1 / 278.3–343.8 ft",
+              "0.40%"
+            ],
+            [
+              "Nominal drawing geometry + cameras",
+              "351.3 / 333.6–367.6 ft",
+              "25.24%"
+            ]
+          ],
+          "widths": [
+            190,
+            185,
+            135
+          ],
+          "small": false,
+          "compact": false
+        },
+        {
+          "type": "p",
+          "text": "Under the adopted model, camera/drawing evidence moves the median by <b>+38.2 ft</b> and reduces the interval width by <b>48.1%</b>. This is a material conditional effect. It is not evidence that the actual installed geometry is known to the precision implied by the interval. The probability estimates clearance of a modeled fair boundary, not every condition needed for an official home-run ruling. [N1]"
+        },
+        {
+          "type": "p",
+          "text": "Completed sensitivity work shows relatively little effect from a common vertical reference shift, but greater sensitivity to differential panel geometry, horizontal position and inter-hanger shape. Those tests are hypothetical scenarios. They are neither measured deformations nor probability distributions and are not combined into a final event posterior. [S1]"
+        },
+        {
+          "type": "p",
+          "text": "The final consistency audit reconciled saved outputs, definitions, source revisions and numerical diagnostics. It found no material numerical error requiring a new model run. Original evidence and all earlier checkpoints remain unchanged. This report is complete on the evidence available; a later engineering response would support a separately documented revision, not delay this report."
+        }
+      ]
+    },
+    {
+      "title": "1. Quantities, units and reference states",
+      "blocks": [
+        {
+          "type": "sub",
+          "text": "No-roof distance"
+        },
+        {
+          "type": "p",
+          "text": "The counterfactual keeps the inferred launch state, constant-spin aerodynamic model and environmental realization, then removes the roof collision. It continues the unimpeded trajectory to the first modeled ground-plane crossing, z = 0. Distance is <b>D = √(x² + y²)</b> at that crossing, measured from the back tip of home plate. It is a horizontal radius, not three-dimensional path length, distance to the wall, distance lost in the collision or the observed post-impact landing distance. The central 90% interval is the 5th–95th percentile interval conditional on the stated model and nominal geometry. [M2, N1]"
+        },
+        {
+          "type": "sub",
+          "text": "Joint fair-wall clearance"
+        },
+        {
+          "type": "p",
+          "text": "For each no-roof trajectory, the code finds the first outward crossing of the traced wall polyline before ground contact. It requires the crossing bearing to be between −45° and +45° and the ball’s bottom to exceed the wall top. Thus P(clear and fair) is reported, not P(clear | fair). Fairness is evaluated at the wall crossing, not at the landing point. The saved fair-landing fraction is separately 44.11%; it is not the reported 25.24% clearance probability."
+        },
+        {
+          "type": "p",
+          "text": "The wall trace comes from broadcast-plan sheet BC1.01. Its inherited uncertainty uses o ∼ Uniform(−3, +3) ft and h ∼ Uniform(7, 9) ft. Precisely, the code scales each plan coordinate by <b>1 + o/360</b>; “±3 ft radial offset” is shorthand for a common scale referenced to 360 ft, not a constant three-foot normal offset at every wall segment. The ball radius is 0.0366 m = 0.12008 ft. At a fair crossing height z, integrating over h gives clamp((z − r − 7)/2, 0, 1). The remaining offset integral uses 81-point Gauss–Legendre quadrature. [M3]"
+        },
+        {
+          "type": "p",
+          "text": "This is a geometric probability for the inherited trace and wall model. The trace is not a current as-built survey; the calculation does not resolve railings, foul-pole contact, local wall-height changes or all rules questions. The District’s historical field dimensions are not substituted for event-time measurements. No single fence-distance threshold is used."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Convention",
+            "Value / meaning"
+          ],
+          "rows": [
+            [
+              "World frame",
+              "x toward right field, y toward center field, z upward; origin at home plate"
+            ],
+            [
+              "Drawing elevation",
+              "Local height = drawing EL − FIELD EL 601.0 ft; no geodetic datum is claimed"
+            ],
+            [
+              "Unit conversion",
+              "1 ft = 0.3048 m; 1 mph = 0.44704 m/s; 1 kip = 1,000 lbf"
+            ],
+            [
+              "Image coordinates",
+              "Native event images 1920 × 1080; some calibration parameters use 960 × 540 analysis coordinates"
+            ],
+            [
+              "Reference state",
+              "Nominal dimensioned roof profile; not demonstrated installed full-dead-load or event-state geometry"
+            ]
+          ],
+          "widths": [
+            125,
+            385
+          ],
+          "small": false,
+          "compact": false
+        }
+      ]
+    },
+    {
+      "title": "2. Evidence retained and used",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Evidence",
+            "Use and protection"
+          ],
+          "rows": [
+            [
+              "Original replay",
+              "1,734 decoded frames; SHA-256 b97ba6912471482807304bfe6aafb5b65becacf49a989345f23d70f3e0ce7715. Original video remains separate and unchanged."
+            ],
+            [
+              "Impact bracket",
+              "Frame 1245–1246 retained; 1246 is the first impact/deflection transition. It is not a real-time clock reading."
+            ],
+            [
+              "Original click audit",
+              "80 raw rows; 65 unique pre-impact clicked frames; 44 candidate pre-impact exposures. The dense nine marked frames reduce to three candidate exposures under the tested duplicate thresholds."
+            ],
+            [
+              "Selected flight likelihood",
+              "11 accepted first-view marks and 37 replay candidate exposures at frames 959–1245. Seven earlier replay candidates lie outside the motion-registration chain and are excluded."
+            ],
+            [
+              "Protected annotations",
+              "timing_marks.json, camera_landmarks.json, first_view_ball.csv, original replay clicks, background matches and manual registration anchors remain unchanged."
+            ],
+            [
+              "Static structural evidence",
+              "Six saved saddle-assembly observations in frame 368: H3, H2, H1 on each of 3BL and 4BL. Four accepted replay cable traces constrain the final-view projection."
+            ]
+          ],
+          "widths": [
+            128,
+            382
+          ],
+          "small": true,
+          "compact": false
+        },
+        {
+          "type": "p",
+          "text": "Exposure grouping is a compression-tolerant heuristic. Duplicate frames do not establish playback speed, and candidate exposures are not automatically independent measurements. Video PTS enters the normalized replay time maps; physical time is inferred jointly using the preserved launch/impact brackets and the trajectory/contact model. The deflection is used to identify the collision and terminate pre-impact evidence, not to fit a rebound law. [E1, M1–M2]"
+        },
+        {
+          "type": "p",
+          "text": "Excluded from the trajectory fit: the target event’s recorded outcome distance, post-impact ball coordinates, the provisional 200-ft/164-ft roof placement, and an imposed 175-ft impact equality. The Statcast comparison prior excludes the target play. No additional ball clicking or timing revision was performed for this report."
+        },
+        {
+          "type": "sub",
+          "text": "Source hierarchy"
+        },
+        {
+          "type": "p",
+          "text": "Original event observations and original drawings are the primary evidence. Saved fits, posterior traces and deterministic outcomes are the numerical record. Review reports explain their interpretation but do not override a conflicting source note or later numerical validation. The complete Hunt document and Pinto–Schmitt paper improve interpretation and provenance; neither supplies an accepted installed cable-coordinate likelihood. All final tables below identify their applicable calculation generation."
+        }
+      ]
+    },
+    {
+      "title": "3. Panel and member identification",
+      "blocks": [
+        {
+          "type": "box",
+          "text": "<b>Public-edition image omission.</b> The original report contains a broadcast-derived evidence illustration here. Redistribution permission is unestablished, so the image is omitted. Numerical observations, source identity and the scientific interpretation remain available. Independent visual verification of member identity or the impact transition requires the separately obtained source recording."
+        },
+        {
+          "type": "p",
+          "text": "The comparison fitted field landmarks and the six structural observations without ball pixels or a camera-motion link. The 3BL/4BL assignment at stations [H3, H2, H1] fits substantially better than the tested neighboring-panel, one-station-shift and right-field-mirror alternatives. This is evidence for identification, not an exhaustive probability distribution over every possible member. [M1, data/geometry/member_identity_comparison.json]"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Candidate assignment",
+            "Roof vector RMS, native px"
+          ],
+          "rows": [
+            [
+              "3BL / 4BL; H3, H2, H1",
+              "2.79"
+            ],
+            [
+              "2BL / 3BL; H3, H2, H1",
+              "48.05"
+            ],
+            [
+              "3BL / 4BL; H4, H3, H2",
+              "50.76"
+            ],
+            [
+              "2BL / 3BL; H4, H3, H2",
+              "72.14"
+            ],
+            [
+              "Right-field mirrors of these candidates",
+              "312.14–473.99"
+            ]
+          ],
+          "widths": [
+            350,
+            160
+          ],
+          "small": false,
+          "compact": false
+        },
+        {
+          "type": "p",
+          "text": "The first-view ball relationship, replay approach and frame-1246 deflection support the <b>3BL H2–H3 lower tie</b>, on the uppermost visible cable rather than the upper hanger/box-chord system or a neighboring fixture. H1–H3 are analysis labels counted from the outfield bearing; they are not original drawing member tags. Under the adopted square-bundle orientation, the selected physical segment is strand 0, the upper center-field-side strand. That 3-D assignment remains conditional on the bundle convention and orientation. The RF-pole feed identification corroborates viewing direction; its connection box is not a lens-center survey."
+        }
+      ]
+    },
+    {
+      "title": "4. Impact evidence and time interpretation",
+      "blocks": [
+        {
+          "type": "box",
+          "text": "<b>Public-edition image omission.</b> The original report contains a broadcast-derived evidence illustration here. Redistribution permission is unestablished, so the image is omitted. Numerical observations, source identity and the scientific interpretation remain available. Independent visual verification of member identity or the impact transition requires the separately obtained source recording."
+        },
+        {
+          "type": "p",
+          "text": "A frame number is an index in the decoded source, not a physical elapsed-time measurement. Both replay time maps are monotone, each with four positive rate increments, anchored within the original bat and impact brackets. They share the physical launch-to-impact time determined by the finite-cable collision. Four bracket fractions remain nuisance parameters. Neither duplicate counts nor raw video-time differences are treated as real-time flight duration."
+        },
+        {
+          "type": "p",
+          "text": "The saved principal trace gives physical impact time 2.917 s, central 90% 2.788–3.049 s. This is conditional on the flight/contact and timing models. It replaces the earlier primary-run timing summary where a current number is needed; no timing mark was changed. Exposure duration itself is not independently measured. The apparent contact/deflection establishes a collision, but supplies no calibrated impulse, restitution or lost-distance measurement. [N1; final audit]"
+        }
+      ]
+    },
+    {
+      "title": "5. Drawing datum and nominal geometry",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A3-12 and A3-15 identify FIELD at EL 601 ft. S207 is transformed into the local stadium frame using home at PDF point (1441.91, 928.35), scale 2.25 PDF points/ft (printed 1/32 in = 1 ft), and (PDF xy − home xy) × [−1, +1]/2.25. Bearing positions are digitized from the plan; truss directions and station lengths/rises are transcribed from the structural sheets. Printed rises are above the panel baseline, not cumulative. The 3BL handed relationship follows S6.03B note 1. [G1–G3]"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Reference node",
+            "x, ft",
+            "y, ft",
+            "z above FIELD, ft"
+          ],
+          "rows": [
+            [
+              "3BL H1",
+              "-179.380",
+              "262.539",
+              "158.855"
+            ],
+            [
+              "3BL H2",
+              "-152.427",
+              "189.083",
+              "161.706"
+            ],
+            [
+              "3BL H3",
+              "-124.907",
+              "114.084",
+              "163.962"
+            ],
+            [
+              "4BL H1",
+              "-280.310",
+              "200.692",
+              "143.896"
+            ],
+            [
+              "4BL H2",
+              "-238.429",
+              "137.581",
+              "147.161"
+            ],
+            [
+              "4BL H3",
+              "-196.519",
+              "74.426",
+              "148.796"
+            ]
+          ],
+          "widths": [
+            168,
+            110,
+            110,
+            122
+          ],
+          "small": false,
+          "compact": false
+        },
+        {
+          "type": "p",
+          "text": "These are computational reference coordinates; decimal precision is not a statement of survey accuracy. The first camera uses all six H1–H3 saddle references. The struck span uses H2–H3 on 3BL. Consistent geometry changes therefore require updating calibration anchors as well as the contact segment; moving the impact point alone would be incomplete."
+        },
+        {
+          "type": "sub",
+          "text": "Four-cable convention"
+        },
+        {
+          "type": "p",
+          "text": "The primary model places four straight cable centerlines at ±1.5 ft in the horizontal transverse direction and ±1.5 ft vertically about the nominal reference line. The transverse unit vector is perpendicular to the truss’s horizontal projection and selected with positive x. Strand 0 takes the positive transverse and upper vertical offsets. S6.82 supports three-foot row/column center spacing and a work-point/bundle-center convention. Its relevant end detail explicitly references Panel 4, so it is not a member-specific as-installed certificate for 3BL."
+        },
+        {
+          "type": "p",
+          "text": "The collision uses nominal 4-in cable diameter from the earlier Arup-based model, plus the ball radius. Hunt reports 3¾ in for Panels 2/3 and 3⅞ in for Panel 4. The source distinction is retained rather than silently changing the collision radius. Actual strand dimensions, saddle twist, subspan shape and fabrication settings are not treated as measured uncertainty distributions. [G4, H1]"
+        },
+        {
+          "type": "box",
+          "text": "The drawing profile is a dimensioned nominal reference within a staged erection specification. Neither “exact final loaded cable center” nor “measured unstressed physical cable” is justified by the sources. The final report uses the more precise reference-state wording throughout."
+        }
+      ]
+    },
+    {
+      "title": "6. Camera calibration and registration",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The static joint fit uses preserved field/background observations and the six structural references, with 98 rotation/zoom nodes and 202 training edges. It shares a camera center, principal point and radial-distortion coefficient across the linked first-view shots. Ball pixels and target outcome distance are excluded. The fitted center is approximately (0.19, −59.00, 10.15) ft. Its nominal initial focal length is 2483.7 native pixels. [M1]"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Check",
+            "Saved primary result",
+            "Interpretation"
+          ],
+          "rows": [
+            [
+              "Field scalar RMS",
+              "0.76 native px",
+              "Fit residual, not external accuracy"
+            ],
+            [
+              "Roof vector RMS",
+              "5.73 native px",
+              "Joint motion/landmark fit; differs from identity-only fit"
+            ],
+            [
+              "Depth and lens support",
+              "Positive landmark/roof depths; no lens bound active",
+              "Necessary feasibility check"
+            ],
+            [
+              "Withheld foul line",
+              "Median 0.78 px; maximum 2.26 px",
+              "One independent feature sampled at 155 locations"
+            ],
+            [
+              "Background check",
+              "Median 0.78 px first / 0.95 px wide",
+              "Pairs participated in earlier edge acceptance"
+            ],
+            [
+              "Third base",
+              "Used in fit",
+              "Not independent validation"
+            ]
+          ],
+          "widths": [
+            135,
+            170,
+            205
+          ],
+          "small": true,
+          "compact": false
+        },
+        {
+          "type": "p",
+          "text": "First-camera uncertainty is integrated using 48 joint Laplace draws from the conditional calibration Hessian, including center, lens and frame rotations/zoom. A saved 192-draw check and changed background-weight check did not show a large outcome change in their earlier ensemble. They remain limited checks on that approximation, not a new survey or an exhaustive camera-model comparison."
+        },
+        {
+          "type": "p",
+          "text": "The second view retains the two-anchor relative-motion chain and a fixed camera-center assumption. The final pose, center and initial focal length are nuisance parameters. RF-pole position supports are ±50 ft in each horizontal coordinate around (250.509, 240.929) ft, and 0–120 ft height; these are analyst supports. Focal support at frame 959 was expanded to 1500–30000 native pixels before measured inference because strand spacing approached the old limit."
+        },
+        {
+          "type": "p",
+          "text": "Manual-anchor uncertainty is propagated using 300 four-pixel perturbations and a full correlated 74 × 74 covariance, conditioned on final zoom. Additional replay discrepancy scales are 12 px independent and 40 px correlated. This linearized, frozen covariance is broad: the principal stress subset has median raw replay vector RMS 122.3 px (5th–95th: 81.1–193.4), versus 13.3 px (10.9–17.7) in view one. A plausible likelihood under that covariance is not precise replay pixel registration. [M2, N1]"
+        }
+      ]
+    },
+    {
+      "title": "7. Flight model and empirical comparison prior",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The trajectory is integrated in SI units with gravity, drag and Magnus lift. Ball mass is 0.1425 kg and radius 0.0366 m. Relative velocity subtracts the horizontal wind. Spin is constant. The retained law uses C<sub>D</sub> = (0.297 + 0.0292 × total spin/1000 rpm) × drag multiplier, and C<sub>L</sub> = lift multiplier × 1.120 S/(0.583 + 2.333 S), with S based on transverse spin. Direction is set by the spin–relative-velocity cross product. RK4 uses 0.04 s for projection/outcomes and 0.01 s for contact classification; finer-step checks are reported separately. [M2–M3]"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Parameter",
+            "Retained assumption / support"
+          ],
+          "rows": [
+            [
+              "Exit velocity / launch angle",
+              "Normal 105.3 ± 0.5 mph, truncated 103–108; normal 49 ± 1°, truncated 45–53"
+            ],
+            [
+              "Launch spray",
+              "Uniform −60 to −15°; post-impact hit-chart location excluded"
+            ],
+            [
+              "Spin",
+              "Backspin uniform 0–5500 rpm; vertical-axis spin normal 0 ± 1500 rpm, truncated ±4000"
+            ],
+            [
+              "Drag and lift",
+              "Drag multiplier uniform 0.55–1.70; log-lift normal 0 ± 0.15, multiplier support 0.60–1.50"
+            ],
+            [
+              "Air / wind",
+              "Density normal 1.20 ± 0.04 kg/m³, truncated 1.05–1.30; wind components normal 0 ± 1.5 m/s, truncated ±5"
+            ],
+            [
+              "Launch height",
+              "Uniform 0.5–1.3 m"
+            ],
+            [
+              "Collision time",
+              "Derived first finite-cylinder contact; support 1.5–6.5 s, before ground. No extra uniform-time density is added to the marginal target."
+            ]
+          ],
+          "widths": [
+            130,
+            380
+          ],
+          "small": true,
+          "compact": false
+        },
+        {
+          "type": "p",
+          "text": "The distance prior is empirical Bayes: a saved, weighted Statcast comparable distribution, adjusted locally to the target exit velocity and launch angle, excluding the target play. It contains 12,773 rows with weighted effective count about 1,678. Both the empirical distance density and the distance push-forward of 100,000 physical-prior draws use a 3-ft Gaussian smoothing bandwidth. Their ratio reweights the broad physical prior so its no-camera distance distribution matches the empirical baseline. This is one inherited prior construction, not a second measurement of the target’s distance. [M2]"
+        },
+        {
+          "type": "p",
+          "text": "The preserved no-camera comparison is a 12,000-draw physical-model sample of that matched prior, not simply a percentage of comparable hits clearing a fence. Its wall result also depends on the spray/spin/wind assumptions. Public Statcast projected distances are treated as an empirical predictor of the model’s no-roof range; they are not independently validated ground-intersection trajectories for every comparable. Spin decay, seam-shifted wake, spatially varying wind and exact environmental history are excluded."
+        }
+      ]
+    },
+    {
+      "title": "8. Conditional target and uncertainty accounting",
+      "blocks": [
+        {
+          "type": "box",
+          "text": "For fixed geometry G, the target is proportional to:<br/>q₀(θ, η) × g<sub>emp</sub>(D)/g₀(D) × L<sub>first</sub> × L<sub>replay</sub> × L<sub>cable lines</sub> × I(first contact is selected strand).<br/>There is no distribution over unknown installed geometry in the principal result."
+        },
+        {
+          "type": "p",
+          "text": "θ denotes flight quantities; η denotes camera and time-map quantities. The first-view likelihood sums over the 48 conditional calibration draws. Pixel residuals use correlated Gaussian discrepancy: view one has 5²I + 8² exp[−0.5(Δu/0.25)²] for each coordinate; view two adds the propagated motion covariance to 12²I + 40² exp[−0.5(Δu/0.20)²]. The chosen scales are analysis assumptions, not measured uncertainty calibration. Four projected cable lines use a 3-px residual scale at the accepted trace locations."
+        },
+        {
+          "type": "p",
+          "text": "The exact target requires first entry into one of four finite cable cylinders to be on the observed upper strand. Collision radius is ball radius plus nominal cable radius. Impact time is derived from that entry, and incoming-contact and neighboring-member tests are saved. A soft contact kernel was used only for initialization. The normalized auxiliary time variable in early sampling was integrated out analytically in the completed follow-up, preserving the physical target. [M2, N1]"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Included conditionally",
+            "Excluded or unresolved"
+          ],
+          "rows": [
+            [
+              "Launch, spin, drag/lift multipliers, density, wind and launch height within stated supports",
+              "Model-form error outside those supports; time-varying spin and aerodynamic effects"
+            ],
+            [
+              "Camera/time nuisance parameters; finite first-camera integration; correlated observation/motion discrepancy",
+              "Unrestricted camera translation, lens/model alternatives or calibrated frequentist coverage"
+            ],
+            [
+              "Nominal four-cable contact and fixed member assignment",
+              "Installed 3BL/4BL displacement, sag/shape distribution, actual saddle twist, member-assignment probability"
+            ],
+            [
+              "Inherited wall scale and common height model",
+              "Event-specific as-built wall changes, railings and complete rules analysis"
+            ],
+            [
+              "Monte Carlo diagnostics reported separately",
+              "Geometry-sensitivity scenarios are not uncertainty weights or physical bounds"
+            ]
+          ],
+          "widths": [
+            255,
+            255
+          ],
+          "small": true,
+          "compact": false
+        },
+        {
+          "type": "p",
+          "text": "The old minimum-roof-clearance prior is absent in this measured branch. The 175-ft statement is not imposed as impact height or as a universal lower-bound likelihood. The 330-ft roof peak and loose 600-ft radial enclosure are compatibility guards, not metric contact anchors. Neither gives a missing station coordinate."
+        }
+      ]
+    },
+    {
+      "title": "9. Principal results and historical reconciliation",
+      "blocks": [
+        {
+          "type": "image",
+          "path": "figures/principal_comparison.png",
+          "caption": "Figure 1. Saved nominal conditional result and unchanged no-camera comparison. Bars are separate central 90% intervals, not an interval averaged across geometry.",
+          "width": 510,
+          "maxheight": 190
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Saved generation",
+            "Median / central 90%, ft",
+            "Clearance",
+            "Disposition"
+          ],
+          "rows": [
+            [
+              "No-camera matched prior",
+              "313.1 / 278.3–343.8",
+              "0.40%",
+              "Comparison"
+            ],
+            [
+              "Old camera, no height bound",
+              "319.0 / 294.6–353.4",
+              "1.95%",
+              "Frozen diagnostic"
+            ],
+            [
+              "Old camera, old roof bound",
+              "341.8 / 318.2–377.5",
+              "1.83%",
+              "Frozen diagnostic"
+            ],
+            [
+              "Old camera, nominal camera fixed",
+              "375.7 / 355.9–390.3",
+              "87.01%",
+              "Frozen diagnostic"
+            ],
+            [
+              "Early drawing primary / repeat",
+              "351.9 / 350.7 medians",
+              "24.85 / 32.03%",
+              "Sampling discrepancy"
+            ],
+            [
+              "Completed drawing follow-up",
+              "351.3 / 333.6–367.6",
+              "25.24%",
+              "Principal conditional result"
+            ]
+          ],
+          "widths": [
+            160,
+            150,
+            82,
+            118
+          ],
+          "small": true,
+          "compact": false
+        },
+        {
+          "type": "p",
+          "text": "The 319/342/376-ft spread reflects earlier camera/roof model choices, not three observations to average. These runs predate the record-drawing contact model and remain diagnostic history. The initial drawing-based 24.85% versus 32.03% discrepancy was not resolved by averaging: independent wall-crossing code reproduced the original decisions, and wall marginalization retained the difference. Improved exploration of the unchanged target resolved that numerical disagreement. [M1, N1]"
+        },
+        {
+          "type": "p",
+          "text": "The 351.3-ft result is supported by the completed follow-up, not by forcing later work to agree with an earlier preferred answer. Current reference-interpretation runs likewise supersede the shorter earlier −1.5/0/+1.5-ft runs for reporting. The final report preserves each generation’s provenance rather than treating them as independent event estimates."
+        },
+        {
+          "type": "p",
+          "text": "Conditional clearance is below one half under the nominal model, but this alone does not certify that the actual no-roof event was more likely than not to remain inside the fair wall: a source-supported installed-geometry distribution or bound is still absent. The supported statement is the conditional numerical probability, with the unresolved geometric qualification attached."
+        }
+      ]
+    },
+    {
+      "title": "10. Completed numerical validation",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Check",
+            "Saved result",
+            "Scope"
+          ],
+          "rows": [
+            [
+              "Production sampling",
+              "32 fixed-kernel chains; 240,000 production moves each; 4,000 warm-up; every 100th retained",
+              "76,800 retained draws"
+            ],
+            [
+              "Maximum monitored R-hat",
+              "1.00819",
+              "All monitored physical/reporting quantities and log target"
+            ],
+            [
+              "Minimum bulk / tail ESS",
+              "4,417 / 2,187",
+              "Conditional exploration"
+            ],
+            [
+              "Wall R-hat / mean MCSE",
+              "1.00165 / 0.267 percentage points",
+              "Numerical mean error, not physical uncertainty"
+            ],
+            [
+              "Wall quadrature",
+              "81 minus 21 nodes: −0.000349 percentage points in mean",
+              "Per-draw maximum difference 0.04153"
+            ],
+            [
+              "Independent crossing code",
+              "Zero decision disagreements on 2,048 + 1,024 earlier trajectories",
+              "Arithmetic check"
+            ],
+            [
+              "Contact stress subset",
+              "2,353 states; all retained contact identity with half-step",
+              "Random states plus distance/time extremes"
+            ],
+            [
+              "Finer contact target, full trace",
+              "9 / 76,800 draws invalid at half-step (0.0117%); importance efficiency 99.988%",
+              "Near-tangent cases disclosed"
+            ],
+            [
+              "Effect of finer target",
+              "Distance-quantile change ≤0.00615 ft; clearance +0.00250 pp",
+              "This comparison uses the saved 21-node wall convention"
+            ],
+            [
+              "Neighbor/contact screen",
+              "No earlier tested tie/hanger contact; all incoming in stress set",
+              "2BL/3BL/4BL through H6, not entire roof"
+            ]
+          ],
+          "widths": [
+            150,
+            230,
+            130
+          ],
+          "small": true,
+          "compact": false
+        },
+        {
+          "type": "p",
+          "text": "The stricter saved numerical gates are R-hat &lt;1.01, bulk/tail ESS ≥400, wall MCSE &lt;0.5 percentage points, finer-target quantile shifts &lt;0.1 ft and wall shift &lt;0.1 percentage points. The principal run passes. The diagnostics were checked previously on independent normal draws, stationary AR(1) draws and deliberately inconsistent chains. The present final audit verifies their saved summaries and recomputes the reported outcome summaries; it does not rerun these completed tests. [N1]"
+        },
+        {
+          "type": "p",
+          "text": "The 21-versus-81-node wall comparison and the finer-contact-target comparison use different saved output conventions. Their very small changes are reported separately, not misrepresented as one identical calculation. Near-tangent states were not silently removed from the nominal result. Passing numerical checks supports stable computation of the stated conditional target; it does not establish real-world uncertainty coverage or valid installed coordinates."
+        }
+      ]
+    },
+    {
+      "title": "11. Convergence evidence and validation limits",
+      "blocks": [
+        {
+          "type": "image",
+          "path": "figures/sampling_followup_convergence.png",
+          "caption": "Figure 2. Preserved completed sampling follow-up. Cumulative values by starting group and diagnostics for selected outcomes; all-parameter checks are summarized on the preceding page.",
+          "width": 510,
+          "maxheight": 255
+        },
+        {
+          "type": "p",
+          "text": "The four starting-group wall means are 25.93%, 24.06%, 25.15% and 25.81%. Those finite-sample differences coexist with the full trace’s passing diagnostics; rounded agreement alone was not the acceptance rule. Proposals are fixed computational devices with exact Metropolis correction. Their fitted distributions are not additional scientific priors."
+        },
+        {
+          "type": "sub",
+          "text": "What has been checked"
+        },
+        {
+          "type": "p",
+          "text": "Completed work includes cheirality and conditional calibration feasibility; the independent withheld foul-line feature; coordinate round trips and target equivalence; finite-cylinder collision tests; independent wall intersections; integration-step and quadrature changes; repeated-start sampling; neighboring tie/hanger screening; and exact-target sensitivity transports with Jacobian and overlap checks. The new final audit additionally checks packaged hashes, protected observation arrays, saved quantiles/probabilities, derivative arithmetic and coordinate/datum construction."
+        },
+        {
+          "type": "sub",
+          "text": "What has not been verified"
+        },
+        {
+          "type": "p",
+          "text": "No independent survey validates the camera anchors or impacted strand in the event state. The roof screen is incomplete, camera discrepancies are only approximately modeled, and no final-fit ball mark is held out. Background validation inherits earlier match-selection decisions. The wall is a drawing trace with assumed uncertainty, not an event survey. A conditional posterior predictive discrepancy check is not an independent proof of camera accuracy. The negative source-audit finding is limited by readable formats and available records; the DVD soundtrack remains unreviewed. [M1, L1, D1]"
+        }
+      ]
+    },
+    {
+      "title": "12. What the structural drawings establish",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The relevant UWM/Wisconsin Historical Society collection is Milwaukee Series 53. Original archive bytes and the curated packet’s source manifest are preserved. “PER RECORD SET,” PDF export dates and archive custody establish source provenance; they do not certify measured event-time coordinates. Earlier preliminary sheets are not substituted for later record geometry. [G1–G4, L1]"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Sheet / source",
+            "Checked issue",
+            "What it establishes"
+          ],
+          "rows": [
+            [
+              "S207 roof key plan",
+              "Addendum 1, 15 Jul 1997",
+              "Panel layout, plan scale and orientation"
+            ],
+            [
+              "S6.03B, Panel 3B",
+              "Addendum 22, 24 Feb 1998",
+              "Dimensioned profile and left/right handing"
+            ],
+            [
+              "S6.04B, Panel 4B",
+              "Addendum 19, 16 Jan 1998",
+              "Neighbor profile; distinct fixed-panel supports"
+            ],
+            [
+              "S6.80 erection sequence",
+              "Addendum 16, 12 Dec 1997",
+              "Initial/final reference states; horizontal span deltas"
+            ],
+            [
+              "S6.82 cable details",
+              "Addendum 25, 18 Mar 1998",
+              "Bundle/work-point convention; contractor-confirmed details"
+            ],
+            [
+              "A3-12 / A3-15",
+              "Retained architectural issue/title blocks",
+              "FIELD EL 601 ft"
+            ]
+          ],
+          "widths": [
+            150,
+            155,
+            205
+          ],
+          "small": true,
+          "compact": false
+        },
+        {
+          "type": "p",
+          "text": "S6.80 describes the initial geometry as fully propped and unstressed, while excepting fabricated tie-cable and upstand-box dimensions and assigning them to the contractor. Its final state is the complete unpropped structure under full dead load, with end-span S − Δ. Panel 3 has tie Δ = +4¼ in and upstand Δ = −2 in; Panel 4 tie Δ = +5¾ in. These are signed longitudinal span changes. No vertical cable-height correction, all-station affine transform or uncertainty bound follows from them."
+        },
+        {
+          "type": "p",
+          "text": "The cable exception matters: the profile is best described as a nominal reference in a staged erection specification. It could represent a target intended to be realized after prestress or a reference requiring a deformation mapping; the reviewed sources do not independently establish the applicable installed strand ordinates. S6.80 also identifies interaction between the two trusses and final deck/purlin restraint. This defeats a simple common rigid or isolated symmetric-arch substitution."
+        },
+        {
+          "type": "p",
+          "text": "S6.81–S6.82 require contractor-confirmed termination/fabrication information. A submission requirement is not evidence that the surviving archive contains a final submission. The 10-kip instruction concerns saddle bolts, not cable pretension; minimum breaking load is not installed force; minimum EA alone does not determine prestress. S1.00A calls for temperature and erection adjustments without a station-specific vertical tolerance. Fixed Panel 4 is not a movable panel and is not necessarily geometrically immovable. [G4, P1]"
+        }
+      ]
+    },
+    {
+      "title": "13. Archive and District source findings",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Completed source work",
+            "Coverage / result",
+            "Limits"
+          ],
+          "rows": [
+            [
+              "CD2 structural PDFs",
+              "359 files inventoried; 357 searchable; all 86 S6xx roof sheets visually overviewed, relevant details enlarged",
+              "S801/S950 malformed; no blanket claim of recovered text"
+            ],
+            [
+              "CD1 architectural plots",
+              "391/391 rendered and indexed, including requested A3-10/16/19/19A/19B",
+              "Inspection derivatives; not new survey data"
+            ],
+            [
+              "CD1 DWG files",
+              "742 attempted; 739 complete string indexes using independent routes",
+              "HP-DET, TRUS_2B, TRUS2BR incomplete; proxy-object limits retained"
+            ],
+            [
+              "Specifications",
+              "118 PDFs / 616 pages indexed",
+              "Referenced steel/decking/submission volumes not all present"
+            ],
+            [
+              "Earlier S601–S604",
+              "2 Apr 1997 preliminary/design-development sheets inspected",
+              "Conventions only; conflicting older elevations not substituted"
+            ],
+            [
+              "District six architectural PDFs",
+              "Same listed revision histories; no meaningful changed roof geometry identified",
+              "Different exports, not byte-identical files"
+            ],
+            [
+              "Additional UWM scans",
+              "10 pages of feasibility/presentation material reviewed",
+              "No installed lower-tie coordinates or bound"
+            ]
+          ],
+          "widths": [
+            135,
+            210,
+            165
+          ],
+          "small": true,
+          "compact": false
+        },
+        {
+          "type": "p",
+          "text": "The exhaustive supplied-set audit found no readable, source-supported installed H2/H3 coordinate schedule or applicable vertical displacement bound. This is a qualified negative finding for the records possessed, not proof that every hidden CAD object or outside record lacks information. General beam deflection limits, architectural movement allowances and unrelated survey/as-built notes were rejected on member/scope grounds. The latest source interpretation also corrects the old S6.80 “Addendum 15” label to Addendum 16. [L1, G4]"
+        },
+        {
+          "type": "p",
+          "text": "The District’s post-construction provenance statement does not establish measurement after loading. Its later clarification explicitly describes the Hunt compilation as not formal or final, says no similar/final document is possessed, and declines the technical definitions. The six PDFs were compared through revisions, notes, overlays and inspected difference regions. No new loaded-state geometry or force/length definition emerged. Historical playing-field dimensions were not promoted to event geometry. [H1]"
+        },
+        {
+          "type": "p",
+          "text": "The 175-ft roof/lowest-cable wording remains independent context, not a contact anchor. Nominal reconstruction puts contact around 164.6 ft, so a literal universal 175-ft minimum applicable to this strand and event would conflict with it. The sources do not settle that applicability. This discrepancy is unresolved, not treated as successful validation or repaired with an invented correction."
+        }
+      ]
+    },
+    {
+      "title": "14. Hunt facts, independent controls and calculations",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "<b>Miller Park Facts</b>, Hunt Construction Group, Job #664, dated 5/8/01: all five pages were reviewed. The complete document adds provenance and building/roof quantities but does not define cable-length endpoints, reference force/load case, height station, temperature, roof position or measurement accuracy. The tension table repeats the earlier excerpt. [H1]"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Panel group",
+            "Diameter",
+            "Length",
+            "Force per cable",
+            "Height"
+          ],
+          "rows": [
+            [
+              "2L / 2R",
+              "3¾ in",
+              "535.52 ft",
+              "361 kip",
+              "172 ft 8 in"
+            ],
+            [
+              "3L / 3R",
+              "3¾ in",
+              "520.88 ft",
+              "298 kip",
+              "155 ft 8 in"
+            ],
+            [
+              "4L / 4R",
+              "3⅞ in",
+              "507.29 ft",
+              "388 kip",
+              "139 ft"
+            ]
+          ],
+          "widths": [
+            100,
+            85,
+            100,
+            120,
+            105
+          ],
+          "small": false,
+          "compact": false
+        },
+        {
+          "type": "p",
+          "text": "All three heights exactly equal their existing drawing reference levels minus FIELD 601 ft: 773 ft 8 in, 756 ft 8 in and 740 ft. Architectural work-point labels support a reference-height interpretation, but do not prove how the table was compiled. These values are not H2/H3 ordinates or independent loaded surveys. The reported lengths also differ from full reference spans (for example 520.88 versus 555.74349 ft on 3BL), so neither may be substituted for the other without endpoint/hardware definitions."
+        },
+        {
+          "type": "p",
+          "text": "The separate 32 × 76-ft scoreboard was investigated beyond feasibility: A3.26 already dimensions that lower board below the 27 × 48-ft video board. Drawing/video edge identity, original VOB shot boundaries and fixed-feature availability were checked. The lower board is outside the useful A/C roof controls; disconnected scoreboard footage cannot provide a continuous calibration bridge. Zero new accepted world/image controls resulted. Dimensions were not assigned to advertisements, housing, neon rails or different depth planes."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Exploratory structural calculation",
+            "Result",
+            "Why it is not an installed bound"
+          ],
+          "rows": [
+            [
+              "3BL / 4BL local self-weight sag",
+              "0.948 / 0.700 in",
+              "Assumed generic strand weights 29.5/31.5 lb/ft; reported force treated as horizontal; prescribed saddle endpoints"
+            ],
+            [
+              "Treat force as endpoint resultant",
+              "0.94855 / 0.69999 in",
+              "Small change only within that assumed local model"
+            ],
+            [
+              "Axial extension examples",
+              "9.676 / 12.270 in",
+              "Assumed force, length and drawing minimum bundle EA; axial extension is not vertical drop"
+            ],
+            [
+              "Symmetric arch force screen",
+              "Rejected as physical validation",
+              "Panel 3 is asymmetric and coupled; load allocation/prestrain missing"
+            ]
+          ],
+          "widths": [
+            155,
+            115,
+            240
+          ],
+          "small": true,
+          "compact": false
+        },
+        {
+          "type": "p",
+          "text": "Catenary endpoint, equilibrium and arc-length checks validate the mathematical calculations, not their inputs’ applicability. Knowing chord-relative sag does not locate the chord. A single total length leaves multiple interior-height freedoms; the saved equal-length counterexample is kinematic, not an admissible structural deformation. No exploratory range becomes a physical uncertainty interval. [H1, P1]"
+        }
+      ]
+    },
+    {
+      "title": "15. DVD and lifting-paper evidence",
+      "blocks": [
+        {
+          "type": "sub",
+          "text": "Historical DVD registration"
+        },
+        {
+          "type": "p",
+          "text": "A’s final roof frames, C’s perimeter details and F’s clean opening were tested from the original MPEG-2 source: 720 × 480, SAR 8:9, display 4:3, 30000/1001 fps, top-field-first. Sequential decoding and separate field parity avoided timestamp-reset and interlacing errors. A/C’s original scoreboard assembly is identified, but no accepted same-shot 3-D control network, target member plane or physical-strand correspondence was recovered. C is companion evidence, not established stereo; F’s useful field geometry enters during a dissolve. [D1]"
+        },
+        {
+          "type": "p",
+          "text": "A-to-C sign-only image registration had withheld median errors 2.38 px (top field) and 4.96 px (bottom field), versus training medians 0.51/0.62 px. These are image-to-image diagnostics, not metric camera validation. Even an independently calibrated camera leaves depth along a cable ray free unless a member plane or stereo correspondence is established independently. The test therefore supplies no finite historical height bound. The soundtrack remains <b>unreviewed</b>. No claim of exhaustive audiovisual review is made."
+        },
+        {
+          "type": "sub",
+          "text": "Pinto and Schmitt, Structures Congress 2005"
+        },
+        {
+          "type": "p",
+          "text": "All 11 numbered paper pages and every figure were reviewed; paper page n is supplied PDF page n + 3. The paper distinguishes normal movable-panel supports from temporary lifting. Normal pivots restrain translation and permit rotation; bogies support vertically with longitudinal movement provisions and a track lock. These are support relationships, not a stiffness matrix or a measured interior displacement field. The detailed 2004 Bogie 1L-B case concerns structurally different Panel 1, while Panel 4 is fixed. [P1]"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Reported quantity",
+            "Original context",
+            "Allowed conclusion"
+          ],
+          "rows": [
+            [
+              "8-in pivot lift",
+              "2003 movable-panel bearing replacement",
+              "Over ~600 ft, 0.0637° matches the stated ~0.06° rotation; no tie-height influence coefficient"
+            ],
+            [
+              "~1-in thermal length change",
+              "Daily longitudinal expansion scale",
+              "Not event temperature range or vertical bound"
+            ],
+            [
+              "2-in / 1° capacities",
+              "Temporary bearings in 2004 1L-B jacking",
+              "Hardware accommodation, not observed 3BL/4BL motion"
+            ],
+            [
+              "Wireframe figures",
+              "Analysis/support illustrations",
+              "Structural family and topology; no surveyed coordinates or scaled deformed geometry"
+            ]
+          ],
+          "widths": [
+            125,
+            160,
+            225
+          ],
+          "small": true,
+          "compact": false
+        },
+        {
+          "type": "p",
+          "text": "The paper explicitly establishes LZA lifting analyses and monitoring/measurement activities, but does not publish normally supported 3BL saddle coordinates, an installed lower-tie profile or a suitable fixed-4BL model. The records needed for a later revision are specific: reference-state interpretation, mapped loaded node coordinates or a supported displacement envelope, and normal-support/load/temperature definitions. Such a later response is not a condition of completing this report."
+        }
+      ]
+    },
+    {
+      "title": "16. Geometry sensitivity: definitions and method",
+      "blocks": [
+        {
+          "type": "box",
+          "text": "Every perturbation on the following pages is a hypothetical diagnostic scenario. None is a measured deformation, validated physical bound or probability distribution. Separate conditional posteriors are not pooled."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Mode amplitude a (ft)",
+            "Definition"
+          ],
+          "rows": [
+            [
+              "Shared height",
+              "Both 3BL and 4BL anchors/contact geometry move vertically by a"
+            ],
+            [
+              "Relative panel height",
+              "3BL moves +a/2, 4BL −a/2; a is the change in their relative height"
+            ],
+            [
+              "Panel-only height",
+              "All relevant nodes on one panel move by a; redundant with shared/relative modes"
+            ],
+            [
+              "H1–H3 rise",
+              "Selected panel shifts from −a/2 at H1 to +a/2 at H3, interpolated by along-span station distance"
+            ],
+            [
+              "H2 bend",
+              "Selected panel H2 moves by a with H1/H3 fixed; connected contact segment changes consistently"
+            ],
+            [
+              "Transverse / along span",
+              "Rigid horizontal translation by a; transverse normal has positive x; along-span positive is toward pivot"
+            ],
+            [
+              "3BL inter-hanger bow",
+              "All four strands: z(s) decreases by 4a s(1−s), s∈[0,1] between fixed H2/H3; positive a bows down"
+            ]
+          ],
+          "widths": [
+            150,
+            360
+          ],
+          "small": true,
+          "compact": false
+        },
+        {
+          "type": "p",
+          "text": "The completed diagnostic branch recalibrates the first camera with modified anchors, draws its conditional calibration uncertainty and updates the contact segment/curve and static replay-line projection. The second-camera pose/focal/center remain nuisance parameters in the full target. Transport maps help proposals reach the changed contact tube, but importance weights include the true priors, all retained pixel likelihoods and map Jacobians. This is consistent recalibration, not merely moving a fitted impact point. [S1]"
+        },
+        {
+          "type": "p",
+          "text": "The selected 3BL-changing cases use bounded launch/EV and finite-contact-bearing transports; selected 4BL-only cases use the simpler flight/camera map. The shared ±1.5-ft cases reuse completed reference-interpretation MCMC. There were 39 distinct new first-camera fits, all converged with positive roof depths. Roof vector RMS ranged 4.91–7.21 px, and field scalar RMS 0.70–0.85 px. Passing a fit or overlap check does not establish a perturbation’s physical admissibility."
+        },
+        {
+          "type": "p",
+          "text": "The modes probe a finite basis, not every possible deformation. Strand-specific motion, arbitrary horizontal warping, saddle twist and all cable curves are not exhausted. Bowing an unused 4BL subspan while keeping its camera-control saddles fixed has no direct effect in this model; that is an observation-model limitation, not a claim about the real structure."
+        }
+      ]
+    },
+    {
+      "title": "17. Selected sensitivity results",
+      "blocks": [
+        {
+          "type": "lead",
+          "text": "Separate conditional reconstructions; brackets show each case’s central 90% interval."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Mode",
+            "Test size",
+            "− median / 90%, ft",
+            "+ median / 90%, ft",
+            "Clearance − → +"
+          ],
+          "rows": [
+            [
+              "Shared height",
+              "±18 in",
+              "350.5\n[333.4, 367.2]",
+              "352.4\n[334.6, 369.0]",
+              "24.82 →\n26.16%"
+            ],
+            [
+              "Relative height",
+              "±6 in",
+              "351.0\n[333.4, 367.3]",
+              "351.6\n[333.9, 367.9]",
+              "23.86 →\n26.67%"
+            ],
+            [
+              "3BL height*",
+              "±6 in",
+              "350.8\n[333.2, 367.1]",
+              "352.0\n[334.1, 368.0]",
+              "23.57 →\n26.84%"
+            ],
+            [
+              "4BL height",
+              "±12 in",
+              "351.6\n[333.9, 367.9]",
+              "351.0\n[333.4, 367.3]",
+              "27.44 →\n22.98%"
+            ],
+            [
+              "3BL rise",
+              "±12 in",
+              "351.0\n[333.3, 367.4]",
+              "351.6\n[333.9, 367.7]",
+              "23.52 →\n26.82%"
+            ],
+            [
+              "4BL rise",
+              "±12 in",
+              "351.3\n[333.7, 367.7]",
+              "351.2\n[333.6, 367.5]",
+              "25.92 →\n24.54%"
+            ],
+            [
+              "3BL H2 bend",
+              "±6 in",
+              "350.7\n[333.3, 367.1]",
+              "351.9\n[334.1, 368.2]",
+              "24.45 →\n26.01%"
+            ],
+            [
+              "4BL H2 bend",
+              "±12 in",
+              "351.4\n[333.7, 367.7]",
+              "351.2\n[333.6, 367.5]",
+              "25.80 →\n24.66%"
+            ],
+            [
+              "3BL transverse",
+              "±6 in",
+              "352.2\n[334.3, 368.4]",
+              "350.5\n[333.0, 366.9]",
+              "24.30 →\n25.86%"
+            ],
+            [
+              "4BL transverse",
+              "±12 in",
+              "350.4\n[333.0, 366.9]",
+              "352.2\n[334.3, 368.4]",
+              "24.33 →\n26.11%"
+            ],
+            [
+              "3BL along span",
+              "±6 in",
+              "352.1\n[334.4, 368.3]",
+              "350.6\n[333.1, 367.0]",
+              "26.56 →\n24.06%"
+            ],
+            [
+              "4BL along span",
+              "±12 in",
+              "351.8\n[334.1, 368.1]",
+              "350.8\n[333.3, 367.1]",
+              "26.97 →\n23.53%"
+            ],
+            [
+              "3BL bow",
+              "±3 in",
+              "352.2\n[334.2, 368.4]",
+              "350.5\n[333.2, 366.8]",
+              "26.97 →\n23.62%"
+            ]
+          ],
+          "widths": [
+            110,
+            60,
+            126,
+            126,
+            88
+          ],
+          "small": true,
+          "compact": true
+        },
+        {
+          "type": "p",
+          "text": "* The +6-in 3BL-only case has 17.7% weight ESS, below the 20% overlap criterion; its row is screening evidence, not a precise acceptance boundary. Other displayed local pairs pass the recorded overlap screen, except the shared pair, which uses completed MCMC. The main result remains 351.3 [333.6, 367.6] ft and 25.24%. Exact values, flags and errors are in the machine-readable supplement."
+        },
+        {
+          "type": "p",
+          "text": "A shared ±18-in shift spans only 1.90 ft in median and 1.34 percentage points in clearance. A relative-height ±6-in change spans 0.69 ft and 2.81 points. A ±3-in inter-hanger bow spans 1.74 ft and 3.35 points. These are full differences between tested endpoints, not confidence intervals for actual geometry."
+        },
+        {
+          "type": "p",
+          "text": "The upper-row / bundle-center / lower-row reference interpretations give medians 350.5 / 351.3 / 352.4 ft and probabilities 24.8 / 25.2 / 26.2%. S6.82 better supports bundle-center convention, but this small profile-reference spread does not bound deformation of the installed panels. No weights are assigned to the three interpretations."
+        }
+      ]
+    },
+    {
+      "title": "18. Which geometric quantities matter most?",
+      "blocks": [
+        {
+          "type": "image",
+          "path": "figures/local_sensitivities.png",
+          "caption": "Figure 3. Finite-difference slopes across the selected hypothetical pairs. Bars are ±2 estimated Monte Carlo standard errors, not uncertainty in the roof. The shared-height slope is a secant across ±1.5 ft; other amplitudes are given on the preceding page. * Screening case.",
+          "width": 510,
+          "maxheight": 320
+        },
+        {
+          "type": "p",
+          "text": "Per unit amplitude in this defined basis, 3BL inter-hanger bow has the largest local effect on clearance: about −6.70 percentage points/ft and −3.47 ft of median range/ft. Relative panel height changes clearance by +2.81 points/ft, versus about +0.45 for a common vertical shift. 3BL transverse and along-span positions change the median by about −1.69 and −1.51 ft/ft. Signs refer to the definitions in section 16, not a claim about actual deformation direction."
+        },
+        {
+          "type": "p",
+          "text": "Materiality criteria retained from prior work are a <b>full scenario spread</b> of at most 5 ft in the median, 10 ft in either interval endpoint, and 5 percentage points in clearance. For one mode with half-width a and local slope S, the first-order spread is 2a|S|. This is a planning approximation; threshold crossings outside tested amplitudes are not certified tolerances."
+        },
+        {
+          "type": "p",
+          "text": "Examples of one-at-a-time linear half-width limits are about 10.7 in for relative panel height, 17.7 in for 3BL transverse position, 12.0 in for 3BL along-span position and 4.5 in for the representative bow. The individually tested ±6-in relative/horizontal cases and ±3-in bow provide useful local sensitivity checks. They cannot all be granted their separate tolerance budgets simultaneously."
+        }
+      ]
+    },
+    {
+      "title": "19. Simultaneous accuracy and sensitivity diagnostics",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The nonredundant budget has eleven coefficients: shared height, relative height, each panel’s H1–H3 rise and H2 bend, each panel’s two horizontal translations, and 3BL bow. Panel-only vertical shifts are excluded as redundant. The signed corners align coefficients with the local clearance derivatives; they are not an exhaustive search over a nonlinear eleven-dimensional region."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Hypothetical corner",
+            "− median / 90%, ft",
+            "+ median / 90%, ft",
+            "Clearance span"
+          ],
+          "rows": [
+            [
+              "±1 in per coefficient",
+              "350.7 [333.3, 367.0]",
+              "351.9 [334.0, 368.1]",
+              "23.45–27.08%"
+            ],
+            [
+              "±2 in per coefficient*",
+              "350.0 [332.9, 366.5]",
+              "352.6 [334.6, 368.8]",
+              "21.76–28.95%"
+            ]
+          ],
+          "widths": [
+            118,
+            142,
+            142,
+            108
+          ],
+          "small": true,
+          "compact": false
+        },
+        {
+          "type": "p",
+          "text": "The ±1-in pair has a 1.27-ft median spread and 3.63-point clearance spread (paired MCSE 0.19 points), passing the numerical screen and stated materiality checks. The ±2-in pair spans 7.19 points (MCSE 0.48), but its positive corner also fails the conservative overlap screen; it is screening evidence. The local absolute-slope budget reaches 5 points at about ±1.38 in per coefficient, or ±1.16 in using two-MCSE slope allowances. These are not physical bounds or a proved global nonlinear guarantee."
+        },
+        {
+          "type": "p",
+          "text": "Thus an eventual clarification should supply coordinated geometry and correlations, not just an absolute “cable height.” Roughly one-inch accuracy per independent component is a conservative local planning target if all those components can vary independently. It is not a requirement that the entire roof datum be known to one inch. An actual supplied correction must be assessed around its own state and coordinates."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Completed diagnostic",
+            "Result / qualification"
+          ],
+          "rows": [
+            [
+              "Overlap screen",
+              "Weight ESS ≥20% of baseline, tail-shape k &lt;0.7, absolute clearance chain-jackknife MCSE &lt;0.5 pp"
+            ],
+            [
+              "Zero-change checks",
+              "Original target reevaluation: zero discrepancy on 76,800 states; recalibration changes median &lt;0.00001 ft and clearance ~0.00015 pp"
+            ],
+            [
+              "Bow discretization",
+              "Zero-bow log-target difference &lt;7×10⁻¹²; 64→128 subdivisions change tested log target &lt;0.0028 and time &lt;0.000023 s"
+            ],
+            [
+              "Separate +1-ft relative-height MCMC",
+              "352.0 [334.5, 368.4] ft, 28.07%; consistent with importance outcome check, but worst physical R-hat 1.0365 and tail ESS 230: not fully converged"
+            ],
+            [
+              "Support checks",
+              "Inverse tests passed in sampled positive cases; 12/4096 failures in shared −1.5-ft case support reusing its full MCMC. Empirical checks are not proof of global coverage."
+            ]
+          ],
+          "widths": [
+            132,
+            378
+          ],
+          "small": true,
+          "compact": false
+        }
+      ]
+    },
+    {
+      "title": "20. Final consistency audit and reconciled discrepancies",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The original private final-report package was assembled from preserved checkpoints and passed its 71-check saved-result consistency audit. It contained 275 byte-identical evidence/code/source files. <b>That is historical validation of the private package, not a claim that its audit runs on this public subset.</b> The public repository provides a separate saved-result audit, documented in section 22 and its validation records. [A1]"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Potential discrepancy",
+            "Resolution and effect"
+          ],
+          "rows": [
+            [
+              "Headline numbers",
+              "Recomputed from all 76,800 saved 81-node outcomes: 351.285679 ft median, 333.624657–367.582617 ft, probability 0.252371786. No correction."
+            ],
+            [
+              "Old primary/repeat clearance",
+              "24.85% / 32.03% were incomplete-exploration diagnostics. Completed unchanged-target sampling supersedes them; no averaging."
+            ],
+            [
+              "Old profile sensitivity",
+              "Use completed upper/bundle/lower results, not the shorter earlier runs. Preserve both generations."
+            ],
+            [
+              "S6.80 revision",
+              "Addendum 16, 12 Dec 1997; older “15” label is superseded. No coordinate change."
+            ],
+            [
+              "“Nominal/propped” shorthand",
+              "Refined to nominal reference within staged erection specification, with contractor-determined cable fabrication; no certified loaded or physical unstressed cable claim."
+            ],
+            [
+              "No-camera floating-point summaries",
+              "Raw saved distance quantiles differ from follow-up JSON by at most 0.0000181 ft. Agreement is checked at 0.0001 ft; all reported digits unchanged. No modeled cause is invented."
+            ],
+            [
+              "Weighted versus ordinary quantiles",
+              "Importance cases use midpoint weighted empirical CDF; unweighted posterior tables use NumPy linear quantiles. Sub-millifoot equal-weight differences are recorded, not forced identical."
+            ],
+            [
+              "Wall and interval meanings",
+              "Joint fair crossing and ball-bottom clearance; 5th–95th distance interval; wall scale shorthand defined precisely."
+            ],
+            [
+              "Current impact time",
+              "Saved full trace 2.917 [2.788, 3.049] s replaces earlier primary-only summary; no observation change."
+            ]
+          ],
+          "widths": [
+            145,
+            365
+          ],
+          "small": true,
+          "compact": false
+        },
+        {
+          "type": "p",
+          "text": "The original private audit directly recomputed the selected 26 scenario endpoints and four combined corners from saved outcome/weight arrays, checked derivative/spread arithmetic, confirmed protected observation and empirical-prior inputs, and reconstructed nominal coordinates. The public audit also recomputes all selected endpoints/corners from the included losslessly selected outcomes/weights. Its precise coverage differs from the private audit. Saved convergence/contact diagnostics are distinguished from new packaging checks."
+        },
+        {
+          "type": "p",
+          "text": "No demonstrated material model/numerical error was found, so no new event estimate, geometry prior or physical bound was created. The no-camera 81-node clearance value is taken from its saved follow-up summary; its distance quantiles are independently checked against the retained draws. This explicit verification limit prevents overstating the scope of the final audit."
+        }
+      ]
+    },
+    {
+      "title": "21. Supported conclusions and residual limits",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Review gate",
+            "Established now",
+            "Remaining limitation"
+          ],
+          "rows": [
+            [
+              "Impacted panel/member",
+              "Video and candidate registration strongly support 3L / 3BL / H2–H3 lower tie, upper visible strand",
+              "No exhaustive member posterior; physical strand orientation remains convention-dependent"
+            ],
+            [
+              "Drawing provenance",
+              "Original archive and revision chain checked; key correction incorporated",
+              "Record stamp is not a measured event-state survey"
+            ],
+            [
+              "Datum",
+              "FIELD EL 601 ft; local plan/vertical transform explicit and reproducible",
+              "Digitized bearings and local field plane are not surveyed geodetic coordinates"
+            ],
+            [
+              "Camera registration",
+              "Conditional joint fit, positive depths, withheld foul line; full nuisance treatment retained",
+              "No independent installed-coordinate anchor; replay covariance broad/approximate"
+            ],
+            [
+              "Calibration stability",
+              "Principal numerical target converged; common-profile alternatives locally stable; broader sensitivities quantified",
+              "No supported installed-displacement region over which physical stability can be certified"
+            ]
+          ],
+          "widths": [
+            115,
+            205,
+            190
+          ],
+          "small": true,
+          "compact": false
+        },
+        {
+          "type": "p",
+          "text": "The most defensible available reconstruction is the nominal drawing-based conditional estimate with its finite-model uncertainty, presented alongside the completed geometric diagnostics. The available record set neither proves the loaded correction is large nor proves it negligible. It cannot support a geometry-averaged event posterior, a measured deformation interval or a definitive home-run/no-home-run conclusion independent of nominal geometry."
+        },
+        {
+          "type": "p",
+          "text": "A later revision would need a mapped reference-state interpretation and normally supported positions or a justified displacement envelope for 3BL H1/H2/H3 and fixed 4BL H1/H2/H3, plus the selected 3BL strand’s H2–H3 shape. Temperature/load/roof configuration, member/strand identity, drawing datum, fabrication or prestress conventions and historical-to-event applicability must accompany those values. Corrected geometry must enter camera registration and contact geometry together; adding a deflection to coordinates that already represent loaded geometry could double-count it."
+        },
+        {
+          "type": "p",
+          "text": "LZA analyses and some repair measurements are explicitly described in Pinto–Schmitt; surviving normal-support node outputs, suitable fixed-4BL analyses and surveys are not established by the paper. No outside communication is part of this report. The completed DVD test is retained, and further height fitting would require an independent control network and member-depth identification. Its unreviewed soundtrack remains a records lead only."
+        },
+        {
+          "type": "box",
+          "text": "Completion decision: this is the final technical synthesis of the evidence currently available. The original conditional estimate is retained, its uncertainty scope is stated, and the unresolved installed-state question is preserved as a limitation. No external reply is required to use or review this report. Any later evidence warrants a separately versioned revision."
+        }
+      ]
+    },
+    {
+      "title": "22. Reproducibility and preservation",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "This public repository supports verification of saved results, regeneration of principal tables/figures, and conditional model evaluation from prepared numerical inputs. It is not an end-to-end raw-source reconstruction package. Source recordings, archival scans, the full ASCE paper, the Hunt original, row-level Statcast exports, private correspondence and checkpoint archives are excluded."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Public path",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "scripts/verify_public.py",
+              "Public-only hash and saved-outcome arithmetic audit; distinct from the private 71-check audit"
+            ],
+            [
+              "scripts/reproduce.py",
+              "Four CSV tables and three original plots from saved outcomes/weights"
+            ],
+            [
+              "scripts/check_model.py",
+              "Unchanged target/wall reevaluation at 16 fixed saved states, plus original first-contact tests"
+            ],
+            [
+              "scripts/build_public_report.py",
+              "Rebuild this public edition from included content/figures"
+            ],
+            [
+              "analysis/",
+              "Byte-identical selected scientific implementations; legacy entry points retain their original layout"
+            ],
+            [
+              "data/derived/; data/sensitivity/",
+              "Principal state, 81-node outcomes, no-camera samples and selected scenario weights/outcomes"
+            ],
+            [
+              "data/model_inputs/; data/geometry/",
+              "Prepared camera/contact inputs, nominal dimensions and limited numerical derivatives"
+            ],
+            [
+              "results/authoritative/; sensitivity/; historical/",
+              "Explicit separation of principal results, hypothetical diagnostics and superseded summaries"
+            ],
+            [
+              "docs/; validation/",
+              "Source access, data dictionary, test scope, editorial changes and public-content review"
+            ],
+            [
+              "PUBLIC_MANIFEST.json; docs/asset_origins.json",
+              "Public payload hashes and source-relative provenance; no private storage links"
+            ]
+          ],
+          "widths": [
+            205,
+            305
+          ],
+          "small": true,
+          "compact": false
+        },
+        {
+          "type": "p",
+          "text": "From the repository root with Python 3.12:<br/><font face=\"Mono\">python -m pip install -r requirements.txt<br/>python scripts/verify_public.py<br/>python scripts/reproduce.py</font><br/>Commands write only under ignored build/. Optional model/report requirements and Windows commands are documented in README.md and docs/reproduction.md."
+        },
+        {
+          "type": "p",
+          "text": "All copied model source remains byte-identical. The public report omits two broadcast illustrations, adds author/event provenance, and replaces private-package instructions. Scientific estimates and uncertainty statements are retained. The complete private research archive and original report remain separate and unchanged."
+        },
+        {
+          "type": "p",
+          "text": "Exact raw-source reconstruction additionally requires original footage, the full background-match/calibration evidence tree, matching drawing revisions, the historical comparison-data export and fitted proposal/transport continuation artifacts. Their absence is explicit in docs/full_reconstruction.md; no public command silently downloads or substitutes them."
+        }
+      ]
+    },
+    {
+      "title": "23. Source and calculation register",
+      "blocks": [
+        {
+          "type": "sub",
+          "text": "E1 — Event evidence"
+        },
+        {
+          "type": "p",
+          "text": "Original replay and author-collected annotations, identified by video SHA-256 b97ba6912471482807304bfe6aafb5b65becacf49a989345f23d70f3e0ce7715. Numeric observations are in data/observations/. The recording is excluded; see docs/event_provenance.md for official play links and exact-source qualifications."
+        },
+        {
+          "type": "sub",
+          "text": "G1 — UWM roof plan / datum"
+        },
+        {
+          "type": "p",
+          "text": "Milwaukee Series 53, UWM Archives / Wisconsin Historical Society. S207, Addendum 1 (15 Jul 1997); A3-12 and A3-15 FIELD EL 601 ft. Curated packet hash 41e2539735108c05c27f4633f38f6f4c049666dbcc9a3308339e80b7f4105e9b; original sheets and source ledgers preserved."
+        },
+        {
+          "type": "sub",
+          "text": "G2 — Panel 3"
+        },
+        {
+          "type": "p",
+          "text": "S6.03B, Panel Type 3B (RF), LF similar handed, Addendum 22 (24 Feb 1998). Dimensioned elevation and station/rise transcription in record_geometry.py and record_geometry_candidate.json."
+        },
+        {
+          "type": "sub",
+          "text": "G3 — Panel 4"
+        },
+        {
+          "type": "p",
+          "text": "S6.04B, Addendum 19 (16 Jan 1998); S6.44 detail 7 for distinct fixed-panel bearing context. No movable-panel lifting result transferred to these anchors."
+        },
+        {
+          "type": "sub",
+          "text": "G4 — Erection / cables"
+        },
+        {
+          "type": "p",
+          "text": "S6.80, Addendum 16 (12 Dec 1997), initial/final state and delta table; S6.81 cable details; S6.82, Addendum 25 (18 Mar 1998), work point, bundle, saddle/termination details. S1.00A temperature/erection notes; S6.34 weld-key clarification."
+        },
+        {
+          "type": "sub",
+          "text": "M1 — Measured geometry reconstruction"
+        },
+        {
+          "type": "p",
+          "text": "MEASURED_GEOMETRY_REVIEW, 17 Oct 2026, and its saved source, identity, registration and withheld-foul-line results. Early outcome tables are historical; N1 supersedes their principal sampling summary."
+        },
+        {
+          "type": "sub",
+          "text": "M2 — Flight and inference implementation"
+        },
+        {
+          "type": "p",
+          "text": "camera_uncertainty_model.py; measured_flight_model.py; marginal_flight_model.py; prepare_measured_inputs.py. Original UNCERTAINTY_MODEL_METHODS defines the inherited prior; the measured branch replaces old roof bound, camera templates and auxiliary-time handling as described here."
+        },
+        {
+          "type": "sub",
+          "text": "M3 — Wall / distance implementation"
+        },
+        {
+          "type": "p",
+          "text": "wall_marginal_audit.py and original summarize_camera_uncertainty.py; saved wall_trace.json, BC1.01 plan/page 6. Physical trajectory integrator defines first-ground radius and ball radius. No current external survey is claimed."
+        },
+        {
+          "type": "sub",
+          "text": "N1 — Authoritative numerical follow-up"
+        },
+        {
+          "type": "p",
+          "text": "SAMPLING_FOLLOWUP; transport_extended_202610196 trace, diagnostics and 81-node followup_validation; full_finer_target and followup_decision; no_camera_comparison. Original historical date/file identifiers retained, including continuation names."
+        }
+      ]
+    },
+    {
+      "title": "24. Source register, continued",
+      "blocks": [
+        {
+          "type": "sub",
+          "text": "S1 — Structural interpretation / sensitivity"
+        },
+        {
+          "type": "p",
+          "text": "Structural-interpretation checkpoint (18 Oct 2026): completed upper/bundle/lower reference cases. Geometry-sensitivity checkpoint (29 Oct 2026): selected pairs, combined corners, bounded transport and camera checks. The complete machine-readable sensitivity summary is included unchanged."
+        },
+        {
+          "type": "sub",
+          "text": "L1 — Complete-set source audit"
+        },
+        {
+          "type": "p",
+          "text": "LOADED_STATE_SOURCE_AUDIT, completed 20 Oct 2026 UTC: CD1 plots/DWGs/specifications and CD2 structural PDFs; per-file coverage, failure/recovery and exclusion ledgers. Additional UWM ten-page scan review, 20 Oct 2026. These are qualified negative findings within the supplied corpus."
+        },
+        {
+          "type": "sub",
+          "text": "D1 — DVD fixed-feature test"
+        },
+        {
+          "type": "p",
+          "text": "DVD_FIXED_FEATURE_REGISTRATION_REVIEW, 20 Oct 2026; original DVD2_TOGETHER archive. Direct VOB A frames 1379–1591, C 7499–7585, F 17355–17415 screened for clean controls; separate identity shot and later Hunt scoreboard test. Soundtrack unreviewed."
+        },
+        {
+          "type": "sub",
+          "text": "H1 — District / Hunt"
+        },
+        {
+          "type": "p",
+          "text": "Miller Park Facts, Hunt Construction Group, Job #664, 5/8/01, five pages; supplied District provenance and clarification. DISTRICT_SOURCE_REVIEW (21 Oct 2026) and HUNT_FACTS_REVIEW (27 Oct 2026). A3.26/A3.27, Bulletin 284 (21 Apr 2000); S590/S590A for scoreboard depth/context."
+        },
+        {
+          "type": "sub",
+          "text": "P1 — Lifting paper and reassessment"
+        },
+        {
+          "type": "p",
+          "text": "Christopher Pinto and Kyle Schmitt, “Accounting for Multi-Axial Movement during the Lifting of a Long-Span Roof,” Structures Congress 2005: Metropolis and Beyond, numbered pp. 1–11, DOI 10.1061/40753(171)61. Supplied PDF pp. 4–14; original hash ecc1c53cbb02f09be40bc63143efe22c63e96914d48567a46349f61bff63d31d. Full source/figure ledger and constraint calculations in the 29 Oct 2026 review."
+        },
+        {
+          "type": "sub",
+          "text": "Background structural and stadium sources"
+        },
+        {
+          "type": "p",
+          "text": "The Arup Journal 1/2002, “Miller Park,” pp. 24–33, especially p. 30 Figure 8: lower four-cable tie versus upper hanger/box-chord system. Official broadcast-infrastructure plans identify camera vicinities. Preserved Brewers/MLB and historical 175-ft descriptions remain non-member-specific context; publication preparation adds event-identification links only; no new geometric or trajectory evidence enters the model."
+        },
+        {
+          "type": "sub",
+          "text": "A1 — Final consistency audit"
+        },
+        {
+          "type": "p",
+          "text": "Original private audit_saved_results.py and final_consistency_check.json, 7 November 2026: completed 71-check saved-result audit, no posterior rerun. Public counterpart: scripts/verify_public.py, with its own coverage recorded in docs/reproduction.md and validation/clean_run.json. Do not equate these two audits."
+        },
+        {
+          "type": "p",
+          "text": "Bracketed keys identify the primary source or saved calculation supporting each claim. Source originals are not redistributed in this public edition. Acquisition routes, key revision identifiers, public-path crosswalks and verification limitations are in docs/source_availability.md and docs/asset_origins.json. No source access permission or installed-coordinate validity is implied by a file hash."
+        }
+      ]
+    }
+  ],
+  "licensing_update_date": "2026-11-15",
+  "publication_status": "prepared_for_initial_repository_upload",
+  "repository_url": "https://github.com/riceburger12345/ty-france-roof-reconstruction",
+  "release_date": null,
+  "licensing": {
+    "original_code": "MIT",
+    "original_report_prose_documentation_figures": "CC-BY-4.0",
+    "derived_data": "CC-BY-4.0 only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party sources",
+    "scope_file": "LICENSE_SCOPE.md",
+    "file_map": "LICENSE_MAP.json",
+    "third_party_notices_retained": true
+  },
+  "repository_preparation_date": "2026-12-10"
+}

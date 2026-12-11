@@ -1,0 +1,525 @@
+{
+  "status": "passed",
+  "validation_date": "2026-11-15",
+  "revision": "approved-licensing update",
+  "test_scope": "Fresh ZIP extraction containing public files only; new virtual environment without system site packages, installed from the unchanged requirements-full.txt",
+  "platform": {
+    "system": "Linux",
+    "machine": "x86_64"
+  },
+  "commands": [
+    {
+      "command": "python scripts/verify_public.py",
+      "exit_code": 0,
+      "seconds": 0.808,
+      "output": "PASS: 63 public saved-result checks. No posterior run.\n[333.62465685229495, 351.2856791946168, 367.5826167596641, 0.25237178582394]\n"
+    },
+    {
+      "command": "python scripts/reproduce.py",
+      "exit_code": 0,
+      "seconds": 2.997,
+      "output": "Wrote 4 CSV tables and 3 original figures to build/reproduced. No inference run.\n"
+    },
+    {
+      "command": "python scripts/check_model.py",
+      "exit_code": 0,
+      "seconds": 44.903,
+      "output": "{'status': 'passed', 'saved_state_count': 16, 'fixed_flat_indices': [0, 5119, 10239, 15359, 20479, 25599, 30719, 35839, 40959, 46079, 51199, 56319, 61439, 66559, 71679, 76799], 'max_absolute_errors': {'log_target': 0.0, 'outcomes': 0.0, 'contact_time_s': 0.0, 'coordinate_roundtrip': 4.440892098500626e-16}, 'tolerance': 1e-06, 'original_contact_tests_run': 5, 'new_posterior_run': False, 'camera_recalibration_performed': False, 'runtime': {'python': '3.12.14', 'numpy': '2.3.5', 'scipy': '1.17.0', 'numba': '0.65.1'}}\n.....\n----------------------------------------------------------------------\nRan 5 tests in 0.120s\n\nOK\n"
+    },
+    {
+      "command": "python scripts/build_public_report.py",
+      "exit_code": 0,
+      "seconds": 1.368,
+      "output": "Built build/report/technical_report_public.pdf from 26 planned pages.\n"
+    }
+  ],
+  "tests": [
+    {
+      "check": "Regenerated tables / selected_sensitivity.csv",
+      "passed": true
+    },
+    {
+      "check": "Regenerated tables / principal_results.csv",
+      "passed": true
+    },
+    {
+      "check": "Regenerated tables / joint_corners.csv",
+      "passed": true
+    },
+    {
+      "check": "Regenerated tables / local_slopes.csv",
+      "passed": true
+    },
+    {
+      "check": "Regenerated figures / principal_comparison.png",
+      "passed": true
+    },
+    {
+      "check": "Regenerated figures / local_sensitivities.png",
+      "passed": true
+    },
+    {
+      "check": "Regenerated figures / cumulative_clearance.png",
+      "passed": true
+    },
+    {
+      "check": "Licensed PDF rebuild",
+      "passed": true,
+      "details": {
+        "pages": 26,
+        "text_and_rendered_pixels_identical": true,
+        "embedded_files": 0,
+        "approved_licensing_present": true
+      }
+    },
+    {
+      "check": "Exhaustive file-specific license coverage and third-party exclusions",
+      "passed": true,
+      "files": 186
+    },
+    {
+      "check": "Disposable Git dry-run includes licenses and excludes private/build files",
+      "passed": true,
+      "commit_or_remote_created": false
+    }
+  ],
+  "publication_performed": false,
+  "public_saved_result_audit": {
+    "status": "passed",
+    "audit": "Public saved-result audit; not the original 71-check private audit",
+    "checks": [
+      {
+        "name": "Public manifest payload hashes",
+        "passed": true,
+        "files": 185
+      },
+      {
+        "name": "Principal 81-node outcomes",
+        "passed": true,
+        "max_absolute_error": 0.0,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Report principal",
+        "passed": true,
+        "max_absolute_error": 0.0,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Fair landing is a different quantity",
+        "passed": true,
+        "max_absolute_error": 0.0,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Impact time quantiles",
+        "passed": true,
+        "max_absolute_error": 0.0,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Wall 81 minus 21 node mean",
+        "passed": true,
+        "max_absolute_error": 0.0,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "No-camera distance quantiles (saved rounding tolerance)",
+        "passed": true,
+        "max_absolute_error": 1.7674195532890735e-05,
+        "tolerance": 0.0001
+      },
+      {
+        "name": "Median shift",
+        "passed": true,
+        "max_absolute_error": 0.0,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Interval width reduction",
+        "passed": true,
+        "max_absolute_error": 0.0,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Clearance shift, percentage points",
+        "passed": true,
+        "max_absolute_error": 0.0,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "3BL nominal nodes",
+        "passed": true,
+        "max_absolute_error": 0.0,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "4BL nominal nodes",
+        "passed": true,
+        "max_absolute_error": 0.0,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Four nominal strands",
+        "passed": true,
+        "max_absolute_error": 0.0,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Collision radius ft",
+        "passed": true,
+        "max_absolute_error": 0.0,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Saved diagnostics reconciliation: rank_folded_split_rhat",
+        "passed": true,
+        "max_absolute_error": 0.0,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Saved diagnostics reconciliation: bulk_ess",
+        "passed": true,
+        "max_absolute_error": 0.0,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Saved diagnostics reconciliation: tail_ess",
+        "passed": true,
+        "max_absolute_error": 0.0,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Sensitivity baseline",
+        "passed": true,
+        "max_absolute_error": 0.0,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Scenario shared_z_m1d5",
+        "passed": true,
+        "max_absolute_error": 0.0,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Scenario shared_z_p1d5",
+        "passed": true,
+        "max_absolute_error": 0.0,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Slope shared_z",
+        "passed": true,
+        "max_absolute_error": 0.0,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Scenario differential_z_m0d5",
+        "passed": true,
+        "max_absolute_error": 1.1102230246251565e-16,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Scenario differential_z_p0d5",
+        "passed": true,
+        "max_absolute_error": 6.661338147750939e-16,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Slope differential_z",
+        "passed": true,
+        "max_absolute_error": 5.551115123125783e-16,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Scenario 3BL_z_m0d5",
+        "passed": true,
+        "max_absolute_error": 5.684341886080802e-14,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Scenario 3BL_z_p0d5",
+        "passed": true,
+        "max_absolute_error": 7.771561172376096e-16,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Slope 3BL_z",
+        "passed": true,
+        "max_absolute_error": 5.684341886080802e-14,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Scenario 4BL_z_m1",
+        "passed": true,
+        "max_absolute_error": 4.996003610813204e-16,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Scenario 4BL_z_p1",
+        "passed": true,
+        "max_absolute_error": 3.3306690738754696e-16,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Slope 4BL_z",
+        "passed": true,
+        "max_absolute_error": 4.163336342344337e-16,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Scenario 3BL_slope_z_m1",
+        "passed": true,
+        "max_absolute_error": 5.684341886080802e-14,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Scenario 3BL_slope_z_p1",
+        "passed": true,
+        "max_absolute_error": 5.684341886080802e-14,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Slope 3BL_slope_z",
+        "passed": true,
+        "max_absolute_error": 5.684341886080802e-14,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Scenario 4BL_slope_z_m1",
+        "passed": true,
+        "max_absolute_error": 5.551115123125783e-16,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Scenario 4BL_slope_z_p1",
+        "passed": true,
+        "max_absolute_error": 1.942890293094024e-16,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Slope 4BL_slope_z",
+        "passed": true,
+        "max_absolute_error": 3.7470027081099033e-16,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Scenario 3BL_H2_z_m0d5",
+        "passed": true,
+        "max_absolute_error": 6.938893903907228e-16,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Scenario 3BL_H2_z_p0d5",
+        "passed": true,
+        "max_absolute_error": 5.684341886080802e-14,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Slope 3BL_H2_z",
+        "passed": true,
+        "max_absolute_error": 5.684341886080802e-14,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Scenario 4BL_H2_z_m1",
+        "passed": true,
+        "max_absolute_error": 5.684341886080802e-14,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Scenario 4BL_H2_z_p1",
+        "passed": true,
+        "max_absolute_error": 2.7755575615628914e-17,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Slope 4BL_H2_z",
+        "passed": true,
+        "max_absolute_error": 2.842170943040401e-14,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Scenario 3BL_transverse_m0d5",
+        "passed": true,
+        "max_absolute_error": 1.1368683772161603e-13,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Scenario 3BL_transverse_p0d5",
+        "passed": true,
+        "max_absolute_error": 5.684341886080802e-14,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Slope 3BL_transverse",
+        "passed": true,
+        "max_absolute_error": 1.7053025658242404e-13,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Scenario 4BL_transverse_m1",
+        "passed": true,
+        "max_absolute_error": 6.938893903907228e-16,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Scenario 4BL_transverse_p1",
+        "passed": true,
+        "max_absolute_error": 4.440892098500626e-16,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Slope 4BL_transverse",
+        "passed": true,
+        "max_absolute_error": 5.689893001203927e-16,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Scenario 3BL_along_m0d5",
+        "passed": true,
+        "max_absolute_error": 1.7053025658242404e-13,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Scenario 3BL_along_p0d5",
+        "passed": true,
+        "max_absolute_error": 5.684341886080802e-14,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Slope 3BL_along",
+        "passed": true,
+        "max_absolute_error": 2.2737367544323206e-13,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Scenario 4BL_along_m1",
+        "passed": true,
+        "max_absolute_error": 5.684341886080802e-14,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Scenario 4BL_along_p1",
+        "passed": true,
+        "max_absolute_error": 5.684341886080802e-14,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Slope 4BL_along",
+        "passed": true,
+        "max_absolute_error": 5.684341886080802e-14,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Scenario 3BL_bow_z_m0d25",
+        "passed": true,
+        "max_absolute_error": 7.771561172376096e-16,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Scenario 3BL_bow_z_p0d25",
+        "passed": true,
+        "max_absolute_error": 4.718447854656915e-16,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Slope 3BL_bow_z",
+        "passed": true,
+        "max_absolute_error": 6.106226635438361e-16,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Corner joint_budget_m0d0833333",
+        "passed": true,
+        "max_absolute_error": 3.3306690738754696e-16,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Corner joint_budget_p0d0833333",
+        "passed": true,
+        "max_absolute_error": 7.771561172376096e-16,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Corner spread 1.0 inch",
+        "passed": true,
+        "max_absolute_error": 1.1102230246251565e-15,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Corner joint_budget_m0d166667",
+        "passed": true,
+        "max_absolute_error": 2.7755575615628914e-16,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Corner joint_budget_p0d166667",
+        "passed": true,
+        "max_absolute_error": 5.551115123125783e-16,
+        "tolerance": 1e-09
+      },
+      {
+        "name": "Corner spread 2.0 inch",
+        "passed": true,
+        "max_absolute_error": 2.7755575615628914e-16,
+        "tolerance": 1e-09
+      }
+    ],
+    "principal_q05_median_q95_probability": [
+      333.62465685229495,
+      351.2856791946168,
+      367.5826167596641,
+      0.25237178582394
+    ],
+    "runtime": {
+      "python": "3.12.14",
+      "numpy": "2.3.5"
+    },
+    "scope_limits": [
+      "No inference, camera optimization, or new geometry is run.",
+      "No-camera 81-node wall probability is a saved summary; its distance quantiles are independently recomputed.",
+      "Convergence and fine-step diagnostics are reconciled saved results here; not recomputed by this command.",
+      "Selected scenario outcomes and weights are independently summarized; transformed states and calibration raw matches are excluded.",
+      "Source interpretation and installed geometry cannot be verified from a hash."
+    ]
+  },
+  "model_compatibility": {
+    "status": "passed",
+    "saved_state_count": 16,
+    "fixed_flat_indices": [
+      0,
+      5119,
+      10239,
+      15359,
+      20479,
+      25599,
+      30719,
+      35839,
+      40959,
+      46079,
+      51199,
+      56319,
+      61439,
+      66559,
+      71679,
+      76799
+    ],
+    "max_absolute_errors": {
+      "log_target": 0.0,
+      "outcomes": 0.0,
+      "contact_time_s": 0.0,
+      "coordinate_roundtrip": 4.440892098500626e-16
+    },
+    "tolerance": 1e-06,
+    "original_contact_tests_run": 5,
+    "new_posterior_run": false,
+    "camera_recalibration_performed": false,
+    "runtime": {
+      "python": "3.12.14",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "numba": "0.65.1"
+    }
+  }
+}

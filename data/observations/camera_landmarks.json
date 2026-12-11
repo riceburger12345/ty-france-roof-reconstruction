@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "video_sha256": "b97ba6912471482807304bfe6aafb5b65becacf49a989345f23d70f3e0ce7715",
+  "frame_index": 0,
+  "pixel_origin": "top left; x right, y down",
+  "image_width": 1920,
+  "image_height": 1080,
+  "status": "pixel_annotations_only_requires_geometric_validation",
+  "world_coordinates": null,
+  "landmarks": {
+    "home_plate_rear_tip": {
+      "status": "not_visible",
+      "pixel_xy": null,
+      "world_xyz": null,
+      "review_status": "unvalidated"
+    },
+    "first_base_center": {
+      "status": "clicked",
+      "pixel_xy": [
+        1848,
+        375
+      ],
+      "world_xyz": null,
+      "review_status": "unvalidated"
+    },
+    "second_base_center": {
+      "status": "clicked",
+      "pixel_xy": [
+        655,
+        312
+      ],
+      "world_xyz": null,
+      "review_status": "unvalidated"
+    },
+    "pitching_rubber_center": {
+      "status": "not_visible",
+      "pixel_xy": null,
+      "world_xyz": null,
+      "review_status": "unvalidated"
+    },
+    "third_base_center": {
+      "status": "not_visible",
+      "pixel_xy": null,
+      "world_xyz": null,
+      "review_status": "unvalidated"
+    },
+    "first_foul_line_near": {
+      "status": "clicked",
+      "pixel_xy": [
+        898,
+        561
+      ],
+      "world_xyz": null,
+      "review_status": "unvalidated"
+    },
+    "first_foul_line_far": {
+      "status": "clicked",
+      "pixel_xy": [
+        1812,
+        389
+      ],
+      "world_xyz": null,
+      "review_status": "unvalidated"
+    },
+    "third_foul_line_near": {
+      "status": "clicked",
+      "pixel_xy": [
+        461,
+        576
+      ],
+      "world_xyz": null,
+      "review_status": "unvalidated"
+    },
+    "third_foul_line_far": {
+      "status": "clicked",
+      "pixel_xy": [
+        31,
+        511
+      ],
+      "world_xyz": null,
+      "review_status": "unvalidated"
+    }
+  }
+}

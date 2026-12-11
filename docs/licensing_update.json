@@ -1,0 +1,120 @@
+{
+  "status": "approved_licenses_applied",
+  "approval_and_update_date": "2026-11-15",
+  "release_date": null,
+  "repository_url": null,
+  "publication_status": "unpublished",
+  "licenses": {
+    "original_code": "MIT",
+    "original_report_prose_documentation_figures": "CC-BY-4.0",
+    "original_derived_data": "CC-BY-4.0 only to the extent Evan Su holds applicable rights"
+  },
+  "no_ownership_of_bare_facts_claimed": true,
+  "third_party_sources_not_licensed": true,
+  "third_party_notices_retained": true,
+  "license_texts": [
+    {
+      "path": "LICENSES/MIT.txt",
+      "sha256": "cacdae3ed4c40052919a22a153e24116aba5c69a6c38cf40b0331c6b4d7cec75",
+      "source": "https://github.com/spdx/license-list-data/blob/main/text/MIT.txt",
+      "change": "Copyright line completed as 2026 Evan Su; terms otherwise unchanged"
+    },
+    {
+      "path": "LICENSES/CC-BY-4.0.txt",
+      "sha256": "2ade8c89b8bbe0d859b124a9e47032c8494022f43091e8278ae8e2554a292196",
+      "source": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
+      "change": "Complete web-retrieved plaintext; reader line labels removed, wording retained"
+    }
+  ],
+  "citation_schema_validation": "CFF 1.2.0 passed",
+  "citation_schema_source": "https://github.com/citation-file-format/citation-file-format/blob/1.2.0/schema.json",
+  "citation_scope_note": "CFF blanket license array omitted because the schema defines arrays as OR; file-specific grants are described in message and LICENSE_SCOPE.md / LICENSE_MAP.json.",
+  "original_files_changed": [
+    {
+      "path": "CITATION.cff",
+      "change": "updated",
+      "prior_sha256": "b640474aa0adc7ca5412013ad9d5dac3c4bddfc85ddbcdab4bcc58fd00753fc0",
+      "new_sha256": "ff5144ef2cacd280946cbf768f54e990330b743190a13d8da141513bde38d779"
+    },
+    {
+      "path": "LICENSE_PROPOSAL.md",
+      "change": "removed",
+      "prior_sha256": "c41bced70c58b504b491370c7c20904c18d331d49b30b1a7502d52a466665db6",
+      "new_sha256": null
+    },
+    {
+      "path": "PUBLIC_MANIFEST.json",
+      "change": "updated",
+      "prior_sha256": "ab08fd232456542171ad98b03842a2e7c84800a58c3624dbf8c70e8cc4c41ea7",
+      "hash_note": "Generated review/manifest; current payload hashes are in PUBLIC_MANIFEST.json, which excludes itself. No circular hash claim is made here."
+    },
+    {
+      "path": "README.md",
+      "change": "updated",
+      "prior_sha256": "88eedb60c377979f5d5e56c5791e4de88b81e99edeea9f0b5ff4fcf6ac717b6f",
+      "new_sha256": "2542db046d97d919bce797fc6bd4c505d9e339cf34573cc9eb7543d5e437c694"
+    },
+    {
+      "path": "RELEASE_NOTES_v1.md",
+      "change": "updated",
+      "prior_sha256": "528a8f2209f11fbe8e838bc47ac58ab29ea3b4b7d68a00bac6249a50b8cbb3f3",
+      "new_sha256": "794608d04ace99ba8d45fd21252e8a8d24412d9b3b780621e5010adc7de98e65"
+    },
+    {
+      "path": "docs/public_asset_review.json",
+      "change": "updated",
+      "prior_sha256": "3700536dbbebcaf5cc8724175a54bdad675d6350b59e874760dd1d4d493f83ef",
+      "hash_note": "Generated review/manifest; current payload hashes are in PUBLIC_MANIFEST.json, which excludes itself. No circular hash claim is made here."
+    },
+    {
+      "path": "docs/public_content_review.md",
+      "change": "updated",
+      "prior_sha256": "aff761215465b580d1b7133d9baa8e03f67082e03749dc36554efb725d2ca12b",
+      "new_sha256": "d4c3c5df552c1c783897fcc5eccaad973e3eaf1a3eb87fe02b6baab508da6a88"
+    },
+    {
+      "path": "docs/public_edition_changes.md",
+      "change": "updated",
+      "prior_sha256": "9fcde23398ccce3572e0f63ed9f4ffe82ce7aa756f84d130af2fb7973814b5b6",
+      "new_sha256": "e0f981434ab35f662ddda8e79eb33fa28f956a782de30ad8de18a9ccc2537dad"
+    },
+    {
+      "path": "docs/source_availability.md",
+      "change": "updated",
+      "prior_sha256": "02c0abc9444a212ddee9e69885668cc20fa0f243f2a79c4f64550185ecc37064",
+      "new_sha256": "744418812184314d937ba4c42d34c6881d537a4152465ac4410fe0ee0665866f"
+    },
+    {
+      "path": "docs/windows_github.md",
+      "change": "updated",
+      "prior_sha256": "f821607f0eb1288d8b72f935eadc7a8929860c690f2a43d23834d07c567eebc6",
+      "new_sha256": "90cc9b099ae0de205df0f986702fd35188328c82ba71a9260f2d8187a8d0b5d5"
+    },
+    {
+      "path": "reports/report_content_public.json",
+      "change": "updated",
+      "prior_sha256": "11ccfc05cc628edf25391a0712faa819a78c94876ee9e7e9e78f323c2853c449",
+      "new_sha256": "ef84026600583e9c2f7bf6e9089defd222d6e17b8dd3926c5b4af5084fd57f6d"
+    },
+    {
+      "path": "reports/technical_report_public.pdf",
+      "change": "updated",
+      "prior_sha256": "74d75c8b70c7435cc34ded6697526d850ce5836f20c7b85e2579332b31dc8dde",
+      "new_sha256": "88d330837047ea87eaebe4a1b82907c2d26cfc5c3259cd433f1ef31d5cc84b9e"
+    },
+    {
+      "path": "third_party/README.md",
+      "change": "updated",
+      "prior_sha256": "d302b2ce877aabfe9eafba22bfaf58a8a8cd44a27d534603239dea8b4f681e1f",
+      "new_sha256": "bc9e9944d455f66ee4d43712753ff41d05308a2efcd9047f04fa0d943cee0076"
+    },
+    {
+      "path": "validation/clean_run.json",
+      "change": "updated",
+      "prior_sha256": "d5775973dd1795bce9a8312e9c5004b97899c0ee18ffd85b49a80e893b756392",
+      "new_sha256": "8387e87b6e7aa21935d4e079bff084e0ae44e55340e86896ce0f7240145098a6"
+    }
+  ],
+  "scientific_preservation_record": "validation/licensing_preservation.json",
+  "clean_test_record": "validation/clean_run.json"
+}

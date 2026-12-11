@@ -1,0 +1,6 @@
+# Optional source-reconstruction tools; installing these does not obtain omitted inputs.
+-r requirements-model.txt
+-r requirements-report.txt
+opencv-python-headless==4.14.0.94
+pandas==2.3.3
+PyMuPDF==1.26.6

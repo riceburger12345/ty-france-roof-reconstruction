@@ -1,0 +1,34 @@
+{
+  "status": "conditional_numerical_check_passed_geometry_unresolved",
+  "numerical_criteria": {
+    "all_monitored_rank_folded_split_rhat_below": 1.01,
+    "minimum_bulk_and_tail_ess": 400,
+    "wall_probability_mcse_below": 0.005,
+    "finer_target_distance_quantile_shift_below_ft": 0.1,
+    "finer_target_wall_probability_shift_below": 0.001
+  },
+  "numerical_check_passed": true,
+  "maximum_rhat": 1.008194190177531,
+  "minimum_bulk_ess": 4417.1418195950755,
+  "minimum_tail_ess": 2186.5741580066274,
+  "wall_probability": 0.25237178582394,
+  "wall_probability_mcse": 0.0026736060344616872,
+  "distance_quantiles_ft": [
+    333.62465685229495,
+    337.2593887211147,
+    351.2856791946168,
+    364.0814796139716,
+    367.5826167596641
+  ],
+  "median_shift_vs_no_camera_ft": 38.151469303012504,
+  "central_90_width_reduction_fraction": 0.48127956195814414,
+  "final_event_estimate_accepted": false,
+  "reason_final_not_accepted": "Loaded 3BL H2-H3 cable centerline and S603B profile-line reference remain unverified; numerical convergence does not certify installed geometry.",
+  "previous_profile_sensitivity_results": "preserved unchanged; not resampled by this follow-up",
+  "frame_impact_transition": 1246,
+  "frozen_archive_unchanged": true,
+  "run": "results/sampling_followup/runs/transport_extended_202610196.npz",
+  "integration_check_passed": true,
+  "full_finer_step_invalid_draws": 9,
+  "full_finer_step_invalid_fraction": 0.0001171875
+}

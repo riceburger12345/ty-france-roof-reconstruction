@@ -1,0 +1,27 @@
+{
+  "max_physical_roundtrip_error": 2.2737367544323206e-13,
+  "finite_difference_transport_jacobian_determinants": [
+    0.9999999999794486,
+    0.99999999998976,
+    0.9999999999828066,
+    0.9999999999974297
+  ],
+  "max_fast_wall_difference": 1.318944953254686e-13,
+  "iid_diagnostic": {
+    "rank_folded_split_rhat": 1.0001469652841068,
+    "bulk_ess": 31340.92599014205,
+    "tail_ess": 30519.45746122883,
+    "mean_ess": 31335.968387184817,
+    "mean_mcse": 0.005630187516656042,
+    "mean": -0.006972713375146185
+  },
+  "stationary_ar1_rho_0_8_diagnostic": {
+    "rank_folded_split_rhat": 1.0025674107665914,
+    "bulk_ess": 3027.8304005841314,
+    "tail_ess": 6589.358322897514,
+    "mean_ess": 3026.7020080423563,
+    "mean_mcse": 0.01819198796076075,
+    "mean": -0.02896053170148876
+  },
+  "deliberately_shifted_chain_rhat": 2.318533512103003
+}

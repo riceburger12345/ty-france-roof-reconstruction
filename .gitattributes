@@ -1,0 +1,6 @@
+# Keep hash-verified source/data text byte-stable on Windows.
+* -text
+*.pdf binary
+*.png binary
+*.npz binary
+*.npy binary

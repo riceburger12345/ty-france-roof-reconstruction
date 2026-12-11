@@ -1,0 +1,2418 @@
+{
+  "status": "passed",
+  "review_date": "2026-12-10",
+  "scope": "Every public payload except this review and the manifest, which are separately generated/reviewed metadata; build/cache/Git directories excluded.",
+  "assets": [
+    {
+      "path": ".gitattributes",
+      "bytes": 122,
+      "sha256": "cc4b8cc1cf3633e7c1ba0e305d023a0ee655770d9cb0dd5034c4a3084ce4c94e",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 505,
+      "sha256": "3eb70be4b03628f011190d4667baec729055771db8aa07e214ecd4508603d44d",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 1350,
+      "sha256": "04f8188a873775f0c0bd650ac3a1fb59eba43ee71ee73294dd21bb2ab37550b2",
+      "review": "Repository-address/editorial metadata and license coverage reviewed; no private material added",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": false
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1273,
+      "sha256": "74e23cf8a0d887e1ce3d2f68b256c189da48421cbf9e0917f66c7b19e8da01b2",
+      "review": "Repository-address/editorial metadata and license coverage reviewed; no private material added",
+      "license_scope": {
+        "kind": "original_prose_or_figure",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+      },
+      "prior_content_review_reused_after_hash_verification": false
+    },
+    {
+      "path": "LICENSES/CC-BY-4.0.txt",
+      "bytes": 18615,
+      "sha256": "2ade8c89b8bbe0d859b124a9e47032c8494022f43091e8278ae8e2554a292196",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "standard_license_text",
+        "author_license": null,
+        "scope": "Standard legal terms, not claimed as original author prose. CC public-license text is CC0; MIT text is the licensing notice for scoped original code."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "LICENSES/MIT.txt",
+      "bytes": 1064,
+      "sha256": "cacdae3ed4c40052919a22a153e24116aba5c69a6c38cf40b0331c6b4d7cec75",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "standard_license_text",
+        "author_license": null,
+        "scope": "Standard legal terms, not claimed as original author prose. CC public-license text is CC0; MIT text is the licensing notice for scoped original code."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "LICENSES/README.md",
+      "bytes": 1380,
+      "sha256": "ecb979d5b86c351f1612c6e09ea9c5489fdf86a0fcf602de0980c56a64488264",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_prose_or_figure",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "LICENSE_MAP.json",
+      "bytes": 61640,
+      "sha256": "f5ee50622d6c963fc306157bf046f489ec16cc70b81cb65ca78805e70c080899",
+      "review": "Repository-address/editorial metadata and license coverage reviewed; no private material added",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": false
+    },
+    {
+      "path": "LICENSE_SCOPE.md",
+      "bytes": 6018,
+      "sha256": "b2d563762a8b845c339e272b7d9825ec3558d25f355ffea46edc4f62fa1c6630",
+      "review": "Repository-address/editorial metadata and license coverage reviewed; no private material added",
+      "license_scope": {
+        "kind": "original_prose_or_figure",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+      },
+      "prior_content_review_reused_after_hash_verification": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 9607,
+      "sha256": "2a3c03d60f8e1c28b2bf2450f43ef1894c739409f0c12da17da1b0572cbdec87",
+      "review": "Repository-address/editorial metadata and license coverage reviewed; no private material added",
+      "license_scope": {
+        "kind": "original_prose_or_figure",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+      },
+      "prior_content_review_reused_after_hash_verification": false
+    },
+    {
+      "path": "RELEASE_NOTES_v1.md",
+      "bytes": 4097,
+      "sha256": "94c2b809096256441effb415ce61226c6288cae61b861586f2e6ea2160b22527",
+      "review": "Repository-address/editorial metadata and license coverage reviewed; no private material added",
+      "license_scope": {
+        "kind": "original_prose_or_figure",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+      },
+      "prior_content_review_reused_after_hash_verification": false
+    },
+    {
+      "path": "analysis/README.md",
+      "bytes": 2635,
+      "sha256": "be80171ae55d846a646c937b124b563d71c56d605b20fae069cefbbdc38e0457",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_prose_or_figure",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/camera/camera_uncertainty_model.py",
+      "bytes": 9792,
+      "sha256": "5d5f4b36a9c1c0dd0be6ca42cc3b67fcf41cd0b183f8eb26446a3e85e49a73ec",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/camera/check_additional_camera_links.py",
+      "bytes": 6896,
+      "sha256": "732c5343395675a62e54ef24b66c502fd20790adb38d77b2c860c378f44b57d4",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/camera/check_camera_landmarks.py",
+      "bytes": 5742,
+      "sha256": "19255e5370dd5d52ff8ce1a88b8f96754e4b03ea00532386df464f63297d33bb",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/camera/check_cross_view_roof.py",
+      "bytes": 5577,
+      "sha256": "d3bf3cd38751f141ab8522b2b6d866c40810d8a049de7004c204dc2e910bf938",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/camera/check_wide_view_chain.py",
+      "bytes": 6255,
+      "sha256": "c8b5814310eefc0909a0a3d9cd654e4f3988b3fcc73d2d1f0926f6e43299dd71",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/camera/check_wide_view_landmark.py",
+      "bytes": 5729,
+      "sha256": "a1b62f86028e4f648a1dd6ce5becec928df6a1a0f39452a793117dd4c6a94451",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/camera/check_withheld_foul_line.py",
+      "bytes": 6688,
+      "sha256": "6f8bde36ab738188f732b9e688024421e7536c8b613ec6b4073ffbfee500c83d",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/camera/compare_sportsnet_replay.py",
+      "bytes": 5657,
+      "sha256": "06d879a91dbd5055b37cb6832b5f03371419140355049cf14c29f7c35e3c65c7",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/camera/fit_rotation_zoom.py",
+      "bytes": 5542,
+      "sha256": "72b69498b629b29da5d6e3256e54afe816e5470096b07df0d49728cab8b8e4f9",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/camera/lens_geometry.py",
+      "bytes": 1624,
+      "sha256": "bde24853669d0834c13b781fb47b469e6658fc4be1ebac8d2e7fdbbc25ef26b1",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/camera/prepare_camera_uncertainty_inputs.py",
+      "bytes": 7459,
+      "sha256": "59190d46fd161535a57dfcb498b2e3c73fb611b5a2596d7e75a69fb90b62bba6",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/camera/propagate_roof_motion_uncertainty.py",
+      "bytes": 2403,
+      "sha256": "9bd8f679061634b081ef9eefad9244d0822709877f1dd524746ab71894128f4f",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/camera/refine_camera_joint.py",
+      "bytes": 17891,
+      "sha256": "ba7a910b44d14cf522f61ad0a716d8f6f079ae0a05fd40a3b63b0faf58dd2028",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/camera/register_broadcast_plans.py",
+      "bytes": 8825,
+      "sha256": "c8c53164efc1fd36de9848e08d14a46ba25dbfccdb61573dc64e952e3f822902",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/camera/run_camera_uncertainty.py",
+      "bytes": 7595,
+      "sha256": "4bf622631323c3c9d3d4d74f89cf5d56aeff2ec7be49ef2e20a7e3c31fac8b96",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/camera/summarize_camera_uncertainty.py",
+      "bytes": 3731,
+      "sha256": "b67c725216322d31bac045ebcccf7a30bfd5493c32b4e0f76365fd33d15a53fd",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/camera/track_background.py",
+      "bytes": 7841,
+      "sha256": "45029813abad0666fc055ed741795acc30f136046ed68c72a098d2e80a840aa6",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/camera/track_roof_enhanced.py",
+      "bytes": 8186,
+      "sha256": "cfff6194f729f95e1f271a336926b223c84c0206105564bcb390d3b1aa93449f",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/camera/track_roof_flow.py",
+      "bytes": 6007,
+      "sha256": "2f9ce38ad570ee696771b68af31c512ac65067939375b4281c07532f4d3465d4",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/measured/camera_line_coordinates.py",
+      "bytes": 1889,
+      "sha256": "eb48675f9a3f901ded7f828b357b5af8c117f4e14e9ce2b4a1f4b5879ab734f9",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/measured/check_full_finer_target.py",
+      "bytes": 2506,
+      "sha256": "a1041c872a4963b8131cc8680b7005203e7c38f148f167709e8569a4ec32941a",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/measured/check_posterior_sensitivity.py",
+      "bytes": 4148,
+      "sha256": "8cf1f492dbe3b1cbad0515f783849bab4b60fd86a9b147a4900de9ebbb53cc20",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/measured/check_registration.py",
+      "bytes": 3938,
+      "sha256": "2189ae559bc96276bd090601c10bf9b8932ab291c6458b1d1e90a36c824220b4",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/measured/identify_member.py",
+      "bytes": 3419,
+      "sha256": "f463a9c240c0ce235c87982e0320959b76fdd5b465d9361c413ef2943156f9cc",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/measured/independence_proposal.py",
+      "bytes": 4979,
+      "sha256": "2b16177dc8411ffeaca1f4b6b41d9d532d7c5cf838491a20a817bbcb8dd4b46c",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/measured/independent_importance_check.py",
+      "bytes": 2764,
+      "sha256": "f2ca23ab4cd6e71055980cc459d1a7a6ca476d6c35ef15eff4d84202a02f5c99",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/measured/marginal_flight_model.py",
+      "bytes": 4991,
+      "sha256": "42e5d0d0d58e5ebc837b0dcb1bb29eac69db3375ec0df4106457f976d4ffa023",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/measured/measured_flight_model.py",
+      "bytes": 5179,
+      "sha256": "bc3137eba026d5587aed0730354a86bfea133cd671371e0abf29c3c26a1c25d4",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/measured/polynomial_transport.py",
+      "bytes": 2236,
+      "sha256": "9a4cd923ee53b88ac47b65557004b9db8c06b60ff4fc54164bb6f12edce318be",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/measured/posterior_fit_diagnostics.py",
+      "bytes": 3541,
+      "sha256": "368503345ae5a0586631d3fd7511311afe886827b7aa789508a5cc44163b187f",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/measured/prepare_measured_inputs.py",
+      "bytes": 6254,
+      "sha256": "32ee1bb3ff29f5a4c4938153a7021bfbcec93e9c726b5c3b0193ef6a2a60facb",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/measured/record_geometry.py",
+      "bytes": 4341,
+      "sha256": "55a3e4999694398567542938837b8e4de194aba37552bd7067c6d34edd70114b",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/measured/refine_with_measured_roof.py",
+      "bytes": 18990,
+      "sha256": "74292454200ca1d38b51726892cd8375ffe7038334c2f78e873e6309f7043dc0",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/measured/run_independence_sampler.py",
+      "bytes": 5444,
+      "sha256": "3ff0a6c79d28d3ec3108839fac68d184300725f2b9dfd0e5b259bbeb281496ab",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/measured/run_marginal_sampler.py",
+      "bytes": 5265,
+      "sha256": "14934b87bf2438aa95f42b3a97b97a20fae18ba4c630faf4a0f1623b783910bc",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/measured/run_measured_inference.py",
+      "bytes": 6945,
+      "sha256": "c870f1d795b4e767fc774b3dc968b636d8180a69b32842eaea989afa07bc54dd",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/measured/sampling_diagnostics.py",
+      "bytes": 4289,
+      "sha256": "8e7e4741ab225a2d3c1c0b308bddde178e3695e736cc48bd2f693cc2831b64eb",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/measured/test_first_contact.py",
+      "bytes": 1299,
+      "sha256": "e2cc26f19b9cd3a73c0fbc1e22177826413271c8f26cf7475bf6cf28db20d1cc",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/measured/test_marginal_coordinates.py",
+      "bytes": 2454,
+      "sha256": "bff1c552dc1a1aadb7ad56806a4858d7942b5d153342cb261042b5b4fa199a34",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/measured/validate_measured_posterior.py",
+      "bytes": 4243,
+      "sha256": "3684416fa5271799536e1230a9eedc49b51a8d0583defab4360120670782e2df",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/measured/validate_sampling_followup.py",
+      "bytes": 4829,
+      "sha256": "2b2a3cbab27082d415581e3a189e1b37387df5395a111479de397d3d6ac8434c",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/measured/wall_marginal_audit.py",
+      "bytes": 4975,
+      "sha256": "0acb44c22c6ac9413ef34d69f9637885745af3a49a73d27695becd5a4153d6ae",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/sensitivity/assemble_results.py",
+      "bytes": 8019,
+      "sha256": "cffd8cd113c1200865f9d8f6b48f4d2327b92a9cd95a57541ba43f7ff920a27d",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/sensitivity/audit_source_support.py",
+      "bytes": 1804,
+      "sha256": "51d90adb385be1a240c30ce25b81eceabbfa29eff8a0ce2503946d7ab88166d6",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/sensitivity/bootstrap.py",
+      "bytes": 624,
+      "sha256": "d0e2ddebecc82916e4524775126951537cd28e0ba4f3df8f508cdf37324d32dc",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/sensitivity/bowed_model.py",
+      "bytes": 6221,
+      "sha256": "54dbb8b618b2436fa968a5b42a21c007f6c76e23b39f84fe51525abd13eb09d6",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/sensitivity/calibrator.py",
+      "bytes": 19175,
+      "sha256": "cb54fd732089bbcdde1b3fecb1e0c48337278054fd287e2aa72eef2bdbecab08",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/sensitivity/contact_transport.py",
+      "bytes": 4854,
+      "sha256": "1d969a51f709f83c5eb9211f8ba447503ecd1059021de24a5e741792ea509b9b",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/sensitivity/evaluate_sensitivity.py",
+      "bytes": 10065,
+      "sha256": "56c62bc579574ad0b6cf24744e75ac1db380781b27d8cfc38b729986cb711305",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/sensitivity/improve_proposal.py",
+      "bytes": 1282,
+      "sha256": "d8fcbebcd2dce988b16079a5ef08df027664cc02c0d5ac50ffeacad054cea38b",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/sensitivity/joint_accuracy_checks.py",
+      "bytes": 2191,
+      "sha256": "291176261e19f00a0ebcf44c58ef318008fa9e9a133cfb85006c5f5223d738ed",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/sensitivity/prepare_case.py",
+      "bytes": 3619,
+      "sha256": "311c3ca620da3ebcc457a5ab53c0f19f670e2cf3d6db7050b39ee073161c27f6",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/sensitivity/refine_local_grid.py",
+      "bytes": 802,
+      "sha256": "1632c802543aef646f3564f911ecd9ff0988bf966682e746b4c920d845dc9b2c",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/sensitivity/run_bounded_grid.py",
+      "bytes": 1605,
+      "sha256": "46bdaf84b7a7e042264be6f5971c15048a1971a4191f133819cf6d3ae424fb3f",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/sensitivity/run_bow_cases.py",
+      "bytes": 1764,
+      "sha256": "4cb6c3a4d62d512301df1993cdd05228b4c46f6e890c2d17dbbd7fdc0a452885",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/sensitivity/run_calibrations.py",
+      "bytes": 872,
+      "sha256": "50f6cd45b5f4c29568698d85c084e069d8b37303ea7826dbc33570f185a7e26f",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/sensitivity/run_importance.py",
+      "bytes": 684,
+      "sha256": "14e4ea73399f95b86ccbde020ee36debae8a2a88cab4ae891e9ee6a0eb4e9257",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/sensitivity/run_tube_grid.py",
+      "bytes": 982,
+      "sha256": "d2cb2cb1f1433903c3d8ffad0995464e12128dd0c389f6549046b3dab57905b0",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/sensitivity/scenarios.py",
+      "bytes": 2518,
+      "sha256": "f658dcc0383d5b5fa266dfafb4c68e01b7ccb81028ca60da0da6f53fb0b76903",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/sensitivity/validate_bounded.py",
+      "bytes": 2503,
+      "sha256": "976c1048e858f69ee9bedd1e840c88e2656651e7a6c38c67d2c9416f8cab85d5",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/sensitivity/validate_mcmc.py",
+      "bytes": 6159,
+      "sha256": "e45f2873134fb10022aad42adb9d0d14437f46fdd5be731595e045afe6db0e68",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/sensitivity/validate_transports.py",
+      "bytes": 2587,
+      "sha256": "afe1c2a71972c6bc1e49a1ea7099c02f660b143d3f4ccc4410e97c639e4252ec",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "analysis/structural/check_constraints.py",
+      "bytes": 8745,
+      "sha256": "59f443ffbc49bb5a6b361a18f4664cd7665e71598aa588d8bd6d3387c4fef6db",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/calibration/conditional_rotation_zoom.csv",
+      "bytes": 8010,
+      "sha256": "b899458bbbe68d03286ae02f18752fa9763adfc92bfcc2b23a4ea1205d36261f",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/calibration/fit_residuals.npy",
+      "bytes": 208192,
+      "sha256": "462b2fca0419fed90750fcb6a5d39cbcef587e54e6d4f8f32e1e0a9f1bba23d6",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/calibration/jacobian.npz",
+      "bytes": 1990931,
+      "sha256": "78ffab5a16e67552080dd062a455bab7b1c8d1d767f67e6e21148994b46a565e",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/calibration/joint_parameters.npy",
+      "bytes": 3312,
+      "sha256": "7891a308c3cabd78ad0af8d307d908ba399c0f40fc58b64c039f7495514d2c38",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/calibration/refinement_summary.json",
+      "bytes": 6257,
+      "sha256": "5490f2ca58314f98af5d3a36fb7281be673ae2b925dd4981a8b7e07e6f1fcb86",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/calibration/wide_rotation_zoom.csv",
+      "bytes": 425,
+      "sha256": "e6e9c964bac439665b6f0ab96d2bb132ab1b90b5ddc9738a5842e65ca19241d7",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/derived/finer_target.npz",
+      "bytes": 990703,
+      "sha256": "166451b4e6b41ac72a50b0eaa0c679368317918dfeb0b1fe0a020e3b11e7a16f",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/derived/no_camera_samples.npz",
+      "bytes": 1398671,
+      "sha256": "d393cc4ede47d0511b145c9c0d4c8ca8fa5f3d03335abdbfe117f1f73a45fd2d",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/derived/principal_trace.npz",
+      "bytes": 19620000,
+      "sha256": "c86ded6cc0a006128166126b9d566e1816d015f4651327ae0ece7b4ad9ff12cc",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/derived/principal_validation.npz",
+      "bytes": 2242394,
+      "sha256": "5d9194376a80ec4ee070e1fe37974e3d2d0d8ac30f5089d001445e0a1d179e0a",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/geometry/member_identity_comparison.json",
+      "bytes": 9939,
+      "sha256": "26b1df5e8d9e76b3498b26fb022397358088bbea850ee5b1ae3f48de1f51d06c",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/geometry/record_geometry_candidate.json",
+      "bytes": 6030,
+      "sha256": "7eee977bd2e6df2138208db18146bf8d88132d88875f78834301f1f83bddb34a",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/geometry/replay_cable_traces.json",
+      "bytes": 68451,
+      "sha256": "6a8d8f4cf1a20e0cffa40512221289ccc235adaf6ba4c3fa9af6819c4a628c71",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/geometry/wall_trace.json",
+      "bytes": 2610,
+      "sha256": "247bae70e5d7af85616e64dac4df39e71afafd7f0a5169209c72cef161d91f81",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/geometry/withheld_foul_line_check.json",
+      "bytes": 762,
+      "sha256": "b7fee0ce07dd0d3ed841a52777bc8dda0809defca224319a3491181b92db49c9",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/model_inputs/distance_density.npz",
+      "bytes": 19055,
+      "sha256": "875369e1bf3a27f23091b0dd75f4f69970be98ff736aa388479dd0e1afef68d0",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/model_inputs/inputs.npz",
+      "bytes": 544067,
+      "sha256": "2e56b66cc9241cad3a2eb4a6ba5f75422c9464ded92515211c9c2f26e0ef82e6",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/model_inputs/manual_motion_covariance.npz",
+      "bytes": 58667,
+      "sha256": "5e27d4f8cce024de23799533a6bb7119b15bdf9239ca95ffae0a8ef541d9e3ab",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/model_inputs/structural_inputs.npz",
+      "bytes": 1409,
+      "sha256": "3765b082e88e8a9ebef377c83827e05cd76213789d1443636a84b1ecff4a4a95",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/observations/audit.json",
+      "bytes": 1342,
+      "sha256": "fdaf9a2267aeaff51a83926d545bdd907adac6cbf40833c0127e4520f8547b1e",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/observations/camera_landmarks.json",
+      "bytes": 1962,
+      "sha256": "c4284351e663210c333944e3e576df6f25fe660e20667d58c47a6ae19e373d81",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/observations/first_view_ball.csv",
+      "bytes": 2063,
+      "sha256": "a4a877d6b0a6902133a6a9337c5d2d0b56b7c29401b3d95f46bb63278c57fa20",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/observations/timing_marks.json",
+      "bytes": 3293,
+      "sha256": "240f20fdfd78e678a19162eb2a407b1e46684c7682c1dace5d49109b19ddc56c",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/observations/video_frames.csv",
+      "bytes": 63418,
+      "sha256": "0572d2c0bbe4b292f16d376a699d0b03e74189192ba08cccbdad8a03302f0ed6",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/3BL_H2_z_m0d5.npz",
+      "bytes": 1241962,
+      "sha256": "470079418a8dac48781ad9dbce36477199b86c24e85e19760a041b6f2cacc2c0",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/3BL_H2_z_p0d5.npz",
+      "bytes": 1241336,
+      "sha256": "4c0dc0c67ae49af2591f6c6ea6b59a4d01032df978098ff1c0f5249c88f7fcec",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/3BL_along_m0d5.npz",
+      "bytes": 1244496,
+      "sha256": "d756c6d5af3cb1bc97f691ea86df050599e6b2a3e7deb7ec5639423c6270de44",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/3BL_along_p0d5.npz",
+      "bytes": 1240973,
+      "sha256": "40496e960c03bc7300cbd42429654298b3dbf8cd18381644eb6fbc16984f848f",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/3BL_bow_z_m0d25.npz",
+      "bytes": 1243225,
+      "sha256": "f3ef59ae00c8c420398bf8b76c99c2b067cde5f2322a9d9955ac5ba36d252edf",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/3BL_bow_z_p0d25.npz",
+      "bytes": 1243124,
+      "sha256": "e33011b8b6c3b07d12aa3b9c08169da03793f1228b558728e88f08d57132e5b5",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/3BL_slope_z_m1.npz",
+      "bytes": 1241613,
+      "sha256": "982bd2def72af115458d3bf37cdbcd9eaa4831fd877b21012a0df6219e0128e0",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/3BL_slope_z_p1.npz",
+      "bytes": 1243284,
+      "sha256": "29cf1e20b31328005c5d177910519ee38cf79ab399fb81b0f9282eec91103e90",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/3BL_transverse_m0d5.npz",
+      "bytes": 1235739,
+      "sha256": "129b56dd2f2b3b9c5d5adb1665c50040f501e38d89dfaa2aa60a7159bde70182",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/3BL_transverse_p0d5.npz",
+      "bytes": 1243702,
+      "sha256": "a474f3026e70a98fe7fb7edc286fa11c143e50e73c9c92021721413db0722934",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/3BL_z_m0d5.npz",
+      "bytes": 1242502,
+      "sha256": "d72d2fd09d9146607dcacd5dbff66428e9b1a4126b5fed827c7b55480c8b9d91",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/3BL_z_p0d5.npz",
+      "bytes": 1242072,
+      "sha256": "6611f194f2115da71870ffbfa408de84f4ba555a7a305b5fe77b6e10e6a842de",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/4BL_H2_z_m1.npz",
+      "bytes": 1181105,
+      "sha256": "43e37bc0128d2d806c02b779ad16ab9ed5fe3f4c0bd914030d80458e42a71b59",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/4BL_H2_z_p1.npz",
+      "bytes": 1181910,
+      "sha256": "a266051fc1a48a812ef4143766b5d8ec4003373baa4bf62e4a68905f2b35675a",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/4BL_along_m1.npz",
+      "bytes": 1198003,
+      "sha256": "664b22558ddb51c1726fb73e2eeef1f1ce022ff0f2ef1f4c8b3f3893add7349f",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/4BL_along_p1.npz",
+      "bytes": 1198996,
+      "sha256": "1bb97fe6ede1ff2c1e79ced491b2ad986decdc601ff83688dc9a92293d6b36b4",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/4BL_slope_z_m1.npz",
+      "bytes": 1182098,
+      "sha256": "78caf40ac313e379fe681534a283e131f2d84142ad0e46d78238ab8de0279eee",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/4BL_slope_z_p1.npz",
+      "bytes": 1183083,
+      "sha256": "770361d292c5904652f7766d42091c7a2578c3afa8ac807273c31d4e095f23d3",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/4BL_transverse_m1.npz",
+      "bytes": 1204162,
+      "sha256": "a9bbc00ea309dc85f5324c0274d8ad70fed9e5bb0931053f1189cb2753c5767c",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/4BL_transverse_p1.npz",
+      "bytes": 1203891,
+      "sha256": "ce1d5278d4af8957a036d3f99e57d35d496c87aa078069b9bd18b1a3a0735685",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/4BL_z_m1.npz",
+      "bytes": 1198623,
+      "sha256": "c3e3c47c57a32d4ac0921a41f926149178d210d35404eaf4a4a58c8510eba9d5",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/4BL_z_p1.npz",
+      "bytes": 1200850,
+      "sha256": "2f2cb4cbf0177694833412f57e3642b8342f0864007f00a94c73f8b6bba886c2",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/differential_z_m0d5.npz",
+      "bytes": 1240061,
+      "sha256": "c77269e457565b63e0f33ecaa94252e5aa995ee1593218ef454fdf4e1092abb0",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/differential_z_p0d5.npz",
+      "bytes": 1238522,
+      "sha256": "47b3edba929bea1e3ea95b0054f579583117908c396be469101e5d7be651f1f7",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/joint_budget_m0d0833333.npz",
+      "bytes": 1240633,
+      "sha256": "9f4223b40a25e2cc3d9c5b584b18e83d1c65a0339b119e485c7432d2ab5c493f",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/joint_budget_m0d166667.npz",
+      "bytes": 1240507,
+      "sha256": "ecd21f676724b4fa690d61035dbd6e5a9eb1bfe65beb3b2de39bf09cdbb61baf",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/joint_budget_p0d0833333.npz",
+      "bytes": 1242258,
+      "sha256": "d133a11ea209667ee59b4680daeb1dc0fc90b6ef34872628ab12804166e2c065",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/joint_budget_p0d166667.npz",
+      "bytes": 1244833,
+      "sha256": "a7878a66716da9977cf7e6ef5ffc9491fecccbc8d18a485a78ba5a2bc7affea6",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/shared_z_m1d5.npz",
+      "bytes": 1137105,
+      "sha256": "17ca8a1fbbe7302e442c0c30f80871dbd22e9bc54e62a708831963b8a97f9023",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "data/sensitivity/shared_z_p1d5.npz",
+      "bytes": 1127188,
+      "sha256": "ab26cecbd5ebe9d2479b4e1426d9f4f1a898e701582626bee2d6a6846b93e832",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "docs/asset_origins.json",
+      "bytes": 47448,
+      "sha256": "c8b1d87b1a534ca224c25963751f7609fc01ddb614f30734afb48bd3af6f02d0",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "docs/data_dictionary.md",
+      "bytes": 3867,
+      "sha256": "3d8ccb9dafae0f2184a7521a44005ffbcdf76f8a65dbf92b76e3cb87a5a1807e",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_prose_or_figure",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "docs/event_provenance.md",
+      "bytes": 2039,
+      "sha256": "a5621ba90622e2c511f42d874850c37eb665be090da57612a29639975505a670",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_prose_or_figure",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "docs/full_reconstruction.md",
+      "bytes": 4605,
+      "sha256": "991ae882e516b372433a1591d626594c19770421c0c1a3503de5c3951812471d",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_prose_or_figure",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "docs/licensing_update.json",
+      "bytes": 5375,
+      "sha256": "b078b67af2ab34c4a59d505ab4390a40a8a0b95d2a41586a43ec6285c9f64df3",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "docs/methods.md",
+      "bytes": 4384,
+      "sha256": "eeca8e5576612cb12c35a0f01591c2e3236a7a21207786fc21f5bfc0a582b13e",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_prose_or_figure",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "docs/preserved_active_model_map.json",
+      "bytes": 1827,
+      "sha256": "2e4148cf6bba7e7d6db32f0b8a71b4e2eec467d9eb3c255f08b0ae7c69c2095f",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "docs/public_content_review.md",
+      "bytes": 5700,
+      "sha256": "2c93c02299fecc5486ac3d9617a2717ee7e10a6cce51e6e77366c86d74fe78ec",
+      "review": "Repository-address/editorial metadata and license coverage reviewed; no private material added",
+      "license_scope": {
+        "kind": "original_prose_or_figure",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+      },
+      "prior_content_review_reused_after_hash_verification": false
+    },
+    {
+      "path": "docs/public_edition_changes.md",
+      "bytes": 5145,
+      "sha256": "3adca1bef2ec3e48bf5d8d09795c7e4d72514e4efcf5990716bad54cb4e6436d",
+      "review": "Repository-address/editorial metadata and license coverage reviewed; no private material added",
+      "license_scope": {
+        "kind": "original_prose_or_figure",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+      },
+      "prior_content_review_reused_after_hash_verification": false
+    },
+    {
+      "path": "docs/reproduction.md",
+      "bytes": 4956,
+      "sha256": "d6c7d785e2c59c76147301c7f4a1ae2b23536beb5c9e78a3be52cf3ff741ca01",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_prose_or_figure",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "docs/source_availability.md",
+      "bytes": 4823,
+      "sha256": "744418812184314d937ba4c42d34c6881d537a4152465ac4410fe0ee0665866f",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_prose_or_figure",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "docs/windows_github.md",
+      "bytes": 5150,
+      "sha256": "ec329dfa9ca1b8ffffdf8d0c38dcca57600a6c091d50092abc0ef49f08cf6c5d",
+      "review": "Repository-address/editorial metadata and license coverage reviewed; no private material added",
+      "license_scope": {
+        "kind": "original_prose_or_figure",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+      },
+      "prior_content_review_reused_after_hash_verification": false
+    },
+    {
+      "path": "figures/cumulative_clearance.png",
+      "bytes": 115318,
+      "sha256": "78c4b70a73ab1dfa7e45122494d059e786d98e6852cd7ecc79e29f3fcf2bb9ec",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_prose_or_figure",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "figures/local_sensitivities.png",
+      "bytes": 134389,
+      "sha256": "a0e0fd9e29dea2db81dcd39ca6bd54fdb24be2bee9ee50ee1e5c554329f83e3a",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_prose_or_figure",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "figures/principal_comparison.png",
+      "bytes": 80490,
+      "sha256": "d7eea802d96b8e4be3f70dabd236ec98187afabb34f07223143eeee63be926a5",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_prose_or_figure",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "figures/sampling_followup_convergence.png",
+      "bytes": 181417,
+      "sha256": "c1dd88ff512ad239ef96af70061e79464e45e9e5573446def91f05461a870317",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_prose_or_figure",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "reports/report_content_public.json",
+      "bytes": 90452,
+      "sha256": "3bee6a01547dd6803d855d2e0c141046c18ff4805dc6a1d5798abf57aae94231",
+      "review": "Repository-address/editorial metadata and license coverage reviewed; no private material added",
+      "license_scope": {
+        "kind": "original_prose_or_figure",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+      },
+      "prior_content_review_reused_after_hash_verification": false
+    },
+    {
+      "path": "reports/technical_report_public.pdf",
+      "bytes": 559305,
+      "sha256": "d4e62727fdb79bb320e81af4065d7c865993512aa44ad139d1b92fb652b2a26f",
+      "review": "Repository-address/editorial metadata and license coverage reviewed; no private material added",
+      "license_scope": {
+        "kind": "original_prose_or_figure",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+      },
+      "prior_content_review_reused_after_hash_verification": false
+    },
+    {
+      "path": "requirements-full.txt",
+      "bytes": 206,
+      "sha256": "563b6c5b44729beffb2aed4c9849ef1bc0b74b304b97c4dcee88b17834dc793b",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "requirements-model.txt",
+      "bytes": 148,
+      "sha256": "414a81bf73e6e83680f97b67a0381131f756399801957fa7c007ac64f07d5815",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "requirements-report.txt",
+      "bytes": 52,
+      "sha256": "85d1298e33ff539e830f17a321ec9ad6d85891f19053a43570e53035399e9d3f",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 108,
+      "sha256": "45e2e6f89df19894456a7b0bae554cd323f1ab9c08a7b501cd001a758a2486e1",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "results/authoritative/coordinate_validation.json",
+      "bytes": 732,
+      "sha256": "11bda25a126fbb90e47c20aa8d1f321d3d985f08433791205f428fb21c1a204e",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "results/authoritative/diagnostics.json",
+      "bytes": 10634,
+      "sha256": "641025ced23ea50b7e4d15a162ef1743618bebb1d0586ef30689de77bf382fdf",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "results/authoritative/finer_target.json",
+      "bytes": 1248,
+      "sha256": "4b376e6493554c998a0e66a7a8b7be4ca5cfc955d11589138368892b456f9194",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "results/authoritative/followup_decision.json",
+      "bytes": 1455,
+      "sha256": "d2e9932cbfb8787b16ac9fa9e9115d2538bb3d4740fbcc699535ad6e98a68ef9",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "results/authoritative/no_camera_comparison.json",
+      "bytes": 302,
+      "sha256": "4d659996e94b1743e1d51d2f490b5827fe4291f19dd5810dc7c83857294ca045",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "results/authoritative/numerical_provenance.json",
+      "bytes": 1912,
+      "sha256": "8ec2acab5d283337a98a57c98926fcabce580e5870b15151185ca13a86806767",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "results/authoritative/report_metrics.json",
+      "bytes": 1009,
+      "sha256": "c8b3e01e17567ac55172f94b94de4e747284e4bb94577858d3e58c3866cf6fd9",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "results/authoritative/transport_and_diagnostic_validation.json",
+      "bytes": 855,
+      "sha256": "ea8ffc1c16533e3519bad98493bf7aff1f3ed0ddd07c9ec9390ae25bdd29f797",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "results/authoritative/validation.json",
+      "bytes": 2186,
+      "sha256": "e747cc057a7e12e2cd23ab3beea7252ac8aa7ed150a8992aec0aa480f304851e",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "results/authoritative/wall_audit.json",
+      "bytes": 1342,
+      "sha256": "d1fbb0b40f4928c31f2e3dbb45c8630d9a55beb01280d026394c02fca4276c1d",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "results/historical/comparison.json",
+      "bytes": 1135,
+      "sha256": "6f5d2348363b19a56dbf5f3aafb0736b695aece15469858804858e7e175771c0",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "results/sensitivity/bounded_map_validation.json",
+      "bytes": 2951,
+      "sha256": "113fc13a86ae54747b84d9325c4623ba213e6ea12d937eb0e48544937b5f993b",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "results/sensitivity/bow_zero_validation.json",
+      "bytes": 138,
+      "sha256": "82ae5928b65a9bd268f95c0f71159cc6bbaee030b56d4f4720ce352190ed286a",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "results/sensitivity/direct_mcmc_validation.json",
+      "bytes": 9692,
+      "sha256": "21facbb55c0b74f716b5e4f49d50b4a1f91b4e69d3a4dddc9e2d65032faf9e25",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "results/sensitivity/inverse_source_support_audit.json",
+      "bytes": 578,
+      "sha256": "a2691686109846f354b953c08f1b8d2b8091ff3b463a5ac02299f8e658fe4bcd",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "results/sensitivity/summary.json",
+      "bytes": 166016,
+      "sha256": "647c31245c582c0fb2b9ba7161e5ac1288eb5e79cb0cb78e1f86c73b4898a7c5",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "results/sensitivity/transport_validation.json",
+      "bytes": 2702,
+      "sha256": "cb0e6c306b1d6cf9cc54a0b0e6e41be4b79ecf915de7ef6db3d8bcc44308ac0e",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "results/structural/constraint_checks.json",
+      "bytes": 6520,
+      "sha256": "40d70aefa2221f45daee8af58bc98556f37e0886c3ccb1a7b3a165bcdedc62cb",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "results/structural/structural_calculations.json",
+      "bytes": 34309,
+      "sha256": "12c6add203e2148386f3ba628d9ca5a83e172139def2143a044f569316893fe5",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "results/tables/joint_corners.csv",
+      "bytes": 603,
+      "sha256": "4f91d19a56a571800c2207ebcac0f039d135f6598bf292ef831aad5d1ccb751f",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "results/tables/local_slopes.csv",
+      "bytes": 2309,
+      "sha256": "a4131330c172d2f5c5ae90b09511005783b3aedd476a0f736e124c6e98a2b3aa",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "results/tables/principal_results.csv",
+      "bytes": 308,
+      "sha256": "110890c2bcf2eb6bc60094caa69fe278af1201b5d571d36bfc13f75ab1705668",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "results/tables/selected_sensitivity.csv",
+      "bytes": 3688,
+      "sha256": "0ba8263497483799ad73a2058c29aeb04513c6b7ac8c9eec3a5953fef6c54b7a",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "scripts/build_public_report.py",
+      "bytes": 5158,
+      "sha256": "446e888a9c2836d08a3bcb0f9baed2215b2dde38cf3b9405634228f3a93217ef",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "scripts/check_model.py",
+      "bytes": 2781,
+      "sha256": "c25b4eee2ee10148bc6a092a88c55b6f9fb439bd39df9d807edbe7111403d605",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "scripts/common.py",
+      "bytes": 3921,
+      "sha256": "7c6efcd35570f38c0a1ab355a1420951081a75aa492fa3dfefcf17ce5dad9ce3",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "scripts/reproduce.py",
+      "bytes": 4397,
+      "sha256": "8513f4aeddbd6379c1d23c57792ddd888e757d06b9fe0bf80de94cca29dcaf2a",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "scripts/verify_public.py",
+      "bytes": 5842,
+      "sha256": "02dc126ffafedd1445734c99effaab57c83df445ea0f15b5ca4b40e09d17373d",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_code_or_software_configuration",
+        "author_license": "MIT",
+        "license_text": "LICENSES/MIT.txt",
+        "scope": "Original code/configuration only; excludes any third-party source rights."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "third_party/DejaVu_font_license.txt",
+      "bytes": 4816,
+      "sha256": "d75938dec098f06f0ac3c00853065d94f020be1c3c62ef1dc2975ba15b4d9b0e",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "third_party_notice",
+        "author_license": null,
+        "governing_notice": "third_party/DejaVu_font_license.txt",
+        "scope": "Existing Bitstream/Arev/DejaVu font terms; excluded from Evan Su grants."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "third_party/README.md",
+      "bytes": 599,
+      "sha256": "bc9e9944d455f66ee4d43712753ff41d05308a2efcd9047f04fa0d943cee0076",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "original_prose_or_figure",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "validation/clean_run.json",
+      "bytes": 14736,
+      "sha256": "8387e87b6e7aa21935d4e079bff084e0ae44e55340e86896ce0f7240145098a6",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "validation/environment.txt",
+      "bytes": 351,
+      "sha256": "fbee45dd4544906dc2ed968be73a13fadbf233d2707fcce84f319c9a21863359",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "validation/licensing_preservation.json",
+      "bytes": 24465,
+      "sha256": "22ba087aa2223d72f51be64ca133c45cd35d7a37cd1fb047be60c52f69dd4caf",
+      "review": "Prior content and scope retained after byte comparison",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": true
+    },
+    {
+      "path": "validation/repository_address_update.json",
+      "bytes": 3377,
+      "sha256": "24c9e3c95d9365a51c54ad9a5ff1bf2f52a9eea5d33fdaf220d1f0e74544cdaf",
+      "review": "Repository-address/editorial metadata and license coverage reviewed; no private material added",
+      "license_scope": {
+        "kind": "derived_data_or_metadata",
+        "author_license": "CC-BY-4.0",
+        "license_text": "LICENSES/CC-BY-4.0.txt",
+        "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+      },
+      "prior_content_review_reused_after_hash_verification": false
+    }
+  ],
+  "issues": [],
+  "licensing": "Applied MIT / CC BY 4.0 by file/contribution; bare facts and third-party source rights excluded; third-party font notice preserved.",
+  "git_history": "No .git or Git bundle in delivery",
+  "pdf_visual_review": "26 pages; repository-address cover visually reviewed; pages 2-26 have identical text and rendered pixels to the parent licensed public PDF.",
+  "privacy_note": "No new third-party media/source originals or private material added. Standard license text and existing font rights-holder notices are intentional public notices.",
+  "prior_review_date": "2026-11-15",
+  "repository_url": "https://github.com/riceburger12345/ty-france-roof-reconstruction",
+  "preparation_record": "validation/repository_address_update.json"
+}

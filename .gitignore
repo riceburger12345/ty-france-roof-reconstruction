@@ -1,0 +1,42 @@
+# Generated outputs and local environments
+build/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+.pytest_cache/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+# Keep acquired evidence and private checkpoints out of this public repository
+private/
+raw/
+external_inputs/
+checkpoints/
+*.zip
+*.7z
+*.tar
+*.gz
+*.bundle
+*.vob
+*.VOB
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.dwg
+*.dxf
+*.plt
+*.eml
+*.msg
+*.mbox
+.env
+.env.*
+*.pem
+*.key
+# Only the explicitly reviewed public report PDF belongs here
+*.pdf
+!reports/technical_report_public.pdf

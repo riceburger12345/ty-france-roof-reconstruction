@@ -1,0 +1,30 @@
+{
+  "status": "blocked_pending_camera_and_timing_calibration",
+  "video_sha256": "b97ba6912471482807304bfe6aafb5b65becacf49a989345f23d70f3e0ce7715",
+  "decoded_frames": 1734,
+  "first_impact_transition_frame": 1246,
+  "raw_clicked_rows": 80,
+  "unique_preimpact_frame_clicks": 65,
+  "candidate_preimpact_exposures": 44,
+  "dense_preimpact_marked_frames": 9,
+  "dense_preimpact_candidate_exposures": 3,
+  "dense_exposure_count_by_duplicate_threshold": {
+    "0.5": 3,
+    "1.0": 3,
+    "1.5": 3
+  },
+  "outcome_distance_used_in_fit": false,
+  "blockers": [
+    "Validate candidate exposure groups and original click-to-frame correspondence.",
+    "Determine physical elapsed time from launch and playback-speed mapping; PTS is video time only.",
+    "Calibrate camera intrinsics/pose or their constrained uncertainties for each selected frame.",
+    "Validate world landmark coordinates and map camera changes; 2-point similarity registration is not 3-D calibration.",
+    "Trace wall geometry and assess aerodynamic/model uncertainty before a home-run probability."
+  ],
+  "excluded_evidence": [
+    "recorded event distance",
+    "post-impact ball coordinates",
+    "provisional 200-ft / 164-ft roof location"
+  ],
+  "warning": "Exposure grouping is a compression-tolerant heuristic. Do not infer replay speed from duplicate count alone."
+}

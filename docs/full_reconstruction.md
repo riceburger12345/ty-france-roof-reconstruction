@@ -1,0 +1,23 @@
+# What a full reconstruction requires
+
+There are three distinct levels of reproducibility. This release directly supports the first two to the tested extent below; it does not claim an end-to-end rebuild from public files alone.
+
+| Level | Public support | Remaining input / qualification |
+|---|---|---|
+| Saved-result verification and principal tables/figures | Full selected outcome arrays and weights; portable commands | No new model fit or source interpretation is performed |
+| Conditional model evaluation from prepared inputs | Byte-identical scientific code, prepared inputs, saved states and wall trace | Tested at 16 fixed states plus five original contact tests; this is not a full sampler replication |
+| Raw-source-to-final reconstruction | Implementations and workflow documentation | Requires omitted source media, drawings, tracking/match network, empirical-prior source export and sampler continuation artifacts |
+
+## Raw-source workflow and missing inputs
+
+1. **Recover the exact event recording** by the recorded SHA-256. Decode with the original zero-based frame convention and timestamps. Preserve launch/impact brackets, original ball clicks and duplicate-exposure audit. A clip from the same play with different editing is not a drop-in replacement. Video decoding and manual evidence review remain external-input steps.
+2. **Restore the camera evidence tree.** The research code expects `project/data/reconstruction/` with first-view `background_tracking/first-view/tracking_summary.json`, `accepted_homographies.npz`, `matched_points.npz`, `wide_view_landmark/evidence.json`, `chain_matches.json`, supplemental link records, camera observations and manual replay-registration records. Some numeric annotations and final prepared arrays are public; the full raw match network is not. `refine_with_measured_roof.py` and the sensitivity `calibrator.py` show the consumed file paths.
+3. **Obtain the exact roof/plan revisions** listed in source availability. Independently check member identity, datum, panel handing, nominal strand convention and coordinate transcription. Drawings alone do not establish normally loaded coordinates. Do not use an assumed correction or the 175-ft wording as a measured anchor.
+4. **Restore the historical Statcast comparison export.** `run_camera_uncertainty.py` shows the row weighting, target exclusion and density-ratio construction. The public grid is enough to reuse the retained prior but not to audit every comparable row or exactly rebuild the export. The original 12,773-row selection/export and its upstream query provenance are required for that step; a fresh query is not guaranteed identical.
+5. **Prepare measured inputs.** `prepare_measured_inputs.py` combines conditional camera draws with the unchanged observations and structural geometry. The four files under public `data/model_inputs/` are the completed outputs of this step; they have not been recomputed for publication.
+6. **Restore sampler-specific proposal and continuation files** for an exact historical continuation. The completed run used fitted `transport_proposal_8.npz` and `triangular_transport.npz`, four starting groups, 4,000 warm-up moves and 240,000 production moves per chain, thinning by 100. Their hashes are in `results/authoritative/numerical_provenance.json`; the fitted files and original seed-state/continuation tree are not included. Rebuilding proposals is a new computational replication, not byte-identical continuation. No shortcut substitutes the posterior trace for a fitted proposal.
+7. **Evaluate and validate.** Preserve 21-versus-81 wall quadrature conventions, finer-contact checks, chronological chain diagnostics and geometry-specific overlap flags. Recalibrate camera anchors and contact geometry together for any changed geometry. Do not average hypothetical scenarios into an event posterior.
+
+The legacy entry points use their original directory layout. Restore it in a separate workspace, inspect all output destinations, and adapt paths deliberately. `requirements-full.txt` lists the Python import dependencies; external media/CAD conversion utilities and the original source files are separately required. Those raw-source commands were not executed as part of this public-package test.
+
+A future engineering response should identify normally supported positions or a justified displacement envelope for 3BL and fixed 4BL H1/H2/H3 plus the struck strand’s H2–H3 shape, with datum, reference/load state, temperature/configuration and applicability to the event. That would warrant a separately versioned scientific revision.

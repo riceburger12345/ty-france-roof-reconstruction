@@ -1,0 +1,94 @@
+{
+  "status": "passed",
+  "preparation_date": "2026-12-10",
+  "timezone": "America/Los_Angeles",
+  "repository_url": "https://github.com/riceburger12345/ty-france-roof-reconstruction",
+  "publication_status_at_preparation": "repository_created_and_cloned_by_author; public_files_copied_locally; no_commit_or_push_observed",
+  "release_date": null,
+  "parent_licensed_zip_sha256": "f1eaa73f2fe12a028e5fa856e974c0f8fedce89b2b415e23c00f192c8a3e4d4e",
+  "scope": "Repository address, current-version wording, existing-clone upload instructions, public-report cover and generated manifests/review only. No scientific analysis or remote write.",
+  "scientific_files_modified": false,
+  "protected_file_count": 156,
+  "all_protected_files_byte_identical_to_licensed_parent": true,
+  "scientific_implementation_count": 63,
+  "protected_hash_record": "validation/licensing_preservation.json",
+  "license_texts_and_third_party_font_notice_byte_identical": true,
+  "report_scientific_blocks_unchanged": true,
+  "pdf_page_count": 26,
+  "pdf_pages_with_text_or_pixel_changes": [
+    1
+  ],
+  "pdf_cover_visually_reviewed": true,
+  "citation_checks": {
+    "yaml_parses": true,
+    "repository_url_correct": true,
+    "date_released_absent": true
+  },
+  "public_saved_result_checks": {
+    "status": "passed",
+    "count": 63,
+    "principal_q05_median_q95_probability": [
+      333.62465685229495,
+      351.2856791946168,
+      367.5826167596641,
+      0.25237178582394
+    ],
+    "runtime": {
+      "python": "3.12.16",
+      "numpy": "2.3.5"
+    }
+  },
+  "reproduced_outputs": [
+    {
+      "path": "results/tables/joint_corners.csv",
+      "byte_identical": true
+    },
+    {
+      "path": "results/tables/local_slopes.csv",
+      "byte_identical": true
+    },
+    {
+      "path": "results/tables/principal_results.csv",
+      "byte_identical": true
+    },
+    {
+      "path": "results/tables/selected_sensitivity.csv",
+      "byte_identical": true
+    },
+    {
+      "path": "figures/cumulative_clearance.png",
+      "byte_identical": true
+    },
+    {
+      "path": "figures/local_sensitivities.png",
+      "byte_identical": true
+    },
+    {
+      "path": "figures/principal_comparison.png",
+      "byte_identical": true
+    }
+  ],
+  "model_contact_tests": "Not rerun for this metadata-only update. The unchanged November 15 validation/clean_run.json records the prior 16-state and five-contact checks; all model code and prepared inputs remain byte-identical.",
+  "prior_records": "docs/licensing_update.json, validation/licensing_preservation.json and validation/clean_run.json are unchanged historical records, including their then-unassigned URL/unpublished state.",
+  "new_posterior_run": false,
+  "remote_repository_created_by_this_update": false,
+  "commit_push_or_release_performed_by_this_update": false,
+  "private_archives_accessed_or_modified": false,
+  "change_record": "docs/public_edition_changes.md",
+  "changed_or_added_paths": [
+    "CITATION.cff",
+    "LICENSE",
+    "LICENSE_MAP.json",
+    "LICENSE_SCOPE.md",
+    "PUBLIC_MANIFEST.json",
+    "README.md",
+    "RELEASE_NOTES_v1.md",
+    "docs/public_asset_review.json",
+    "docs/public_content_review.md",
+    "docs/public_edition_changes.md",
+    "docs/windows_github.md",
+    "reports/report_content_public.json",
+    "reports/technical_report_public.pdf",
+    "validation/repository_address_update.json"
+  ]
+}

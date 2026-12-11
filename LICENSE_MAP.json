@@ -1,0 +1,1321 @@
+{
+  "format_version": 1,
+  "author": "Evan Su",
+  "copyright_year": 2026,
+  "licensing_update_date": "2026-11-15",
+  "publication_status": "prepared_for_initial_repository_upload",
+  "policy": "File-specific licenses, not alternative blanket grants. Original derived-data coverage only to the extent author-held rights exist; no ownership of bare facts or license to third-party source material.",
+  "scope_document": "LICENSE_SCOPE.md",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": ".gitignore",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "CITATION.cff",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "LICENSE",
+      "kind": "original_prose_or_figure",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+    },
+    {
+      "path": "LICENSES/CC-BY-4.0.txt",
+      "kind": "standard_license_text",
+      "author_license": null,
+      "scope": "Standard legal terms, not claimed as original author prose. CC public-license text is CC0; MIT text is the licensing notice for scoped original code."
+    },
+    {
+      "path": "LICENSES/MIT.txt",
+      "kind": "standard_license_text",
+      "author_license": null,
+      "scope": "Standard legal terms, not claimed as original author prose. CC public-license text is CC0; MIT text is the licensing notice for scoped original code."
+    },
+    {
+      "path": "LICENSES/README.md",
+      "kind": "original_prose_or_figure",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+    },
+    {
+      "path": "LICENSE_MAP.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "LICENSE_SCOPE.md",
+      "kind": "original_prose_or_figure",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+    },
+    {
+      "path": "PUBLIC_MANIFEST.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "README.md",
+      "kind": "original_prose_or_figure",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+    },
+    {
+      "path": "RELEASE_NOTES_v1.md",
+      "kind": "original_prose_or_figure",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+    },
+    {
+      "path": "analysis/README.md",
+      "kind": "original_prose_or_figure",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+    },
+    {
+      "path": "analysis/camera/camera_uncertainty_model.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/camera/check_additional_camera_links.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/camera/check_camera_landmarks.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/camera/check_cross_view_roof.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/camera/check_wide_view_chain.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/camera/check_wide_view_landmark.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/camera/check_withheld_foul_line.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/camera/compare_sportsnet_replay.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/camera/fit_rotation_zoom.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/camera/lens_geometry.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/camera/prepare_camera_uncertainty_inputs.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/camera/propagate_roof_motion_uncertainty.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/camera/refine_camera_joint.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/camera/register_broadcast_plans.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/camera/run_camera_uncertainty.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/camera/summarize_camera_uncertainty.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/camera/track_background.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/camera/track_roof_enhanced.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/camera/track_roof_flow.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/measured/camera_line_coordinates.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/measured/check_full_finer_target.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/measured/check_posterior_sensitivity.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/measured/check_registration.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/measured/identify_member.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/measured/independence_proposal.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/measured/independent_importance_check.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/measured/marginal_flight_model.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/measured/measured_flight_model.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/measured/polynomial_transport.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/measured/posterior_fit_diagnostics.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/measured/prepare_measured_inputs.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/measured/record_geometry.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/measured/refine_with_measured_roof.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/measured/run_independence_sampler.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/measured/run_marginal_sampler.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/measured/run_measured_inference.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/measured/sampling_diagnostics.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/measured/test_first_contact.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/measured/test_marginal_coordinates.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/measured/validate_measured_posterior.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/measured/validate_sampling_followup.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/measured/wall_marginal_audit.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/sensitivity/assemble_results.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/sensitivity/audit_source_support.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/sensitivity/bootstrap.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/sensitivity/bowed_model.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/sensitivity/calibrator.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/sensitivity/contact_transport.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/sensitivity/evaluate_sensitivity.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/sensitivity/improve_proposal.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/sensitivity/joint_accuracy_checks.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/sensitivity/prepare_case.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/sensitivity/refine_local_grid.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/sensitivity/run_bounded_grid.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/sensitivity/run_bow_cases.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/sensitivity/run_calibrations.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/sensitivity/run_importance.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/sensitivity/run_tube_grid.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/sensitivity/scenarios.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/sensitivity/validate_bounded.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/sensitivity/validate_mcmc.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/sensitivity/validate_transports.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "analysis/structural/check_constraints.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "data/calibration/conditional_rotation_zoom.csv",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/calibration/fit_residuals.npy",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/calibration/jacobian.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/calibration/joint_parameters.npy",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/calibration/refinement_summary.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/calibration/wide_rotation_zoom.csv",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/derived/finer_target.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/derived/no_camera_samples.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/derived/principal_trace.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/derived/principal_validation.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/geometry/member_identity_comparison.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/geometry/record_geometry_candidate.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/geometry/replay_cable_traces.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/geometry/wall_trace.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/geometry/withheld_foul_line_check.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/model_inputs/distance_density.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/model_inputs/inputs.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/model_inputs/manual_motion_covariance.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/model_inputs/structural_inputs.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/observations/audit.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/observations/camera_landmarks.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/observations/first_view_ball.csv",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/observations/timing_marks.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/observations/video_frames.csv",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/3BL_H2_z_m0d5.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/3BL_H2_z_p0d5.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/3BL_along_m0d5.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/3BL_along_p0d5.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/3BL_bow_z_m0d25.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/3BL_bow_z_p0d25.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/3BL_slope_z_m1.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/3BL_slope_z_p1.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/3BL_transverse_m0d5.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/3BL_transverse_p0d5.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/3BL_z_m0d5.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/3BL_z_p0d5.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/4BL_H2_z_m1.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/4BL_H2_z_p1.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/4BL_along_m1.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/4BL_along_p1.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/4BL_slope_z_m1.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/4BL_slope_z_p1.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/4BL_transverse_m1.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/4BL_transverse_p1.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/4BL_z_m1.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/4BL_z_p1.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/differential_z_m0d5.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/differential_z_p0d5.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/joint_budget_m0d0833333.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/joint_budget_m0d166667.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/joint_budget_p0d0833333.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/joint_budget_p0d166667.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/shared_z_m1d5.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "data/sensitivity/shared_z_p1d5.npz",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "docs/asset_origins.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "docs/data_dictionary.md",
+      "kind": "original_prose_or_figure",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+    },
+    {
+      "path": "docs/event_provenance.md",
+      "kind": "original_prose_or_figure",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+    },
+    {
+      "path": "docs/full_reconstruction.md",
+      "kind": "original_prose_or_figure",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+    },
+    {
+      "path": "docs/licensing_update.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "docs/methods.md",
+      "kind": "original_prose_or_figure",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+    },
+    {
+      "path": "docs/preserved_active_model_map.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "docs/public_asset_review.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "docs/public_content_review.md",
+      "kind": "original_prose_or_figure",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+    },
+    {
+      "path": "docs/public_edition_changes.md",
+      "kind": "original_prose_or_figure",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+    },
+    {
+      "path": "docs/reproduction.md",
+      "kind": "original_prose_or_figure",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+    },
+    {
+      "path": "docs/source_availability.md",
+      "kind": "original_prose_or_figure",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+    },
+    {
+      "path": "docs/windows_github.md",
+      "kind": "original_prose_or_figure",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+    },
+    {
+      "path": "figures/cumulative_clearance.png",
+      "kind": "original_prose_or_figure",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+    },
+    {
+      "path": "figures/local_sensitivities.png",
+      "kind": "original_prose_or_figure",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+    },
+    {
+      "path": "figures/principal_comparison.png",
+      "kind": "original_prose_or_figure",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+    },
+    {
+      "path": "figures/sampling_followup_convergence.png",
+      "kind": "original_prose_or_figure",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+    },
+    {
+      "path": "reports/report_content_public.json",
+      "kind": "original_prose_or_figure",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+    },
+    {
+      "path": "reports/technical_report_public.pdf",
+      "kind": "original_prose_or_figure",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+    },
+    {
+      "path": "requirements-full.txt",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "requirements-model.txt",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "requirements-report.txt",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "requirements.txt",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "results/authoritative/coordinate_validation.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "results/authoritative/diagnostics.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "results/authoritative/finer_target.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "results/authoritative/followup_decision.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "results/authoritative/no_camera_comparison.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "results/authoritative/numerical_provenance.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "results/authoritative/report_metrics.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "results/authoritative/transport_and_diagnostic_validation.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "results/authoritative/validation.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "results/authoritative/wall_audit.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "results/historical/comparison.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "results/sensitivity/bounded_map_validation.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "results/sensitivity/bow_zero_validation.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "results/sensitivity/direct_mcmc_validation.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "results/sensitivity/inverse_source_support_audit.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "results/sensitivity/summary.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "results/sensitivity/transport_validation.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "results/structural/constraint_checks.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "results/structural/structural_calculations.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "results/tables/joint_corners.csv",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "results/tables/local_slopes.csv",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "results/tables/principal_results.csv",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "results/tables/selected_sensitivity.csv",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "scripts/build_public_report.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "scripts/check_model.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "scripts/common.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "scripts/reproduce.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "scripts/verify_public.py",
+      "kind": "original_code_or_software_configuration",
+      "author_license": "MIT",
+      "license_text": "LICENSES/MIT.txt",
+      "scope": "Original code/configuration only; excludes any third-party source rights."
+    },
+    {
+      "path": "third_party/DejaVu_font_license.txt",
+      "kind": "third_party_notice",
+      "author_license": null,
+      "governing_notice": "third_party/DejaVu_font_license.txt",
+      "scope": "Existing Bitstream/Arev/DejaVu font terms; excluded from Evan Su grants."
+    },
+    {
+      "path": "third_party/README.md",
+      "kind": "original_prose_or_figure",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original author prose, figures and arrangement only; third-party material, fonts and bare facts excluded from ownership/grant claims."
+    },
+    {
+      "path": "validation/clean_run.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "validation/environment.txt",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "validation/licensing_preservation.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    },
+    {
+      "path": "validation/repository_address_update.json",
+      "kind": "derived_data_or_metadata",
+      "author_license": "CC-BY-4.0",
+      "license_text": "LICENSES/CC-BY-4.0.txt",
+      "scope": "Original contributions only to the extent Evan Su holds applicable rights; no ownership of bare facts or license to third-party source material."
+    }
+  ],
+  "publication_status_as_of": "2026-12-10",
+  "repository_url": "https://github.com/riceburger12345/ty-france-roof-reconstruction",
+  "release_date": null
+}

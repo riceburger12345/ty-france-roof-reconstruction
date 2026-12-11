@@ -1,0 +1,39 @@
+{
+  "wall_prior_unchanged": "radial offset Uniform(-3,3) ft, height Uniform(7,9) ft",
+  "runs": {
+    "primary": {
+      "n": 2048,
+      "original_probability": 0.24853515625,
+      "independent_probability": 0.24853515625,
+      "decision_disagreements": 0,
+      "max_height_difference_ft": 7.105427357601002e-15,
+      "max_angle_difference_deg": 7.105427357601002e-15,
+      "marginal_wall_probability_41": 0.24816408880152388,
+      "marginal_wall_probability_81": 0.24814163446254797,
+      "finer_dt_probability": 0.24814751102361263,
+      "fair_landing_fraction": 0.41455078125,
+      "landing_angle_q05_q50_q95": [
+        -49.2637220045132,
+        -45.40951136422842,
+        -42.371558416917466
+      ]
+    },
+    "repeat": {
+      "n": 1024,
+      "original_probability": 0.3203125,
+      "independent_probability": 0.3203125,
+      "decision_disagreements": 0,
+      "max_height_difference_ft": 3.552713678800501e-15,
+      "max_angle_difference_deg": 7.105427357601002e-15,
+      "marginal_wall_probability_41": 0.31940570046401795,
+      "marginal_wall_probability_81": 0.31942688427392485,
+      "finer_dt_probability": 0.31943996786971063,
+      "fair_landing_fraction": 0.578125,
+      "landing_angle_q05_q50_q95": [
+        -47.64955768226836,
+        -44.600451992559414,
+        -41.80369279964682
+      ]
+    }
+  }
+}

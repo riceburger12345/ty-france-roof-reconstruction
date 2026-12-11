@@ -1,0 +1,196 @@
+{
+  "status": "no_new_installed_coordinate_or_source_supported_displacement_bound",
+  "event_posterior_run": false,
+  "input_sha256": {
+    "record_geometry_candidate.json": "7eee977bd2e6df2138208db18146bf8d88132d88875f78834301f1f83bddb34a",
+    "prior_structural_calculations.json": "12c6add203e2148386f3ba628d9ca5a83e172139def2143a044f569316893fe5"
+  },
+  "unit_checks": {
+    "pivot_lift_in": 8,
+    "nominal_span_ft": 600,
+    "rigid_chord_angle_deg": 0.063661951038433,
+    "paper_rounded_angle_deg": 0.06,
+    "meaning": "Checks the temporary pivot-lift/bogie-spindle angle only; no interior cable response follows.",
+    "metric_implied_alpha_per_K": 1.2419274714356682e-05,
+    "imperial_implied_alpha_per_F": 7.3099415204678366e-06,
+    "imperial_implied_alpha_per_K": 1.3157894736842106e-05,
+    "thermal_meaning": "Rounded approximately 1-in longitudinal change over a daily temperature statistic; neither an event temperature nor vertical bound.",
+    "temporary_bearing_capacity_in": 2,
+    "temporary_bearing_capacity_deg": 1,
+    "capacity_is_observed_motion_or_uncertainty": false
+  },
+  "support_topology": {
+    "matrix_dimensionless": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        -0.11666666666666667,
+        -1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.11666666666666667,
+        -1.0,
+        0.0
+      ],
+      [
+        -0.11588069956017835,
+        0.9932631390872431,
+        0.0,
+        0.0,
+        -0.0,
+        1.0067825540359305
+      ]
+    ],
+    "normal_locked_rigid_body_rank": 6,
+    "without_track_lock_rigid_body_rank": 5,
+    "scope": "Idealized normal movable-panel support topology. Panel 4 excluded. Does not constrain elastic interior deformations or define actual bearing stiffness/friction."
+  },
+  "local_catenary_checks": [
+    {
+      "panel": "3BL",
+      "span_ft": 79.88802083333333,
+      "reference_endpoint_dz_ft": 2.256510416666666,
+      "assumed_weight_lb_ft": 29.5,
+      "reported_undefined_tension_kip": 298.0,
+      "force_assumed_horizontal": {
+        "sag_in": 0.9480561895092663,
+        "horizontal_force_lb": 298000.0,
+        "end_forces_lb": [
+          298087.8997320636,
+          298154.4667893552
+        ],
+        "arc_ft": 79.92009118270286,
+        "endpoint_residual_ft": 0.0,
+        "quadrature_residual_ft": -4.263256414560601e-14
+      },
+      "force_assumed_maximum_endpoint_resultant": {
+        "sag_in": 0.9485476734904221,
+        "horizontal_force_lb": 297845.59358563006,
+        "end_forces_lb": [
+          297933.4329427083,
+          298000.0
+        ],
+        "arc_ft": 79.92009139852172,
+        "endpoint_residual_ft": 0.0,
+        "quadrature_residual_ft": 0.0
+      },
+      "sag_change_in": 0.000491483981155838,
+      "relative_sag_change_percent": 0.05184122909531741,
+      "conditional_axial_extension_at_min_bundle_EA_in": 9.676191584415584,
+      "scope": "Generic catalogue weight, undefined Hunt service force, prescribed nominal endpoints, self-weight only. No finite displacement bound follows."
+    },
+    {
+      "panel": "4BL",
+      "span_ft": 75.79557291666667,
+      "reference_endpoint_dz_ft": 1.6341145833333321,
+      "assumed_weight_lb_ft": 31.5,
+      "reported_undefined_tension_kip": 388.0,
+      "force_assumed_horizontal": {
+        "sag_in": 0.6997759601432456,
+        "horizontal_force_lb": 388000.0,
+        "end_forces_lb": [
+          388066.2623747112,
+          388117.7369840862
+        ],
+        "arc_ft": 75.81330577371271,
+        "endpoint_residual_ft": 2.220446049250313e-16,
+        "quadrature_residual_ft": 0.0
+      },
+      "force_assumed_maximum_endpoint_resultant": {
+        "sag_in": 0.6999883206762108,
+        "horizontal_force_lb": 387882.2898119296,
+        "end_forces_lb": [
+          387948.52539062506,
+          388000.00000000006
+        ],
+        "arc_ft": 75.81330584628778,
+        "endpoint_residual_ft": 2.220446049250313e-16,
+        "quadrature_residual_ft": 1.4210854715202004e-14
+      },
+      "sag_change_in": 0.00021236053296513902,
+      "relative_sag_change_percent": 0.0303469317410876,
+      "conditional_axial_extension_at_min_bundle_EA_in": 12.269829818181819,
+      "scope": "Generic catalogue weight, undefined Hunt service force, prescribed nominal endpoints, self-weight only. No finite displacement bound follows."
+    }
+  ],
+  "nominal_reference_nodes_above_FIELD_601_ft": {
+    "3BL": {
+      "H1": 158.85546874999997,
+      "H2": 161.70572916666663,
+      "H3": 163.9622395833333
+    },
+    "4BL": {
+      "H1": 143.89583333333334,
+      "H2": 147.16145833333334,
+      "H3": 148.79557291666666
+    }
+  },
+  "identifiability": {
+    "S680_end_span_vertical_Jacobian": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hypothetical_exact_polyline_length_Jacobian": [
+      0.0002929800666757812,
+      0.008168676841758513,
+      0.015075107968330443,
+      0.026338139354750312,
+      0.030186058260374696,
+      0.022466094477206523
+    ],
+    "polyline_length_rank": 1,
+    "interior_vertical_nullity_with_length_alone": 5,
+    "finite_kinematic_counterexample": {
+      "H2_change_ft_arbitrary": 0.25,
+      "H5_compensation_ft": -0.09785491393093762,
+      "polyline_length_residual_ft": 0.0,
+      "endpoint_coordinates_unchanged": true,
+      "is_structural_equilibrium_solution": false,
+      "is_source_supported_uncertainty_bound": false
+    },
+    "caution": "No mapping of S680 S to the prior polyline span is assumed. Hunt's listed cable length is not equated with this longer reference polyline. This demonstrates insufficiency of scalar geometry, not a possible magnitude of roof motion.",
+    "needed": "Reference-state convention, actual member lengths/prestrain, loads, 3D stiffness/coupling, supports, and validated final node coordinates or displacement outputs."
+  },
+  "validation": {
+    "support_rank": "passed",
+    "prior_local_catenary_reproduction": "passed",
+    "endpoint_and_arc_quadrature": "passed",
+    "end_tension_root": "passed",
+    "length_gradient_finite_difference": "passed",
+    "finite_equal_length_example": "passed",
+    "scope": "Numerical/kinematic validation only; no physical validation of installed roof geometry."
+  }
+}

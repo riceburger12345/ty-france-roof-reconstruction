@@ -1,0 +1,30 @@
+{
+  "camera_primary": {
+    "median_native_px": 0.7833569649009808,
+    "maximum_native_px": 2.2637295882353783,
+    "pixels": 155,
+    "independent_features": 1,
+    "used_in_fit": false
+  },
+  "camera_lower": {
+    "median_native_px": 0.28760128948851055,
+    "maximum_native_px": 1.124241938717181,
+    "pixels": 155,
+    "independent_features": 1,
+    "used_in_fit": false
+  },
+  "camera_upper": {
+    "median_native_px": 1.7048251901748708,
+    "maximum_native_px": 3.4300556337526604,
+    "pixels": 155,
+    "independent_features": 1,
+    "used_in_fit": false
+  },
+  "camera_weight10": {
+    "median_native_px": 2.6381219067175707,
+    "maximum_native_px": 4.09002774736499,
+    "pixels": 155,
+    "independent_features": 1,
+    "used_in_fit": false
+  }
+}

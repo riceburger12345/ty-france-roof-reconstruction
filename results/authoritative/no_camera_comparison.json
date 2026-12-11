@@ -1,0 +1,13 @@
+{
+  "samples": 12000,
+  "distance_q05_q10_q50_q90_q95_ft": [
+    278.3150473629712,
+    288.9351771464401,
+    313.1342098916043,
+    336.47627922340297,
+    343.77990553505094
+  ],
+  "fair_wall_probability_81point": 0.0040003838918073594,
+  "unchanged_samples": true,
+  "wall_prior_unchanged": true
+}

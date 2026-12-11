@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite this independent study if you use its code, results, or original figures. This is the Version 1.0.0 public edition; no release date is assigned in this preparation. MIT and CC-BY-4.0 apply to different files/contributions as specified in LICENSE_SCOPE.md and LICENSE_MAP.json, not as an unrestricted choice for every file. Derived-data coverage is limited to author-held rights; bare facts and third-party sources are not claimed or relicensed."
+title: "Ty France roof reconstruction: a conditional camera-assisted no-roof trajectory study"
+type: software
+authors:
+  - family-names: Su
+    given-names: Evan
+version: "1.0.0"
+repository-code: "https://github.com/riceburger12345/ty-france-roof-reconstruction"
+url: "https://github.com/riceburger12345/ty-france-roof-reconstruction"
+abstract: >-
+  Independent research by a UC Santa Barbara student. A nominal drawing-based
+  reconstruction gives a 351.3-ft median no-roof ground range, a central 90%
+  interval of 333.6–367.6 ft, and 25.2% joint fair-wall clearance. Unresolved
+  installed geometry of the 3BL and 4BL anchors and struck cable is excluded.
+  Hypothetical geometry-sensitivity scenarios are not a combined posterior.
+keywords:
+  - baseball
+  - photogrammetry
+  - Bayesian inference
+  - trajectory reconstruction
+  - uncertainty quantification

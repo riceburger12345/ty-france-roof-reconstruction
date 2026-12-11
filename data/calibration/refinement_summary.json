@@ -1,0 +1,286 @@
+{
+  "status": "conditional_joint_refinement_not_validated_calibration",
+  "optimizer_success": true,
+  "optimizer_message": "`ftol` termination condition is satisfied.",
+  "evaluations": 16,
+  "optimality": 0.026008626705960936,
+  "cost": 50.70449982111128,
+  "effective_background_matches_per_edge": 1.0,
+  "landmark_residual_scales_native_px": {
+    "initial": 2.0,
+    "third_base": 3.0
+  },
+  "focal_px": 2483.675300127903,
+  "camera_params": [
+    1.6872397562542445,
+    -0.10487078309454878,
+    0.0988885597192673,
+    0.18999855511642055,
+    -59.0031756605934,
+    10.150867747147405,
+    7.817494717974558
+  ],
+  "initial_landmark_rms_scalar_px": 0.7623981485992024,
+  "initial_landmark_residuals_px": [
+    -0.061177777092325414,
+    -1.3202847359999623,
+    -0.21076489069264426,
+    -0.13812501610556183,
+    0.06642962267155723,
+    -1.0382993364453206,
+    1.0199175929338309,
+    -0.8467008497371558
+  ],
+  "third_base_error_native_px": 1.8548053211568982,
+  "third_base_residual_xy_native_px": [
+    -0.9051126758461123,
+    -1.6189730768035133
+  ],
+  "positive_landmark_depths": true,
+  "heldout_background": {
+    "first": {
+      "matches": 23028,
+      "median_native_px": 0.7845672569019333,
+      "p90_native_px": 2.461756837633084
+    },
+    "wide": {
+      "matches": 559,
+      "median_native_px": 0.948414044749881,
+      "p90_native_px": 3.5042224633643664
+    }
+  },
+  "third_base_used_in_fit": true,
+  "ball_positions_used": false,
+  "event_distance_used": false,
+  "fitted_nodes": 98,
+  "training_edges": 202,
+  "training_matches": 12987,
+  "additional_cross_shot_links": [
+    [
+      192,
+      7800
+    ],
+    [
+      224,
+      7680
+    ],
+    [
+      256,
+      7560
+    ],
+    [
+      256,
+      7800
+    ],
+    [
+      288,
+      7560
+    ],
+    [
+      288,
+      7680
+    ],
+    [
+      288,
+      7800
+    ],
+    [
+      320,
+      7440
+    ],
+    [
+      352,
+      7440
+    ],
+    [
+      352,
+      7800
+    ]
+  ],
+  "lens_model": "principal_radial",
+  "principal_point_analysis": [
+    487.9585837481652,
+    237.99369130311493
+  ],
+  "radial_k1": -0.10944058070737771,
+  "active_lens_bounds": [],
+  "lens_parameter_bounds": {
+    "principal_point_analysis": [
+      [
+        240,
+        720
+      ],
+      [
+        135,
+        405
+      ]
+    ],
+    "radial_k1": [
+      -0.15,
+      0.15
+    ]
+  },
+  "assumptions": [
+    "Shared camera center across both shots",
+    "One common principal point after resizing all images to 960x540; square pixels; one shared normalized radial k1 when enabled",
+    "90-foot diamond, 18-inch bags, assumed 4-inch bag-top height, level field",
+    "Chosen residual scales and edge weights are sensitivity settings, not calibrated uncertainty"
+  ],
+  "limitations": [
+    "Third base is now fitting evidence and cannot independently validate this result.",
+    "Background held-out pairs participated in prior edge acceptance.",
+    "Several cross-shot links are included, but shared features and camera translation remain untested.",
+    "Physical timing and aerodynamic ambiguity remain unresolved."
+  ],
+  "input_sha256": {
+    "data/reconstruction/camera_landmarks.json": "c4284351e663210c333944e3e576df6f25fe660e20667d58c47a6ae19e373d81",
+    "data/reconstruction/conditional_camera.json": "bdeb18c36a55fb64b1a753a70b044c0a6e6bbc6aa1228fd64511150ccaf5438b",
+    "data/reconstruction/background_tracking/rotation-zoom/conditional_rotation_zoom.csv": "a817dc26d8875e6c5024aead80be520b47e7985d3d4a30066373326975db2504",
+    "data/reconstruction/background_tracking/first-view/tracking_summary.json": "c839833c30386adbc280474fd617bee32e4f55ac422fb096791b41e4d15f0642",
+    "data/reconstruction/background_tracking/first-view/accepted_homographies.npz": "e7b644302243c1a759f0d62d06ac14b77dd1e5d89d0c4e1825c5028ac081d6fb",
+    "data/reconstruction/background_tracking/first-view/matched_points.npz": "f9cc20225b61d68ef7003f8f1d4d8217b957aa31ae0a210eea0d001e8d4e3542",
+    "data/reconstruction/wide_view_landmark/evidence.json": "41857606bd7b5770e088c512b68c660c48d0cf71201ea8e6c1864a6c03705dc1",
+    "data/reconstruction/wide_view_landmark/chain_matches.json": "daca32d2fd9e25399c28f0054e704508a3f6f45712b22e79e3fb3d625377c2a6",
+    "data/reconstruction/camera_center_check/additional_links.json": "65ee1cfbcab74333473647a4ec80f2ae5982ce6080e0f00e46978c57915ead0d",
+    "data/reconstruction/extra_links_refinement/edge_weight_1/joint_parameters.npy": "10c8881dc78da7fd943c598915c0d17dae1a4cb2539b439fddc99ce4eae20e0d"
+  },
+  "roof_vector_rms_px": 5.73476476300692,
+  "roof_residuals_px": [
+    [
+      1.7284350697884747,
+      -3.72776633312742
+    ],
+    [
+      3.2636581265933273,
+      -1.6282230408645546
+    ],
+    [
+      2.8835666685042725,
+      1.7864356177690297
+    ],
+    [
+      5.9386769898434295,
+      2.431053288123053
+    ],
+    [
+      -1.8872444086396172,
+      0.6436406086081661
+    ],
+    [
+      -9.992005041576704,
+      3.261673525934725
+    ]
+  ],
+  "roof_positive_depths": true,
+  "roof_profile_offset_ft": 0.0,
+  "roof_landmark_scale_px": 5.0,
+  "roof_nodes": [
+    "3BL_H3",
+    "3BL_H2",
+    "3BL_H1",
+    "4BL_H3",
+    "4BL_H2",
+    "4BL_H1"
+  ],
+  "motion_end": 395,
+  "nodes": [
+    "0",
+    "4",
+    "8",
+    "12",
+    "16",
+    "20",
+    "24",
+    "28",
+    "32",
+    "36",
+    "40",
+    "44",
+    "48",
+    "52",
+    "56",
+    "60",
+    "64",
+    "68",
+    "72",
+    "76",
+    "80",
+    "84",
+    "88",
+    "92",
+    "96",
+    "100",
+    "104",
+    "108",
+    "112",
+    "116",
+    "120",
+    "124",
+    "128",
+    "132",
+    "136",
+    "140",
+    "144",
+    "148",
+    "152",
+    "156",
+    "160",
+    "164",
+    "168",
+    "172",
+    "176",
+    "180",
+    "184",
+    "188",
+    "192",
+    "196",
+    "200",
+    "204",
+    "208",
+    "212",
+    "216",
+    "220",
+    "224",
+    "228",
+    "232",
+    "236",
+    "240",
+    "244",
+    "248",
+    "252",
+    "256",
+    "260",
+    "264",
+    "268",
+    "272",
+    "276",
+    "280",
+    "284",
+    "288",
+    "292",
+    "296",
+    "300",
+    "304",
+    "308",
+    "312",
+    "316",
+    "320",
+    "324",
+    "328",
+    "332",
+    "336",
+    "340",
+    "344",
+    "348",
+    "352",
+    "356",
+    "360",
+    "364",
+    "368",
+    "371",
+    "7440",
+    "7560",
+    "7680",
+    "7800"
+  ]
+}

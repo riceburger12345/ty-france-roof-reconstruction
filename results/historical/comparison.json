@@ -1,0 +1,39 @@
+{
+  "status": "historical_diagnostics_only_do_not_average",
+  "source": "Original final technical report, section 9; retained to explain model history.",
+  "rows": [
+    {
+      "name": "Old camera: no height bound",
+      "median_ft": 319.0,
+      "q05_ft": 294.6,
+      "q95_ft": 353.4,
+      "fair_wall_percent": 1.95
+    },
+    {
+      "name": "Old camera: old roof bound",
+      "median_ft": 341.8,
+      "q05_ft": 318.2,
+      "q95_ft": 377.5,
+      "fair_wall_percent": 1.83
+    },
+    {
+      "name": "Old camera: fixed nominal camera",
+      "median_ft": 375.7,
+      "q05_ft": 355.9,
+      "q95_ft": 390.3,
+      "fair_wall_percent": 87.01
+    },
+    {
+      "name": "Early measured primary",
+      "median_ft": 351.9,
+      "fair_wall_percent": 24.85
+    },
+    {
+      "name": "Early measured repeat",
+      "median_ft": 350.7,
+      "fair_wall_percent": 32.03
+    }
+  ],
+  "precision": "Rounded values from original report; not substitute posterior arrays.",
+  "disposition": "Early camera models differ from the measured target. Early measured sampling discrepancy was resolved by completed unchanged-target sampling."
+}

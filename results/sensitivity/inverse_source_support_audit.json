@@ -1,0 +1,23 @@
+[
+  {
+    "case": "differential_z_p1",
+    "states": 4096,
+    "inverse_defined_and_source_target_finite_count": 4096,
+    "inverse_failure_count": 0,
+    "not_a_global_coverage_proof": true
+  },
+  {
+    "case": "shared_z_m1d5",
+    "states": 4096,
+    "inverse_defined_and_source_target_finite_count": 4084,
+    "inverse_failure_count": 12,
+    "not_a_global_coverage_proof": true
+  },
+  {
+    "case": "shared_z_p1d5",
+    "states": 4096,
+    "inverse_defined_and_source_target_finite_count": 4096,
+    "inverse_failure_count": 0,
+    "not_a_global_coverage_proof": true
+  }
+]

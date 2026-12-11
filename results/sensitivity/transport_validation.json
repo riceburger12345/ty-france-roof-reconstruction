@@ -1,0 +1,99 @@
+[
+  {
+    "case": "3BL_z_p0",
+    "states": 512,
+    "finite_map_fraction": 1.0,
+    "finite_target_fraction": 1.0,
+    "roundtrip_max_parameter_error": 1.3322676295501878e-15,
+    "forward_reverse_max_log_jacobian_sum": 0.0,
+    "contact_fraction_range": [
+      0.0004788340430480978,
+      0.9987504825059463
+    ]
+  },
+  {
+    "case": "differential_z_p1",
+    "states": 512,
+    "finite_map_fraction": 1.0,
+    "finite_target_fraction": 1.0,
+    "roundtrip_max_parameter_error": 2.842170943040401e-14,
+    "forward_reverse_max_log_jacobian_sum": 4.440892098500626e-16,
+    "contact_fraction_range": [
+      0.0004788340430480978,
+      0.9987504825059463
+    ]
+  },
+  {
+    "case": "3BL_H2_z_m1",
+    "states": 512,
+    "finite_map_fraction": 1.0,
+    "finite_target_fraction": 0.99609375,
+    "roundtrip_max_parameter_error": 2.1316282072803006e-14,
+    "forward_reverse_max_log_jacobian_sum": 4.996003610813204e-16,
+    "contact_fraction_range": [
+      0.0004788340430480978,
+      0.9987504825059463
+    ]
+  },
+  {
+    "case": "3BL_transverse_p1",
+    "states": 512,
+    "finite_map_fraction": 1.0,
+    "finite_target_fraction": 1.0,
+    "roundtrip_max_parameter_error": 2.842170943040401e-14,
+    "forward_reverse_max_log_jacobian_sum": 3.469446951953614e-16,
+    "contact_fraction_range": [
+      0.0004788340430480978,
+      0.9987504825059463
+    ]
+  },
+  {
+    "case": "3BL_along_p1",
+    "states": 512,
+    "finite_map_fraction": 1.0,
+    "finite_target_fraction": 0.98828125,
+    "roundtrip_max_parameter_error": 5.684341886080802e-14,
+    "forward_reverse_max_log_jacobian_sum": 8.049116928532385e-16,
+    "contact_fraction_range": [
+      0.0004788340430480978,
+      0.9987504825059463
+    ]
+  },
+  {
+    "case": "3BL_bow_z_p0d25",
+    "states": 512,
+    "finite_map_fraction": 1.0,
+    "finite_target_fraction": 0.998046875,
+    "roundtrip_max_parameter_error": 2.1316282072803006e-14,
+    "forward_reverse_max_log_jacobian_sum": 4.163336342344337e-16,
+    "contact_fraction_range": [
+      0.0004788340430480978,
+      0.9987504825059463
+    ],
+    "bow_64_to_128": {
+      "same_finite_status": true,
+      "max_log_target_change": 0.002715339364399938,
+      "max_contact_time_change_s": 2.2488061273140403e-05
+    },
+    "projected_curve_residual_rms_px_q05_q50_q95_by_strand": [
+      [
+        0.29923009330289085,
+        0.29899873040449026,
+        0.3202629057644948,
+        0.30936692529555576
+      ],
+      [
+        0.30611863823811647,
+        0.305964284184719,
+        0.3276949451477954,
+        0.3165893712168706
+      ],
+      [
+        0.3145130182260494,
+        0.314376204277103,
+        0.33671757572827665,
+        0.32533980143829105
+      ]
+    ]
+  }
+]

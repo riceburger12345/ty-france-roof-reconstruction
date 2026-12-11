@@ -1,0 +1,37 @@
+{
+  "principal": {
+    "q05_median_q95_ft": [
+      333.62465685229495,
+      351.2856791946168,
+      367.5826167596641
+    ],
+    "fair_wall_probability": 0.25237178582394,
+    "central_interval_probability": 0.9,
+    "retained_draws": 76800,
+    "wall_mcse_probability": 0.0026736060344616872,
+    "landing_fair_fraction_separate_quantity": 0.44109375,
+    "impact_time_q05_q50_q95_s": [
+      2.7882182748681794,
+      2.917445734249445,
+      3.0489737295389947
+    ]
+  },
+  "no_camera": {
+    "samples": 12000,
+    "distance_q05_q10_q50_q90_q95_ft": [
+      278.3150473629712,
+      288.9351771464401,
+      313.1342098916043,
+      336.47627922340297,
+      343.77990553505094
+    ],
+    "fair_wall_probability_81point": 0.0040003838918073594,
+    "unchanged_samples": true,
+    "wall_prior_unchanged": true
+  },
+  "comparison": {
+    "median_shift_ft": 38.151469303012504,
+    "interval_width_reduction_fraction": 0.48127956195814414,
+    "clearance_shift_percentage_points": 24.837140193213266
+  }
+}

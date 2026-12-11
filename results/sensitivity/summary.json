@@ -1,0 +1,5312 @@
+{
+  "status": "hypothetical_geometry_sensitivity_and_accuracy_planning_only",
+  "event_estimate_updated": false,
+  "geometry_distribution_assigned": false,
+  "geometry_averaged_posterior_created": false,
+  "preserved_conditional_q05_q50_q95_probability": [
+    333.62465685229495,
+    351.2856791946168,
+    367.5826167596641,
+    0.25237178582394
+  ],
+  "prior_materiality_full_spread": {
+    "median_ft": 5,
+    "interval_endpoint_ft": 10,
+    "wall_probability": 0.05
+  },
+  "selected_pairs": [
+    {
+      "mode": "shared_z",
+      "label": "Shared vertical shift",
+      "amplitude_ft": 1.5,
+      "minus": {
+        "case": "shared_z_m1d5",
+        "values": [
+          333.38227589407256,
+          350.4937624713157,
+          367.15403199735636,
+          0.24819909683584548
+        ],
+        "se": [
+          0.1752186539026956,
+          0.08633450648789422,
+          0.12507548632547716,
+          0.001989021895257001
+        ],
+        "adequate": true,
+        "ess_fraction": null,
+        "finite_fraction": 1.0,
+        "source": "Completed preserved reference-case MCMC, reused unchanged"
+      },
+      "plus": {
+        "case": "shared_z_p1d5",
+        "values": [
+          334.6401637121134,
+          352.3952044880948,
+          369.00275187237423,
+          0.26155986401453724
+        ],
+        "se": [
+          0.13875703332657857,
+          0.10133413545521561,
+          0.19987482956299912,
+          0.0022564763816520293
+        ],
+        "adequate": true,
+        "ess_fraction": null,
+        "finite_fraction": 1.0,
+        "source": "Completed preserved reference-case MCMC, reused unchanged"
+      },
+      "signed_full_difference_q05_q50_q95_probability": [
+        1.2578878180408424,
+        1.9014420167791286,
+        1.8487198750178777,
+        0.013360767178691751
+      ],
+      "absolute_full_difference": [
+        1.2578878180408424,
+        1.9014420167791286,
+        1.8487198750178777,
+        0.013360767178691751
+      ],
+      "slope_per_foot": [
+        0.4192959393469475,
+        0.6338140055930429,
+        0.6162399583392926,
+        0.004453589059563917
+      ],
+      "slope_mcse": [
+        0.07450211851802595,
+        0.044374985469749405,
+        0.07859447589606379,
+        0.0010026572340405815
+      ],
+      "local_linear_halfwidth_limits_ft": [
+        11.924751782207787,
+        3.9443748133347363,
+        8.113722475047739,
+        5.613450110829922
+      ],
+      "limiting_halfwidth_ft": 3.9443748133347363,
+      "mcse_conservative_linear_halfwidth_ft": 3.459901242236104,
+      "limiting_metric": "median",
+      "one_at_a_time_thresholds_pass_at_tested_amplitude": true,
+      "all_overlap_flags_pass": true
+    },
+    {
+      "mode": "differential_z",
+      "label": "3BL minus 4BL height difference",
+      "amplitude_ft": 0.5,
+      "minus": {
+        "case": "differential_z_m0d5",
+        "values": [
+          333.39796743357596,
+          350.95765344302794,
+          367.2834518883118,
+          0.2385884463690306
+        ],
+        "se": [
+          0.31643237485573483,
+          0.15024415521276552,
+          0.12564770366065922,
+          0.003322828032391897
+        ],
+        "adequate": true,
+        "ess_fraction": 0.8550743753623345,
+        "finite_fraction": 1.0,
+        "source": "importance_bounded"
+      },
+      "plus": {
+        "case": "differential_z_p0d5",
+        "values": [
+          333.87460222354855,
+          351.6445194432793,
+          367.8666914520271,
+          0.2666879342853134
+        ],
+        "se": [
+          0.4018789940980205,
+          0.1319538523656124,
+          0.13289806591278033,
+          0.004088817291387367
+        ],
+        "adequate": true,
+        "ess_fraction": 0.8492817321119349,
+        "finite_fraction": 0.9999609375,
+        "source": "importance_bounded"
+      },
+      "signed_full_difference_q05_q50_q95_probability": [
+        0.4766347899725929,
+        0.6868660002513707,
+        0.583239563715324,
+        0.028099487916282806
+      ],
+      "absolute_full_difference": [
+        0.4766347899725929,
+        0.6868660002513707,
+        0.583239563715324,
+        0.028099487916282806
+      ],
+      "slope_per_foot": [
+        0.4766347899725929,
+        0.6868660002513707,
+        0.583239563715324,
+        0.028099487916282806
+      ],
+      "slope_mcse": [
+        0.12827511703893657,
+        0.06984809225757563,
+        0.07082848609944667,
+        0.0014726171768015522
+      ],
+      "local_linear_halfwidth_limits_ft": [
+        10.490212013872311,
+        3.6397201187496266,
+        8.572806632234009,
+        0.8896959287828606
+      ],
+      "limiting_halfwidth_ft": 0.8896959287828606,
+      "mcse_conservative_linear_halfwidth_ft": 0.8052898583747542,
+      "limiting_metric": "wall_probability",
+      "one_at_a_time_thresholds_pass_at_tested_amplitude": true,
+      "all_overlap_flags_pass": true
+    },
+    {
+      "mode": "3BL_z",
+      "label": "3BL vertical shift",
+      "amplitude_ft": 0.5,
+      "minus": {
+        "case": "3BL_z_m0d5",
+        "values": [
+          333.231222015192,
+          350.7817944766817,
+          367.1366649077684,
+          0.23569295014584613
+        ],
+        "se": [
+          0.30270801595552443,
+          0.1688816385489727,
+          0.14835559715415103,
+          0.0032201775016256653
+        ],
+        "adequate": true,
+        "ess_fraction": 0.5477670498103583,
+        "finite_fraction": 1.0,
+        "source": "importance_bounded"
+      },
+      "plus": {
+        "case": "3BL_z_p0d5",
+        "values": [
+          334.0766944570941,
+          351.9737018464131,
+          367.964991934225,
+          0.2684029678961949
+        ],
+        "se": [
+          0.4496532758118649,
+          0.23995662805470938,
+          0.2024448075527664,
+          0.005015858257845131
+        ],
+        "adequate": false,
+        "ess_fraction": 0.17704855735015687,
+        "finite_fraction": 0.9998697916666667,
+        "source": "importance_bounded"
+      },
+      "signed_full_difference_q05_q50_q95_probability": [
+        0.8454724419021318,
+        1.1919073697314388,
+        0.8283270264565772,
+        0.03271001775034876
+      ],
+      "absolute_full_difference": [
+        0.8454724419021318,
+        1.1919073697314388,
+        0.8283270264565772,
+        0.03271001775034876
+      ],
+      "slope_per_foot": [
+        0.8454724419021318,
+        1.1919073697314388,
+        0.8283270264565772,
+        0.03271001775034876
+      ],
+      "slope_mcse": [
+        0.23506756360813774,
+        0.22960760904684316,
+        0.16259489440586714,
+        0.003421650572461621
+      ],
+      "local_linear_halfwidth_limits_ft": [
+        5.913853311115702,
+        2.097478431199986,
+        6.036263263543425,
+        0.764291850613057
+      ],
+      "limiting_halfwidth_ft": 0.764291850613057,
+      "mcse_conservative_linear_halfwidth_ft": 0.6320582115041772,
+      "limiting_metric": "wall_probability",
+      "one_at_a_time_thresholds_pass_at_tested_amplitude": true,
+      "all_overlap_flags_pass": false
+    },
+    {
+      "mode": "4BL_z",
+      "label": "4BL vertical shift",
+      "amplitude_ft": 1.0,
+      "minus": {
+        "case": "4BL_z_m1",
+        "values": [
+          333.8877893595613,
+          351.5839777208153,
+          367.90387206939573,
+          0.2744206895940138
+        ],
+        "se": [
+          0.3518867228124847,
+          0.12840576872532813,
+          0.111681417376493,
+          0.0038364841998620113
+        ],
+        "adequate": true,
+        "ess_fraction": 0.9272179865833439,
+        "finite_fraction": 1.0,
+        "source": "importance_flight"
+      },
+      "plus": {
+        "case": "4BL_z_p1",
+        "values": [
+          333.4288685569917,
+          351.00409549994,
+          367.2981149225006,
+          0.2298209348428739
+        ],
+        "se": [
+          0.31728612861601896,
+          0.13360923868181845,
+          0.09514469250154801,
+          0.0034269875143664247
+        ],
+        "adequate": true,
+        "ess_fraction": 0.9268922878461643,
+        "finite_fraction": 1.0,
+        "source": "importance_flight"
+      },
+      "signed_full_difference_q05_q50_q95_probability": [
+        -0.4589208025695939,
+        -0.5798822208753336,
+        -0.6057571468951437,
+        -0.04459975475113989
+      ],
+      "absolute_full_difference": [
+        0.4589208025695939,
+        0.5798822208753336,
+        0.6057571468951437,
+        0.04459975475113989
+      ],
+      "slope_per_foot": [
+        -0.22946040128479694,
+        -0.2899411104376668,
+        -0.30287857344757185,
+        -0.022299877375569946
+      ],
+      "slope_mcse": [
+        0.04022117989431025,
+        0.026427281831454378,
+        0.040261194261597424,
+        0.0006338878707169843
+      ],
+      "local_linear_halfwidth_limits_ft": [
+        21.790252139384183,
+        8.622440592250765,
+        16.50826581453606,
+        1.1210823978515732
+      ],
+      "limiting_halfwidth_ft": 1.1210823978515732,
+      "mcse_conservative_linear_halfwidth_ft": 1.0607759659345402,
+      "limiting_metric": "wall_probability",
+      "one_at_a_time_thresholds_pass_at_tested_amplitude": true,
+      "all_overlap_flags_pass": true
+    },
+    {
+      "mode": "3BL_slope_z",
+      "label": "3BL H1\u2013H3 rise change",
+      "amplitude_ft": 1.0,
+      "minus": {
+        "case": "3BL_slope_z_m1",
+        "values": [
+          333.34591859241186,
+          350.99273037247207,
+          367.43005876196975,
+          0.23522547940746055
+        ],
+        "se": [
+          0.3449778098353746,
+          0.16492957892391616,
+          0.11248369999654105,
+          0.0034029833653472104
+        ],
+        "adequate": true,
+        "ess_fraction": 0.4543543566904783,
+        "finite_fraction": 0.9999739583333334,
+        "source": "importance_bounded"
+      },
+      "plus": {
+        "case": "3BL_slope_z_p1",
+        "values": [
+          333.89891099429144,
+          351.6239204171591,
+          367.6773244288502,
+          0.26817066817043916
+        ],
+        "se": [
+          0.43291317411331615,
+          0.16504420355865657,
+          0.19715893446950583,
+          0.004611460724122478
+        ],
+        "adequate": true,
+        "ess_fraction": 0.388687311340868,
+        "finite_fraction": 0.9999348958333333,
+        "source": "importance_bounded"
+      },
+      "signed_full_difference_q05_q50_q95_probability": [
+        0.5529924018795782,
+        0.6311900446870595,
+        0.24726566688048024,
+        0.03294518876297861
+      ],
+      "absolute_full_difference": [
+        0.5529924018795782,
+        0.6311900446870595,
+        0.24726566688048024,
+        0.03294518876297861
+      ],
+      "slope_per_foot": [
+        0.2764962009397891,
+        0.31559502234352976,
+        0.12363283344024012,
+        0.016472594381489306
+      ],
+      "slope_mcse": [
+        0.1281559824471037,
+        0.07438527406190013,
+        0.08772185506087138,
+        0.0013539339744541906
+      ],
+      "local_linear_halfwidth_limits_ft": [
+        18.083431103231757,
+        7.921544457309956,
+        40.442331222772054,
+        1.517672287741946
+      ],
+      "limiting_halfwidth_ft": 1.517672287741946,
+      "mcse_conservative_linear_halfwidth_ft": 1.3034096660109888,
+      "limiting_metric": "wall_probability",
+      "one_at_a_time_thresholds_pass_at_tested_amplitude": true,
+      "all_overlap_flags_pass": true
+    },
+    {
+      "mode": "4BL_slope_z",
+      "label": "4BL H1\u2013H3 rise change",
+      "amplitude_ft": 1.0,
+      "minus": {
+        "case": "4BL_slope_z_m1",
+        "values": [
+          333.6638443007742,
+          351.3483364034126,
+          367.6569408002774,
+          0.25921255238121066
+        ],
+        "se": [
+          0.3385144679130392,
+          0.13985243113284956,
+          0.10757554458466359,
+          0.0036358929398243424
+        ],
+        "adequate": true,
+        "ess_fraction": 0.9942014608248,
+        "finite_fraction": 1.0,
+        "source": "importance_flight"
+      },
+      "plus": {
+        "case": "4BL_slope_z_p1",
+        "values": [
+          333.58811533199713,
+          351.2212333809576,
+          367.48803374745626,
+          0.2453589304427915
+        ],
+        "se": [
+          0.3525411214598706,
+          0.14469712984164537,
+          0.14773623933329164,
+          0.0035906398521981173
+        ],
+        "adequate": true,
+        "ess_fraction": 0.9941021342290126,
+        "finite_fraction": 1.0,
+        "source": "importance_flight"
+      },
+      "signed_full_difference_q05_q50_q95_probability": [
+        -0.0757289687770708,
+        -0.12710302245500316,
+        -0.1689070528211687,
+        -0.013853621938419158
+      ],
+      "absolute_full_difference": [
+        0.0757289687770708,
+        0.12710302245500316,
+        0.1689070528211687,
+        0.013853621938419158
+      ],
+      "slope_per_foot": [
+        -0.0378644843885354,
+        -0.06355151122750158,
+        -0.08445352641058435,
+        -0.006926810969209579
+      ],
+      "slope_mcse": [
+        0.01577015509132838,
+        0.012107470314916317,
+        0.02595693018433615,
+        0.00019755578993746302
+      ],
+      "local_linear_halfwidth_limits_ft": [
+        132.04986363194473,
+        39.3381676015619,
+        59.20415893223569,
+        3.609164464156405
+      ],
+      "limiting_halfwidth_ft": 3.609164464156405,
+      "mcse_conservative_linear_halfwidth_ft": 3.414403776112856,
+      "limiting_metric": "wall_probability",
+      "one_at_a_time_thresholds_pass_at_tested_amplitude": true,
+      "all_overlap_flags_pass": true
+    },
+    {
+      "mode": "3BL_H2_z",
+      "label": "3BL H2 bend",
+      "amplitude_ft": 0.5,
+      "minus": {
+        "case": "3BL_H2_z_m0d5",
+        "values": [
+          333.28090392789386,
+          350.7286439730801,
+          367.05061941950515,
+          0.24449652067606362
+        ],
+        "se": [
+          0.3351371890370564,
+          0.1266770291253254,
+          0.10652975162186745,
+          0.0033472322688191183
+        ],
+        "adequate": true,
+        "ess_fraction": 0.8443932667726283,
+        "finite_fraction": 0.9999869791666667,
+        "source": "importance_bounded"
+      },
+      "plus": {
+        "case": "3BL_H2_z_p0d5",
+        "values": [
+          334.06657975738494,
+          351.8859460135021,
+          368.17486855395117,
+          0.2601225222685013
+        ],
+        "se": [
+          0.34661357999034187,
+          0.1603872497612935,
+          0.2015397919017009,
+          0.003945608024096933
+        ],
+        "adequate": true,
+        "ess_fraction": 0.8845230184561214,
+        "finite_fraction": 0.9999869791666667,
+        "source": "importance_bounded"
+      },
+      "signed_full_difference_q05_q50_q95_probability": [
+        0.7856758294910833,
+        1.157302040421996,
+        1.1242491344460177,
+        0.015626001592437683
+      ],
+      "absolute_full_difference": [
+        0.7856758294910833,
+        1.157302040421996,
+        1.1242491344460177,
+        0.015626001592437683
+      ],
+      "slope_per_foot": [
+        0.7856758294910833,
+        1.157302040421996,
+        1.1242491344460177,
+        0.015626001592437683
+      ],
+      "slope_mcse": [
+        0.0933340912517364,
+        0.077622837110242,
+        0.12463037253575025,
+        0.0012724283332380723
+      ],
+      "local_linear_halfwidth_limits_ft": [
+        6.363947842507411,
+        2.160196657986022,
+        4.447412808072819,
+        1.599897443508449
+      ],
+      "limiting_halfwidth_ft": 1.599897443508449,
+      "mcse_conservative_linear_halfwidth_ft": 1.3758293440947458,
+      "limiting_metric": "wall_probability",
+      "one_at_a_time_thresholds_pass_at_tested_amplitude": true,
+      "all_overlap_flags_pass": true
+    },
+    {
+      "mode": "4BL_H2_z",
+      "label": "4BL H2 bend",
+      "amplitude_ft": 1.0,
+      "minus": {
+        "case": "4BL_H2_z_m1",
+        "values": [
+          333.68651656182453,
+          351.3676831694467,
+          367.65860086724865,
+          0.2579944751717939
+        ],
+        "se": [
+          0.34690017470848683,
+          0.13966630835417188,
+          0.10942244826544474,
+          0.003672055209850609
+        ],
+        "adequate": true,
+        "ess_fraction": 0.9938241458335957,
+        "finite_fraction": 1.0,
+        "source": "importance_flight"
+      },
+      "plus": {
+        "case": "4BL_H2_z_p1",
+        "values": [
+          333.5720489728847,
+          351.2080864822164,
+          367.48833355684604,
+          0.24664726996318492
+        ],
+        "se": [
+          0.3506934355903862,
+          0.13700595834935372,
+          0.14228357057776067,
+          0.003554653998207528
+        ],
+        "adequate": true,
+        "ess_fraction": 0.9936271792711053,
+        "finite_fraction": 1.0,
+        "source": "importance_flight"
+      },
+      "signed_full_difference_q05_q50_q95_probability": [
+        -0.11446758893981723,
+        -0.15959668723030518,
+        -0.17026731040260756,
+        -0.01134720520860899
+      ],
+      "absolute_full_difference": [
+        0.11446758893981723,
+        0.15959668723030518,
+        0.17026731040260756,
+        0.01134720520860899
+      ],
+      "slope_per_foot": [
+        -0.057233794469908617,
+        -0.07979834361515259,
+        -0.08513365520130378,
+        -0.005673602604304495
+      ],
+      "slope_mcse": [
+        0.02645489875824331,
+        0.009915536564769513,
+        0.024744394043524385,
+        0.0001724102166867989
+      ],
+      "local_linear_halfwidth_limits_ft": [
+        87.360973465228,
+        31.328971088132775,
+        58.73117967479713,
+        4.40637135583532
+      ],
+      "limiting_halfwidth_ft": 4.40637135583532,
+      "mcse_conservative_linear_halfwidth_ft": 4.153912053620777,
+      "limiting_metric": "wall_probability",
+      "one_at_a_time_thresholds_pass_at_tested_amplitude": true,
+      "all_overlap_flags_pass": true
+    },
+    {
+      "mode": "3BL_transverse",
+      "label": "3BL transverse position",
+      "amplitude_ft": 0.5,
+      "minus": {
+        "case": "3BL_transverse_m0d5",
+        "values": [
+          334.31909876302007,
+          352.1767220168751,
+          368.41488036296585,
+          0.242985514341181
+        ],
+        "se": [
+          0.3342414505459544,
+          0.14111528010517813,
+          0.2226356728637779,
+          0.003973679891946015
+        ],
+        "adequate": true,
+        "ess_fraction": 0.9041730561744521,
+        "finite_fraction": 0.9999869791666667,
+        "source": "importance_bounded"
+      },
+      "plus": {
+        "case": "3BL_transverse_p0d5",
+        "values": [
+          332.99461620751487,
+          350.4865179333392,
+          366.89379318889206,
+          0.25862854182808404
+        ],
+        "se": [
+          0.3309553697803778,
+          0.12592483508129546,
+          0.09852299048210969,
+          0.0032984958439288324
+        ],
+        "adequate": true,
+        "ess_fraction": 0.8925466166115101,
+        "finite_fraction": 0.9999479166666667,
+        "source": "importance_bounded"
+      },
+      "signed_full_difference_q05_q50_q95_probability": [
+        -1.3244825555051989,
+        -1.690204083535889,
+        -1.5210871740737844,
+        0.01564302748690302
+      ],
+      "absolute_full_difference": [
+        1.3244825555051989,
+        1.690204083535889,
+        1.5210871740737844,
+        0.01564302748690302
+      ],
+      "slope_per_foot": [
+        -1.3244825555051989,
+        -1.690204083535889,
+        -1.5210871740737844,
+        0.01564302748690302
+      ],
+      "slope_mcse": [
+        0.10549382461479671,
+        0.06704019501837274,
+        0.16206502519767282,
+        0.0016736195897884263
+      ],
+      "local_linear_halfwidth_limits_ft": [
+        3.7750591574177768,
+        1.479111324101186,
+        3.2871225825992414,
+        1.5981561127429469
+      ],
+      "limiting_halfwidth_ft": 1.479111324101186,
+      "mcse_conservative_linear_halfwidth_ft": 1.3164638727337115,
+      "limiting_metric": "median",
+      "one_at_a_time_thresholds_pass_at_tested_amplitude": true,
+      "all_overlap_flags_pass": true
+    },
+    {
+      "mode": "4BL_transverse",
+      "label": "4BL transverse position",
+      "amplitude_ft": 1.0,
+      "minus": {
+        "case": "4BL_transverse_m1",
+        "values": [
+          332.98061567534285,
+          350.4451661228458,
+          366.8822565965937,
+          0.24328524420425687
+        ],
+        "se": [
+          0.32467662581883,
+          0.12722520867259127,
+          0.09483471622980057,
+          0.0032435672430010634
+        ],
+        "adequate": true,
+        "ess_fraction": 0.9023194824920477,
+        "finite_fraction": 1.0,
+        "source": "importance_flight"
+      },
+      "plus": {
+        "case": "4BL_transverse_p1",
+        "values": [
+          334.2956870870226,
+          352.1508454281951,
+          368.39912800230184,
+          0.2610536608016907
+        ],
+        "se": [
+          0.360431226963515,
+          0.12965113044510254,
+          0.19376792325472672,
+          0.004107161405866682
+        ],
+        "adequate": true,
+        "ess_fraction": 0.9099089484082117,
+        "finite_fraction": 1.0,
+        "source": "importance_flight"
+      },
+      "signed_full_difference_q05_q50_q95_probability": [
+        1.315071411679753,
+        1.7056793053492925,
+        1.516871405708116,
+        0.017768416597433806
+      ],
+      "absolute_full_difference": [
+        1.315071411679753,
+        1.7056793053492925,
+        1.516871405708116,
+        0.017768416597433806
+      ],
+      "slope_per_foot": [
+        0.6575357058398765,
+        0.8528396526746462,
+        0.758435702854058,
+        0.008884208298716903
+      ],
+      "slope_mcse": [
+        0.06075725410554538,
+        0.03525625711982243,
+        0.07363289283776996,
+        0.0007511838026453055
+      ],
+      "local_linear_halfwidth_limits_ft": [
+        7.604149790791137,
+        2.9313833991648797,
+        6.592516651292358,
+        2.813981748222924
+      ],
+      "limiting_halfwidth_ft": 2.813981748222924,
+      "mcse_conservative_linear_halfwidth_ft": 2.406952996930789,
+      "limiting_metric": "wall_probability",
+      "one_at_a_time_thresholds_pass_at_tested_amplitude": true,
+      "all_overlap_flags_pass": true
+    },
+    {
+      "mode": "3BL_along",
+      "label": "3BL along-span position",
+      "amplitude_ft": 0.5,
+      "minus": {
+        "case": "3BL_along_m0d5",
+        "values": [
+          334.4215550230089,
+          352.1320977851503,
+          368.33604769731113,
+          0.2656193066909267
+        ],
+        "se": [
+          0.28520493287836074,
+          0.16199745387366127,
+          0.16879979094896222,
+          0.004914443050277795
+        ],
+        "adequate": true,
+        "ess_fraction": 0.36682285597473685,
+        "finite_fraction": 0.9999869791666667,
+        "source": "importance_bounded"
+      },
+      "plus": {
+        "case": "3BL_along_p0d5",
+        "values": [
+          333.13617150716976,
+          350.6264289127434,
+          366.95182753620475,
+          0.240617901014389
+        ],
+        "se": [
+          0.4621073176208523,
+          0.14892878106980995,
+          0.0907618854825317,
+          0.003228816072612915
+        ],
+        "adequate": true,
+        "ess_fraction": 0.596003678635883,
+        "finite_fraction": 0.9998828125,
+        "source": "importance_bounded"
+      },
+      "signed_full_difference_q05_q50_q95_probability": [
+        -1.2853835158391576,
+        -1.5056688724068863,
+        -1.3842201611063842,
+        -0.02500140567653769
+      ],
+      "absolute_full_difference": [
+        1.2853835158391576,
+        1.5056688724068863,
+        1.3842201611063842,
+        0.02500140567653769
+      ],
+      "slope_per_foot": [
+        -1.2853835158391576,
+        -1.5056688724068863,
+        -1.3842201611063842,
+        -0.02500140567653769
+      ],
+      "slope_mcse": [
+        0.24389387223581524,
+        0.11432710135492567,
+        0.12349050298012441,
+        0.002980078392008035
+      ],
+      "local_linear_halfwidth_limits_ft": [
+        3.8898896231260363,
+        1.6603916344525513,
+        3.612142158082413,
+        0.9999437760997971
+      ],
+      "limiting_halfwidth_ft": 0.9999437760997971,
+      "mcse_conservative_linear_halfwidth_ft": 0.8074527902734553,
+      "limiting_metric": "wall_probability",
+      "one_at_a_time_thresholds_pass_at_tested_amplitude": true,
+      "all_overlap_flags_pass": true
+    },
+    {
+      "mode": "4BL_along",
+      "label": "4BL along-span position",
+      "amplitude_ft": 1.0,
+      "minus": {
+        "case": "4BL_along_m1",
+        "values": [
+          334.0639173505466,
+          351.80465953662866,
+          368.1119997498618,
+          0.2697190373887899
+        ],
+        "se": [
+          0.3261088342329084,
+          0.14890653070112891,
+          0.14785882689032673,
+          0.003915180397728899
+        ],
+        "adequate": true,
+        "ess_fraction": 0.9596880748809408,
+        "finite_fraction": 1.0,
+        "source": "importance_flight"
+      },
+      "plus": {
+        "case": "4BL_along_p1",
+        "values": [
+          333.25229087625684,
+          350.7611377433199,
+          367.1074032061487,
+          0.23530141190137907
+        ],
+        "se": [
+          0.31126583051521095,
+          0.11708234491864603,
+          0.09206923712592266,
+          0.003359284332687261
+        ],
+        "adequate": true,
+        "ess_fraction": 0.958961430180324,
+        "finite_fraction": 1.0,
+        "source": "importance_flight"
+      },
+      "signed_full_difference_q05_q50_q95_probability": [
+        -0.811626474289767,
+        -1.0435217933087415,
+        -1.0045965437130917,
+        -0.03441762548741081
+      ],
+      "absolute_full_difference": [
+        0.811626474289767,
+        1.0435217933087415,
+        1.0045965437130917,
+        0.03441762548741081
+      ],
+      "slope_per_foot": [
+        -0.4058132371448835,
+        -0.5217608966543708,
+        -0.5022982718565459,
+        -0.017208812743705407
+      ],
+      "slope_mcse": [
+        0.03798668352784633,
+        0.03155017166772301,
+        0.044346104702891215,
+        0.0005027306573989847
+      ],
+      "local_linear_halfwidth_limits_ft": [
+        12.320938654386229,
+        4.791466773440615,
+        9.954244878286138,
+        1.4527440313478008
+      ],
+      "limiting_halfwidth_ft": 1.4527440313478008,
+      "mcse_conservative_linear_halfwidth_ft": 1.3725498979372552,
+      "limiting_metric": "wall_probability",
+      "one_at_a_time_thresholds_pass_at_tested_amplitude": true,
+      "all_overlap_flags_pass": true
+    },
+    {
+      "mode": "3BL_bow_z",
+      "label": "3BL inter-hanger bow",
+      "amplitude_ft": 0.25,
+      "minus": {
+        "case": "3BL_bow_z_m0d25",
+        "values": [
+          334.2490369701263,
+          352.1958057383105,
+          368.36150642149,
+          0.2697137695354729
+        ],
+        "se": [
+          0.33989412928544793,
+          0.17460093160670895,
+          0.21448590019998917,
+          0.004644886302555817
+        ],
+        "adequate": true,
+        "ess_fraction": 0.48680619573288414,
+        "finite_fraction": 0.9999869791666667,
+        "source": "importance_bounded"
+      },
+      "plus": {
+        "case": "3BL_bow_z_p0d25",
+        "values": [
+          333.21484047162664,
+          350.4606165219178,
+          366.7820177795403,
+          0.23621694548475675
+        ],
+        "se": [
+          0.3081437423736714,
+          0.17740989964881268,
+          0.1262206960923195,
+          0.003416471549286407
+        ],
+        "adequate": true,
+        "ess_fraction": 0.40507702810871893,
+        "finite_fraction": 0.9999348958333333,
+        "source": "importance_bounded"
+      },
+      "signed_full_difference_q05_q50_q95_probability": [
+        -1.034196498499682,
+        -1.7351892163927118,
+        -1.5794886419496947,
+        -0.033496824050716134
+      ],
+      "absolute_full_difference": [
+        1.034196498499682,
+        1.7351892163927118,
+        1.5794886419496947,
+        0.033496824050716134
+      ],
+      "slope_per_foot": [
+        -2.068392996999364,
+        -3.4703784327854237,
+        -3.1589772838993895,
+        -0.06699364810143227
+      ],
+      "slope_mcse": [
+        0.4676684047292024,
+        0.3699676444741277,
+        0.48464110971976465,
+        0.00676778866512404
+      ],
+      "local_linear_halfwidth_limits_ft": [
+        2.417335587218456,
+        0.7203825313060828,
+        1.5827907422708918,
+        0.3731697065093179
+      ],
+      "limiting_halfwidth_ft": 0.3731697065093179,
+      "mcse_conservative_linear_halfwidth_ft": 0.31044629904219784,
+      "limiting_metric": "wall_probability",
+      "one_at_a_time_thresholds_pass_at_tested_amplitude": true,
+      "all_overlap_flags_pass": true
+    }
+  ],
+  "independent_local_basis": [
+    "shared_z",
+    "differential_z",
+    "3BL_slope_z",
+    "4BL_slope_z",
+    "3BL_H2_z",
+    "4BL_H2_z",
+    "3BL_transverse",
+    "4BL_transverse",
+    "3BL_along",
+    "4BL_along",
+    "3BL_bow_z"
+  ],
+  "local_l1_slope_sum": [
+    7.945560647856013,
+    11.240685400501121,
+    9.786255204029686,
+    0.21734954199625894
+  ],
+  "local_equal_halfwidth_linear_limits_inches": [
+    7.551386574110422,
+    2.668876401314689,
+    6.131047959519163,
+    1.3802651583464742
+  ],
+  "local_equal_halfwidth_conservative_linear_limits_inches": [
+    5.435823603455135,
+    2.2446037006361648,
+    4.7573252524161225,
+    1.162469264962279
+  ],
+  "local_linear_budget_not_a_physical_or_global_nonlinear_bound": true,
+  "combined_corners": [
+    {
+      "each_basis_coefficient_halfwidth_inches": 1.0,
+      "minus": [
+        333.2702664789892,
+        350.6557803598539,
+        367.03540761685537,
+        0.2345370611052957
+      ],
+      "plus": [
+        334.04849956720676,
+        351.92298043335256,
+        368.13789442263226,
+        0.2708249966222722
+      ],
+      "full_difference": [
+        0.7782330882175756,
+        1.2672000734986568,
+        1.1024868057768913,
+        0.03628793551697651
+      ],
+      "full_difference_mcse": [
+        0.16177971424739904,
+        0.11159648009151588,
+        0.13049146694537342,
+        0.0019403599854291164
+      ],
+      "thresholds_pass": true,
+      "overlap_flags_pass": true,
+      "finite_fractions": [
+        0.9999739583333334,
+        0.9999609375
+      ],
+      "aligned_corner_linear_prediction_full_difference": [
+        0.8827659228076025,
+        1.3100462055715572,
+        1.1240134759803528,
+        0.03622492366604316
+      ],
+      "local_l1_full_spread_budget_by_metric": [
+        1.3242601079760021,
+        1.8734475667501869,
+        1.6310425340049477,
+        0.03622492366604316
+      ],
+      "not_an_exhaustive_nonlinear_bound": true
+    },
+    {
+      "each_basis_coefficient_halfwidth_inches": 2.0,
+      "minus": [
+        332.87931668709297,
+        350.02675188898905,
+        366.5273033978569,
+        0.2175829969928429
+      ],
+      "plus": [
+        334.5549423403921,
+        352.60865697929455,
+        368.7531049531939,
+        0.28952048565121946
+      ],
+      "full_difference": [
+        1.6756256532991074,
+        2.581905090305497,
+        2.225801555337,
+        0.07193748865837657
+      ],
+      "full_difference_mcse": [
+        0.24241156101350214,
+        0.22782345285810277,
+        0.24571245937623018,
+        0.00477775738904942
+      ],
+      "thresholds_pass": false,
+      "overlap_flags_pass": false,
+      "finite_fractions": [
+        0.999921875,
+        0.9998828125
+      ],
+      "aligned_corner_linear_prediction_full_difference": [
+        1.765531845615205,
+        2.6200924111431143,
+        2.2480269519607057,
+        0.07244984733208631
+      ],
+      "local_l1_full_spread_budget_by_metric": [
+        2.6485202159520043,
+        3.7468951335003737,
+        3.2620850680098954,
+        0.07244984733208631
+      ],
+      "not_an_exhaustive_nonlinear_bound": true
+    }
+  ],
+  "calibration_checks": {
+    "new_fit_count": 39,
+    "all_optimizer_success": true,
+    "all_roof_positive_depths": true,
+    "cost_range": [
+      49.04937259362118,
+      54.8216387750471
+    ],
+    "roof_vector_rms_px_range": [
+      4.908828562775129,
+      7.208520402221496
+    ],
+    "initial_landmark_rms_scalar_px_range": [
+      0.7002207560765514,
+      0.8471222454610743
+    ],
+    "first_heldout_median_px_range": [
+      0.7663893879308926,
+      0.8116373259586884
+    ],
+    "wide_heldout_median_px_range": [
+      0.9215729768497442,
+      0.9991300938894725
+    ]
+  },
+  "scenario_records": [
+    {
+      "case": "3BL_H2_z_m0d5",
+      "mode": "3BL_H2_z",
+      "amplitude_ft": -0.5,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          -0.049005398661767896,
+          -0.007774224385206786
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 0.9999869791666667,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": -0.06104492165512001,
+        "launch_angle_translation_deg": -0.015108385537393458,
+        "reference_match_residual_ft": [
+          -8.526512829121202e-14,
+          0.0
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 0.9999869791666667,
+      "importance_ess": 64849.40288813785,
+      "ess_fraction": 0.8443932667726283,
+      "maximum_weight": 0.0005113304473981916,
+      "tail_shape_diagnostic_k": 0.400134060994251,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        333.28090392789386,
+        350.7286439730801,
+        367.05061941950515
+      ],
+      "fair_wall_probability": 0.24449652067606362,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.3351371890370564,
+        0.1266770291253254,
+        0.10652975162186745,
+        0.0033472322688191183
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        -0.34336181233430807,
+        -0.5570352215430034,
+        -0.5320670192783723,
+        -0.007875265147891414
+      ],
+      "paired_difference_mcse": [
+        0.07906836517603674,
+        0.04807818024231169,
+        0.03884028481430566,
+        0.0006706942574282593
+      ],
+      "group_summaries": [
+        [
+          333.2714220697519,
+          350.5709264698497,
+          367.1344102192781,
+          0.2510158770260394
+        ],
+        [
+          333.07666493540836,
+          350.6905724856035,
+          366.9543456997504,
+          0.23453109964421248
+        ],
+        [
+          333.33961571652486,
+          350.7588377973692,
+          367.00822449490016,
+          0.24245081761437312
+        ],
+        [
+          333.4524500704537,
+          350.9274244665446,
+          367.1614535386646,
+          0.24997736154500064
+        ]
+      ],
+      "seconds": 56.36705040931702,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "3BL_H2_z_m1",
+      "mode": "3BL_H2_z",
+      "amplitude_ft": -1.0,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          -0.0979863118944281,
+          -0.01555602102191786
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 0.9999479166666667,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": -0.12205934236254061,
+        "launch_angle_translation_deg": -0.030231486947322132,
+        "reference_match_residual_ft": [
+          0.0,
+          -2.842170943040401e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 0.9999479166666667,
+      "importance_ess": 42002.37567869954,
+      "ess_fraction": 0.5469059333164003,
+      "maximum_weight": 0.0009528265348056615,
+      "tail_shape_diagnostic_k": 0.43558516159556704,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        332.91294547410575,
+        350.14526892000976,
+        366.5952473807132
+      ],
+      "fair_wall_probability": 0.23606049038394777,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.2760850886996706,
+        0.1289831403001038,
+        0.11808830811178714,
+        0.0032916636431187534
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        -0.7113202661224136,
+        -1.140410274613373,
+        -0.9874390580703221,
+        -0.016311295440007256
+      ],
+      "paired_difference_mcse": [
+        0.17988954304765525,
+        0.06866000141898722,
+        0.05547858333071054,
+        0.001291016166680504
+      ],
+      "group_summaries": [
+        [
+          332.7394258039547,
+          349.9101813528286,
+          366.60455227778704,
+          0.24141480592108971
+        ],
+        [
+          333.05150838202485,
+          350.12258151593875,
+          366.44555511551863,
+          0.22765498476000873
+        ],
+        [
+          332.8816425733184,
+          350.1459490774576,
+          366.5828372763927,
+          0.23307579875139178
+        ],
+        [
+          333.0132377422815,
+          350.43324418054954,
+          366.7171692053298,
+          0.2420824115282216
+        ]
+      ],
+      "seconds": 66.12162232398987,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "3BL_H2_z_p0d5",
+      "mode": "3BL_H2_z",
+      "amplitude_ft": 0.5,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          0.049029886034798326,
+          0.007766662304425182
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 1.0,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.0610754250243202,
+        "launch_angle_translation_deg": 0.015093689430585581,
+        "reference_match_residual_ft": [
+          -5.400124791776761e-13,
+          5.684341886080802e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 0.9999869791666667,
+      "importance_ess": 67931.36781743012,
+      "ess_fraction": 0.8845230184561214,
+      "maximum_weight": 0.0002106858620576448,
+      "tail_shape_diagnostic_k": 0.3618228617533822,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        334.06657975738494,
+        351.8859460135021,
+        368.17486855395117
+      ],
+      "fair_wall_probability": 0.2601225222685013,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.34661357999034187,
+        0.1603872497612935,
+        0.2015397919017009,
+        0.003945608024096933
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        0.4423140171567752,
+        0.6002668188789926,
+        0.5921821151676454,
+        0.007750736444546269
+      ],
+      "paired_difference_mcse": [
+        0.04843646176550949,
+        0.040956559607933915,
+        0.099483125142184,
+        0.0006545083274459368
+      ],
+      "group_summaries": [
+        [
+          334.37630855674104,
+          351.7833150330907,
+          368.35417860914123,
+          0.2665049338341352
+        ],
+        [
+          333.3765785197208,
+          351.6160871294083,
+          368.03545521256405,
+          0.24611005328000862
+        ],
+        [
+          334.18572121706666,
+          352.0637874809664,
+          368.02019298916747,
+          0.2606184456822421
+        ],
+        [
+          334.23075671477693,
+          352.08519307013853,
+          368.18023167530987,
+          0.2673444210632364
+        ]
+      ],
+      "seconds": 52.500521183013916,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "3BL_H2_z_p1",
+      "mode": "3BL_H2_z",
+      "amplitude_ft": 1.0,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          0.0980842613995022,
+          0.015525772684401641
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 0.9999479166666667,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.12218135585547585,
+        "launch_angle_translation_deg": 0.03017270249212557,
+        "reference_match_residual_ft": [
+          0.0,
+          0.0
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 0.9999088541666666,
+      "importance_ess": 48059.90768451851,
+      "ess_fraction": 0.6257800479755015,
+      "maximum_weight": 0.0007411941211824875,
+      "tail_shape_diagnostic_k": 0.4014879020186886,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        334.56999748171705,
+        352.50329851881355,
+        368.8257193744394
+      ],
+      "fair_wall_probability": 0.26766939091925895,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.3468821485749842,
+        0.15670159296698313,
+        0.20968618520451224,
+        0.004456048914329269
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        0.9457317414888848,
+        1.217619324190423,
+        1.24303293565589,
+        0.015297605095303923
+      ],
+      "paired_difference_mcse": [
+        0.09027291988538827,
+        0.0674686755572585,
+        0.12680626074561835,
+        0.0015124928684936297
+      ],
+      "group_summaries": [
+        [
+          334.87889252153485,
+          352.3989599159212,
+          369.0701555526594,
+          0.27327776337956167
+        ],
+        [
+          333.95726569041824,
+          352.07261314392395,
+          368.6644462542554,
+          0.2504554837714273
+        ],
+        [
+          334.62594518359384,
+          352.7928901736386,
+          368.71507457688375,
+          0.27002949647814734
+        ],
+        [
+          334.66576030292333,
+          352.7169706411514,
+          368.76823893678414,
+          0.2771356090410084
+        ]
+      ],
+      "seconds": 50.980286836624146,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "3BL_along_m0d5",
+      "mode": "3BL_along",
+      "amplitude_ft": -0.5,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          0.08639278113917488,
+          -0.036151958419389466
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 1.0,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.10761754215303028,
+        "launch_angle_translation_deg": -0.07025752006480389,
+        "reference_match_residual_ft": [
+          2.842170943040401e-14,
+          5.684341886080802e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 0.9999869791666667,
+      "importance_ess": 28171.99533885979,
+      "ess_fraction": 0.36682285597473685,
+      "maximum_weight": 0.003918290423356954,
+      "tail_shape_diagnostic_k": 0.6037654218035917,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        334.4215550230089,
+        352.1320977851503,
+        368.33604769731113
+      ],
+      "fair_wall_probability": 0.2656193066909267,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.28520493287836074,
+        0.16199745387366127,
+        0.16879979094896222,
+        0.004914443050277795
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        0.7972892827807527,
+        0.8464185905271506,
+        0.7533612585276046,
+        0.013247520866971674
+      ],
+      "paired_difference_mcse": [
+        0.09969250205590613,
+        0.08204252385809413,
+        0.07771762087147761,
+        0.0019606879579677438
+      ],
+      "group_summaries": [
+        [
+          334.4638867248037,
+          352.0522268646616,
+          368.5437852928254,
+          0.27504891943279663
+        ],
+        [
+          333.96872314036546,
+          351.8416696953028,
+          368.0934573973986,
+          0.24648817487247898
+        ],
+        [
+          334.60646008726246,
+          352.46860282239,
+          368.2022604046533,
+          0.27043493763740256
+        ],
+        [
+          334.6731491302939,
+          352.13282330357686,
+          368.34337611654985,
+          0.2708381108078571
+        ]
+      ],
+      "seconds": 42.563169956207275,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "3BL_along_m1",
+      "mode": "3BL_along",
+      "amplitude_ft": -1.0,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          0.17302347192735437,
+          -0.07227272955840155
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 0.9999479166666667,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.2155314429987981,
+        "launch_angle_translation_deg": -0.1404544309379435,
+        "reference_match_residual_ft": [
+          -5.684341886080802e-14,
+          -1.9895196601282805e-13
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 0.999921875,
+      "importance_ess": 12472.72954589895,
+      "ess_fraction": 0.1624053326288926,
+      "maximum_weight": 0.003578323226557894,
+      "tail_shape_diagnostic_k": 0.6470328485585453,
+      "adequate_overlap": false,
+      "distance_q05_q50_q95_ft": [
+        335.33311645015186,
+        353.1291327312789,
+        369.2401913017293
+      ],
+      "fair_wall_probability": 0.2818136140910109,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.26402403792880885,
+        0.23722961711401505,
+        0.21293440665564717,
+        0.0063965638593266455
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        1.708850709923695,
+        1.8434535366557725,
+        1.657504862945757,
+        0.02944182826705588
+      ],
+      "paired_difference_mcse": [
+        0.25110509314805524,
+        0.19105368360888855,
+        0.14921525279245187,
+        0.004036604734883179
+      ],
+      "group_summaries": [
+        [
+          334.81433245661987,
+          353.194549447987,
+          369.6797456573059,
+          0.29476861218538913
+        ],
+        [
+          335.1060167155532,
+          352.77974273333194,
+          369.0430058078998,
+          0.25488994211567634
+        ],
+        [
+          335.9065430359624,
+          353.5524783322283,
+          369.02598857563015,
+          0.2854920200003048
+        ],
+        [
+          335.61547493810707,
+          352.9313968007931,
+          369.2259670928026,
+          0.29281981414820846
+        ]
+      ],
+      "seconds": 57.21881651878357,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "3BL_along_p0d5",
+      "mode": "3BL_along",
+      "amplitude_ft": 0.5,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          -0.08615483578398056,
+          0.036182960724473516
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 0.9998958333333333,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": -0.10732113898189621,
+        "launch_angle_translation_deg": 0.07031776977648561,
+        "reference_match_residual_ft": [
+          -2.842170943040401e-14,
+          2.842170943040401e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 0.9998828125,
+      "importance_ess": 45773.08251923582,
+      "ess_fraction": 0.596003678635883,
+      "maximum_weight": 0.0007303510996815894,
+      "tail_shape_diagnostic_k": 0.5916890499357301,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        333.13617150716976,
+        350.6264289127434,
+        366.95182753620475
+      ],
+      "fair_wall_probability": 0.240617901014389,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.4621073176208523,
+        0.14892878106980995,
+        0.0907618854825317,
+        0.003228816072612915
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        -0.4880942330584048,
+        -0.6592502818797357,
+        -0.6308589025787796,
+        -0.011753884809566018
+      ],
+      "paired_difference_mcse": [
+        0.1679348559667652,
+        0.05713524088413629,
+        0.0609885037537899,
+        0.0013921455255221339
+      ],
+      "group_summaries": [
+        [
+          333.4117699690452,
+          350.4120108696463,
+          366.97012088562917,
+          0.2464841893286403
+        ],
+        [
+          332.6101684865614,
+          350.5941095490574,
+          366.96088726139,
+          0.23391849515061702
+        ],
+        [
+          333.30982146341665,
+          350.77026883014486,
+          366.8792310434295,
+          0.23748898628531892
+        ],
+        [
+          333.2992694858,
+          350.71146316923995,
+          367.0006762872331,
+          0.2443594534442118
+        ]
+      ],
+      "seconds": 41.520599365234375,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "3BL_along_p1",
+      "mode": "3BL_along",
+      "amplitude_ft": 1.0,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          -0.17207169045794787,
+          0.07239673676704768
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 0.9993098958333333,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": -0.21434583025368553,
+        "launch_angle_translation_deg": 0.1406954258751628,
+        "reference_match_residual_ft": [
+          -2.842170943040401e-14,
+          -2.8421709430404007e-13
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 0.999296875,
+      "importance_ess": 11640.90407094415,
+      "ess_fraction": 0.1515742717570853,
+      "maximum_weight": 0.004416780438407467,
+      "tail_shape_diagnostic_k": 0.670238898497906,
+      "adequate_overlap": false,
+      "distance_q05_q50_q95_ft": [
+        332.75086797743114,
+        350.09808646558895,
+        366.4114320167145
+      ],
+      "fair_wall_probability": 0.23113934401021824,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.43805846888611644,
+        0.17341810348160444,
+        0.12888801762114477,
+        0.0038625497390273465
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        -0.8733977627970262,
+        -1.1875927290341792,
+        -1.171254422069012,
+        -0.02123244181373679
+      ],
+      "paired_difference_mcse": [
+        0.21162072228308845,
+        0.15865097853030727,
+        0.12307814222453232,
+        0.003496781447362912
+      ],
+      "group_summaries": [
+        [
+          332.93424649029777,
+          349.85304073142936,
+          366.5086284361149,
+          0.239599827321271
+        ],
+        [
+          332.7020267278959,
+          349.9791500501144,
+          366.4623851453551,
+          0.2280870802925541
+        ],
+        [
+          332.574781186786,
+          350.62537056247555,
+          366.23592914222655,
+          0.22581137195367973
+        ],
+        [
+          332.78061045821397,
+          349.97905825324034,
+          366.4567267409242,
+          0.23098536850842175
+        ]
+      ],
+      "seconds": 52.06946539878845,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "3BL_bow_z_m0d25",
+      "mode": "3BL_bow_z",
+      "amplitude_ft": -0.25,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          0.06151741473725923,
+          0.009742944299985297
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 0.9999869791666667,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.07663085834645549,
+        "launch_angle_translation_deg": 0.018934385150193026,
+        "reference_match_residual_ft": [
+          5.684341886080802e-14,
+          1.1368683772161603e-13
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 0.9999869791666667,
+      "importance_ess": 37386.7158322855,
+      "ess_fraction": 0.48680619573288414,
+      "maximum_weight": 0.0008814084913900949,
+      "tail_shape_diagnostic_k": 0.31615012826370337,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        334.2490369701263,
+        352.1958057383105,
+        368.36150642149
+      ],
+      "fair_wall_probability": 0.2697137695354729,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.33989412928544793,
+        0.17460093160670895,
+        0.21448590019998917,
+        0.004644886302555817
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        0.6247712298981583,
+        0.9101265436873973,
+        0.7788199827064659,
+        0.01734198371151785
+      ],
+      "paired_difference_mcse": [
+        0.1024028070611073,
+        0.09482286070216417,
+        0.16177735255551787,
+        0.0019764891372472094
+      ],
+      "group_summaries": [
+        [
+          334.64791164130213,
+          352.2445284878123,
+          368.33093442871035,
+          0.28064011450128906
+        ],
+        [
+          333.01925968525717,
+          351.76542959643484,
+          368.47504724767185,
+          0.2560490924934383
+        ],
+        [
+          334.54397645795456,
+          352.26159920511395,
+          368.2045638262068,
+          0.26450962357894
+        ],
+        [
+          334.4567016074278,
+          352.44718430718234,
+          368.34779239685713,
+          0.277725094002165
+        ]
+      ],
+      "seconds": 48.96512484550476,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "3BL_bow_z_p0d25",
+      "mode": "3BL_bow_z",
+      "amplitude_ft": 0.25,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          -0.06147887033048655,
+          -0.009754847411680345
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 0.9999869791666667,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": -0.07658284444684575,
+        "launch_angle_translation_deg": -0.018957517592951643,
+        "reference_match_residual_ft": [
+          -5.684341886080802e-14,
+          1.4210854715202004e-13
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 0.9999348958333333,
+      "importance_ess": 31109.915758749616,
+      "ess_fraction": 0.40507702810871893,
+      "maximum_weight": 0.0008367346757423483,
+      "tail_shape_diagnostic_k": 0.38309857496637867,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        333.21484047162664,
+        350.4606165219178,
+        366.7820177795403
+      ],
+      "fair_wall_probability": 0.23621694548475675,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.3081437423736714,
+        0.17740989964881268,
+        0.1262206960923195,
+        0.003416471549286407
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        -0.40942526860152384,
+        -0.8250626727053145,
+        -0.8006686592432288,
+        -0.016154840339198284
+      ],
+      "paired_difference_mcse": [
+        0.1728276306106467,
+        0.11507315189233727,
+        0.10298208981625426,
+        0.002182824222796523
+      ],
+      "group_summaries": [
+        [
+          333.33446420883996,
+          350.26557984504404,
+          366.7339213542933,
+          0.24513581089921443
+        ],
+        [
+          333.1687016722972,
+          350.543034374716,
+          366.46048380639195,
+          0.22592748159710097
+        ],
+        [
+          332.8273147699043,
+          350.29606508314373,
+          366.93595214397664,
+          0.23221240479749333
+        ],
+        [
+          333.4231452720326,
+          350.75701405447506,
+          367.01910719237446,
+          0.24178333271305485
+        ]
+      ],
+      "seconds": 47.89664316177368,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "3BL_slope_z_m1",
+      "mode": "3BL_slope_z",
+      "amplitude_ft": -1.0,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          -0.0819612947514516,
+          -0.013008799143102621
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 1.0,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": -0.10209733934391922,
+        "launch_angle_translation_deg": -0.02528122975283537,
+        "reference_match_residual_ft": [
+          0.0,
+          2.842170943040401e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 0.9999739583333334,
+      "importance_ess": 34894.41459382873,
+      "ess_fraction": 0.4543543566904783,
+      "maximum_weight": 0.0014012475188136476,
+      "tail_shape_diagnostic_k": 0.4636133530446148,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        333.34591859241186,
+        350.99273037247207,
+        367.43005876196975
+      ],
+      "fair_wall_probability": 0.23522547940746055,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.3449778098353746,
+        0.16492957892391616,
+        0.11248369999654105,
+        0.0034029833653472104
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        -0.2783471478163051,
+        -0.292948822151061,
+        -0.1526276768137791,
+        -0.017146306416494478
+      ],
+      "paired_difference_mcse": [
+        0.16633791950965865,
+        0.084845280180553,
+        0.09145305811267401,
+        0.0014479255519668469
+      ],
+      "group_summaries": [
+        [
+          333.9123730168308,
+          350.712649091535,
+          367.4076435949549,
+          0.24080065798476286
+        ],
+        [
+          332.83911229353623,
+          350.7393589804627,
+          367.53041682184175,
+          0.2243394865135362
+        ],
+        [
+          333.32664386953934,
+          351.352211415403,
+          367.29813243718496,
+          0.2366078283471082
+        ],
+        [
+          333.3761281883769,
+          351.148176686037,
+          367.49135579683485,
+          0.23916799099469077
+        ]
+      ],
+      "seconds": 48.95103716850281,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "3BL_slope_z_p1",
+      "mode": "3BL_slope_z",
+      "amplitude_ft": 1.0,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          0.08202981485364835,
+          0.0129876390679248
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 0.9999348958333333,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.10218269329235398,
+        "launch_angle_translation_deg": 0.02524010737741293,
+        "reference_match_residual_ft": [
+          -2.842170943040401e-14,
+          0.0
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 0.9999348958333333,
+      "importance_ess": 29851.18551097866,
+      "ess_fraction": 0.388687311340868,
+      "maximum_weight": 0.003092620193892982,
+      "tail_shape_diagnostic_k": 0.4768072717783693,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        333.89891099429144,
+        351.6239204171591,
+        367.6773244288502
+      ],
+      "fair_wall_probability": 0.26817066817043916,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.43291317411331615,
+        0.16504420355865657,
+        0.19715893446950583,
+        0.004611460724122478
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        0.2746452540632731,
+        0.33824122253599853,
+        0.09463799006670115,
+        0.015798882346484133
+      ],
+      "paired_difference_mcse": [
+        0.14195563927430024,
+        0.093059942542078,
+        0.1027980842539314,
+        0.0016930475848716232
+      ],
+      "group_summaries": [
+        [
+          333.6957316006036,
+          351.46993319568935,
+          367.72657480036276,
+          0.27220317258349747
+        ],
+        [
+          333.48717580545946,
+          351.40097059250616,
+          367.47023765741585,
+          0.2521376095277325
+        ],
+        [
+          334.22213428658597,
+          351.67302836610173,
+          367.61930059058153,
+          0.26764096194221343
+        ],
+        [
+          334.2124144077263,
+          351.9750731166174,
+          367.8813249154236,
+          0.2805677510887003
+        ]
+      ],
+      "seconds": 50.00819730758667,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "3BL_transverse_m0d5",
+      "mode": "3BL_transverse",
+      "amplitude_ft": -0.5,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          0.03678846170699637,
+          -0.015410490321979366
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 1.0,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.045826558380148874,
+        "launch_angle_translation_deg": -0.029948663373772937,
+        "reference_match_residual_ft": [
+          1.9895196601282805e-13,
+          -2.842170943040401e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 0.9999869791666667,
+      "importance_ess": 69440.49071419792,
+      "ess_fraction": 0.9041730561744521,
+      "maximum_weight": 0.000236232028489163,
+      "tail_shape_diagnostic_k": 0.4647704172872835,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        334.31909876302007,
+        352.1767220168751,
+        368.41488036296585
+      ],
+      "fair_wall_probability": 0.242985514341181,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.3342414505459544,
+        0.14111528010517813,
+        0.2226356728637779,
+        0.003973679891946015
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        0.6948330227918973,
+        0.8910428222519613,
+        0.8321939241823202,
+        -0.009386271482774017
+      ],
+      "paired_difference_mcse": [
+        0.07420058696374222,
+        0.039886751552759475,
+        0.11748863265978565,
+        0.0008820119781214177
+      ],
+      "group_summaries": [
+        [
+          334.5097932850007,
+          352.09578066920534,
+          368.5385030345052,
+          0.25210044363098677
+        ],
+        [
+          333.74848197660623,
+          351.9069037374894,
+          368.1789179992246,
+          0.22768010878803302
+        ],
+        [
+          334.4150661753359,
+          352.37581345122004,
+          368.38362140150764,
+          0.2453213460176109
+        ],
+        [
+          334.51178760943753,
+          352.3237346398967,
+          368.46018829361213,
+          0.24702912700822316
+        ]
+      ],
+      "seconds": 55.393059492111206,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "3BL_transverse_m1",
+      "mode": "3BL_transverse",
+      "amplitude_ft": -1.0,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          0.07381636318353509,
+          -0.03089734447952421
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 1.0,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.09195138148973532,
+        "launch_angle_translation_deg": -0.060045731811726004,
+        "reference_match_residual_ft": [
+          -2.842170943040401e-14,
+          -2.842170943040401e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 0.9999869791666667,
+      "importance_ess": 36877.90439897021,
+      "ess_fraction": 0.4801810468615913,
+      "maximum_weight": 0.0028994856404945305,
+      "tail_shape_diagnostic_k": 0.4767579319864369,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        335.02751043045504,
+        353.0247837110299,
+        369.3928895840336
+      ],
+      "fair_wall_probability": 0.23089740925465438,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.31968077747124585,
+        0.15576555635007253,
+        0.2479447681749352,
+        0.0047366316881938784
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        1.4032446902268703,
+        1.739104516406769,
+        1.8102031452500569,
+        -0.02147437656930065
+      ],
+      "paired_difference_mcse": [
+        0.1028142209261798,
+        0.08128196795597638,
+        0.14600648609332478,
+        0.0020676450524646263
+      ],
+      "group_summaries": [
+        [
+          335.15977069141604,
+          352.97130839277753,
+          369.4007535057866,
+          0.24374260074054838
+        ],
+        [
+          334.59346561448956,
+          352.7720215155903,
+          369.0051658704234,
+          0.21239345731527082
+        ],
+        [
+          335.2159130998701,
+          353.31748034719607,
+          369.64289722126165,
+          0.2345518885619069
+        ],
+        [
+          335.2296399842032,
+          353.0226250663203,
+          369.53960354911146,
+          0.23325606542849114
+        ]
+      ],
+      "seconds": 52.93753695487976,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "3BL_transverse_p0d5",
+      "mode": "3BL_transverse",
+      "amplitude_ft": 0.5,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          -0.03654901382434199,
+          0.015333730004508108
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 0.9999869791666667,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": -0.04552828354439033,
+        "launch_angle_translation_deg": 0.029799487788805867,
+        "reference_match_residual_ft": [
+          2.842170943040401e-14,
+          2.842170943040401e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 0.9999479166666667,
+      "importance_ess": 68547.58015576398,
+      "ess_fraction": 0.8925466166115101,
+      "maximum_weight": 0.0002698140828884105,
+      "tail_shape_diagnostic_k": 0.5006379395654812,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        332.99461620751487,
+        350.4865179333392,
+        366.89379318889206
+      ],
+      "fair_wall_probability": 0.25862854182808404,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.3309553697803778,
+        0.12592483508129546,
+        0.09852299048210969,
+        0.0032984958439288324
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        -0.6296495327133016,
+        -0.7991612612839276,
+        -0.6888932498914642,
+        0.006256756004129005
+      ],
+      "paired_difference_mcse": [
+        0.06127814896585507,
+        0.04776134351459789,
+        0.05549477973486356,
+        0.0009261133411744999
+      ],
+      "group_summaries": [
+        [
+          333.1142261582423,
+          350.3563999384777,
+          367.00023014843407,
+          0.2636543839586084
+        ],
+        [
+          332.3823735307634,
+          350.4388436110462,
+          366.86239820649917,
+          0.24879836487640586
+        ],
+        [
+          333.1352655557006,
+          350.49981951265204,
+          366.78975320088836,
+          0.25600276498709074
+        ],
+        [
+          333.22882112176046,
+          350.6950086565679,
+          366.9536718672191,
+          0.2659425413833149
+        ]
+      ],
+      "seconds": 45.55435562133789,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "3BL_transverse_p1",
+      "mode": "3BL_transverse",
+      "amplitude_ft": 1.0,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          -0.07285857174283937,
+          0.03059030384476684
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 0.999921875,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": -0.09075828225871468,
+        "launch_angle_translation_deg": 0.05944903070616138,
+        "reference_match_residual_ft": [
+          0.0,
+          2.842170943040401e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 0.99984375,
+      "importance_ess": 44125.50887942159,
+      "ess_fraction": 0.5745508968674686,
+      "maximum_weight": 0.000875404805792125,
+      "tail_shape_diagnostic_k": 0.6480438704181442,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        332.35312944986725,
+        349.7300766655644,
+        366.32111264501526
+      ],
+      "fair_wall_probability": 0.2610413754568348,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.38828792385338234,
+        0.11889871906436503,
+        0.08904755592292095,
+        0.0031261393888384714
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        -1.2711362903609142,
+        -1.5556025290587172,
+        -1.2615737937682638,
+        0.008669589632879782
+      ],
+      "paired_difference_mcse": [
+        0.15580093408553733,
+        0.0768434579667766,
+        0.0804986943095118,
+        0.0020919136085141973
+      ],
+      "group_summaries": [
+        [
+          332.619565169866,
+          349.58892685451724,
+          366.371796562854,
+          0.2625794529695503
+        ],
+        [
+          331.70284126383007,
+          349.6585910974721,
+          366.3510126126801,
+          0.2552622943774594
+        ],
+        [
+          332.48646037446633,
+          349.7318306846468,
+          366.1726346488262,
+          0.257239083273176
+        ],
+        [
+          332.54286769507644,
+          349.9670777015333,
+          366.41853850695287,
+          0.2690190758705669
+        ]
+      ],
+      "seconds": 56.979397773742676,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "3BL_z_m0d5",
+      "mode": "3BL_z",
+      "amplitude_ft": -0.5,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          -0.13143441885247975,
+          -0.02087665291227729
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 1.0,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": -0.16372489604692067,
+        "launch_angle_translation_deg": -0.04057157412760265,
+        "reference_match_residual_ft": [
+          2.842170943040401e-14,
+          2.842170943040401e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 1.0,
+      "importance_ess": 42068.50942543551,
+      "ess_fraction": 0.5477670498103583,
+      "maximum_weight": 0.0012142649860922752,
+      "tail_shape_diagnostic_k": 0.5498288395763185,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        333.231222015192,
+        350.7817944766817,
+        367.1366649077684
+      ],
+      "fair_wall_probability": 0.23569295014584613,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.30270801595552443,
+        0.1688816385489727,
+        0.14835559715415103,
+        0.0032201775016256653
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        -0.39304372503619334,
+        -0.5038847179414461,
+        -0.44602153101510567,
+        -0.016678835678108905
+      ],
+      "paired_difference_mcse": [
+        0.12338044014339461,
+        0.08824573419691994,
+        0.0853063028312269,
+        0.001605857949797153
+      ],
+      "group_summaries": [
+        [
+          333.66887105882927,
+          350.54317458233356,
+          367.13786229598173,
+          0.2419992358885355
+        ],
+        [
+          332.8557585436894,
+          350.6468118560489,
+          367.1921926985555,
+          0.22716278319999694
+        ],
+        [
+          333.2210403677415,
+          351.02550746529886,
+          367.02696840582075,
+          0.2348726400990745
+        ],
+        [
+          333.2703197219582,
+          350.9269931456971,
+          367.22774762201914,
+          0.23864445019245428
+        ]
+      ],
+      "seconds": 48.6100594997406,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "3BL_z_m1",
+      "mode": "3BL_z",
+      "amplitude_ft": -1.0,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          -0.26269258086982045,
+          -0.041807944945065685
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 1.0,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": -0.3272302329230956,
+        "launch_angle_translation_deg": -0.08124933362588699,
+        "reference_match_residual_ft": [
+          -2.842170943040401e-14,
+          -8.526512829121202e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 1.0,
+      "importance_ess": 8364.06479564428,
+      "ess_fraction": 0.10890709369328491,
+      "maximum_weight": 0.005674285078856353,
+      "tail_shape_diagnostic_k": 0.5779428618479882,
+      "adequate_overlap": false,
+      "distance_q05_q50_q95_ft": [
+        332.5951793144286,
+        350.24003968950603,
+        366.6355939209568
+      ],
+      "fair_wall_probability": 0.21859781001896206,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.6321818230172388,
+        0.21832271856989982,
+        0.15581719198649882,
+        0.004028680460257681
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        -1.0290864257995622,
+        -1.0456395051170944,
+        -0.947092517826718,
+        -0.03377397580499297
+      ],
+      "paired_difference_mcse": [
+        0.6180505542188192,
+        0.19094825319894598,
+        0.1469648315711247,
+        0.004011266426346847
+      ],
+      "group_summaries": [
+        [
+          333.50861626421505,
+          349.85159228341416,
+          366.53443360238447,
+          0.22170889315471637
+        ],
+        [
+          332.8973388116226,
+          350.30236270369744,
+          366.92280619862277,
+          0.21582991676967134
+        ],
+        [
+          331.1313732267086,
+          350.56239537423846,
+          366.64125399456816,
+          0.21981994555232026
+        ],
+        [
+          332.83855284028,
+          350.29858342321137,
+          366.5068470395344,
+          0.2170090019162527
+        ]
+      ],
+      "seconds": 47.26411843299866,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "3BL_z_p0",
+      "mode": "3BL_z",
+      "amplitude_ft": 0.0,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          0.0,
+          0.0
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 1.0,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.0,
+        "launch_angle_translation_deg": 0.0,
+        "reference_match_residual_ft": [
+          0.0,
+          2.842170943040401e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 1.0,
+      "importance_ess": 76799.99994263092,
+      "ess_fraction": 0.9999999992530068,
+      "maximum_weight": 1.3022863360375027e-05,
+      "tail_shape_diagnostic_k": -0.04721514700114178,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        333.6242694211104,
+        351.2856811423228,
+        367.5826867259401
+      ],
+      "fair_wall_probability": 0.2523732448604203,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.3408311225652718,
+        0.1507611700203018,
+        0.12296383737935546,
+        0.0036119318411692363
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        3.6808822301281907e-06,
+        1.9476996726552898e-06,
+        2.871565811801702e-07,
+        1.4590364652566912e-06
+      ],
+      "paired_difference_mcse": [
+        2.5144834517643376e-05,
+        1.841699322483101e-05,
+        1.7292718831099943e-05,
+        5.073069473489068e-08
+      ],
+      "group_summaries": [
+        [
+          333.8228865602207,
+          351.15341520827957,
+          367.6875841382371,
+          0.2592850939117566
+        ],
+        [
+          333.06045782809156,
+          351.12283647914734,
+          367.45011491604305,
+          0.24059988208702826
+        ],
+        [
+          333.730738785611,
+          351.4311879964647,
+          367.4519142471743,
+          0.2514697726287789
+        ],
+        [
+          333.83462047074073,
+          351.4455903117327,
+          367.62681589179897,
+          0.25813822621064064
+        ]
+      ],
+      "seconds": 42.025352239608765,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "3BL_z_p0d5",
+      "mode": "3BL_z",
+      "amplitude_ft": 0.5,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          0.1316107130372028,
+          0.02082221049360062
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 0.9998828125,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.16394450174320221,
+        "launch_angle_translation_deg": 0.04046577102619995,
+        "reference_match_residual_ft": [
+          -2.842170943040401e-14,
+          -2.842170943040401e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 0.9998697916666667,
+      "importance_ess": 13597.329204492047,
+      "ess_fraction": 0.17704855735015687,
+      "maximum_weight": 0.006889458691096369,
+      "tail_shape_diagnostic_k": 0.5327816652985777,
+      "adequate_overlap": false,
+      "distance_q05_q50_q95_ft": [
+        334.0766944570941,
+        351.9737018464131,
+        367.964991934225
+      ],
+      "fair_wall_probability": 0.2684029678961949,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.4496532758118649,
+        0.23995662805470938,
+        0.2024448075527664,
+        0.005015858257845131
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        0.45242871686593844,
+        0.6880226517899928,
+        0.3823054954414715,
+        0.016031182072239858
+      ],
+      "paired_difference_mcse": [
+        0.14835850173625365,
+        0.1752312047728413,
+        0.11040635552531554,
+        0.0022762986574895545
+      ],
+      "group_summaries": [
+        [
+          334.158069225415,
+          352.0958385209303,
+          368.0064323580801,
+          0.27016465878355056
+        ],
+        [
+          333.4919678773979,
+          351.5886621139437,
+          367.76816756456367,
+          0.25169712484964607
+        ],
+        [
+          334.4284082274873,
+          351.9820429672832,
+          367.9073282281788,
+          0.2699721186108363
+        ],
+        [
+          334.2862561554844,
+          352.2714961911342,
+          368.1003244361099,
+          0.281723985246602
+        ]
+      ],
+      "seconds": 52.16537380218506,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "3BL_z_p1",
+      "mode": "3BL_z",
+      "amplitude_ft": 1.0,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          0.26339775825829803,
+          0.04159017452892775
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 0.9996484375,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.3281086565173956,
+        "launch_angle_translation_deg": 0.08082611977938273,
+        "reference_match_residual_ft": [
+          2.2737367544323206e-13,
+          8.526512829121202e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 0.9996223958333333,
+      "importance_ess": 2699.512044730636,
+      "ess_fraction": 0.035149896415763486,
+      "maximum_weight": 0.01575315153640427,
+      "tail_shape_diagnostic_k": 0.654525290664044,
+      "adequate_overlap": false,
+      "distance_q05_q50_q95_ft": [
+        334.691026602691,
+        352.46321419950624,
+        368.4966070966893
+      ],
+      "fair_wall_probability": 0.2827604904357841,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.34742779256062883,
+        0.41740898855765435,
+        0.32433762910294633,
+        0.009985162174736833
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        1.0667608624628429,
+        1.1775350048831115,
+        0.9139206579057486,
+        0.030388704611829076
+      ],
+      "paired_difference_mcse": [
+        0.13393700456039906,
+        0.34975943330425807,
+        0.2805439766350237,
+        0.007637403169311226
+      ],
+      "group_summaries": [
+        [
+          334.22882572359833,
+          352.5569549398739,
+          368.5444891362398,
+          0.295202789604156
+        ],
+        [
+          334.29504283416634,
+          351.33171175205024,
+          367.8684853299997,
+          0.24944085823961376
+        ],
+        [
+          335.20640417496355,
+          352.6326953449586,
+          368.35050313299416,
+          0.2771754605866412
+        ],
+        [
+          334.90417961603833,
+          353.27889514159585,
+          369.0617546704513,
+          0.30992351236974724
+        ]
+      ],
+      "seconds": 46.53405976295471,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "differential_z_m0d5",
+      "mode": "differential_z",
+      "amplitude_ft": -0.5,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          -0.0657392438496976,
+          -0.01043150887733618
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 1.0,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": -0.08188989580861106,
+        "launch_angle_translation_deg": -0.020272537818104838,
+        "reference_match_residual_ft": [
+          -8.526512829121202e-14,
+          3.126388037344441e-13
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 1.0,
+      "importance_ess": 65669.71202782729,
+      "ess_fraction": 0.8550743753623345,
+      "maximum_weight": 0.000611908436365903,
+      "tail_shape_diagnostic_k": 0.47123703619534374,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        333.39796743357596,
+        350.95765344302794,
+        367.2834518883118
+      ],
+      "fair_wall_probability": 0.2385884463690306,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.31643237485573483,
+        0.15024415521276552,
+        0.12564770366065922,
+        0.003322828032391897
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        -0.22629830665221107,
+        -0.32802575159519165,
+        -0.29923455047173775,
+        -0.013783339454924437
+      ],
+      "paired_difference_mcse": [
+        0.06177673767242694,
+        0.042066011762936985,
+        0.04314537357406161,
+        0.0007478769521241968
+      ],
+      "group_summaries": [
+        [
+          333.7400041125818,
+          350.77955135063723,
+          367.3484812119592,
+          0.24551041447176816
+        ],
+        [
+          332.89994916386445,
+          350.8317615190244,
+          367.21121450800666,
+          0.22842143553830757
+        ],
+        [
+          333.4045564176604,
+          351.1150258976466,
+          367.1744296899632,
+          0.23748462464276535
+        ],
+        [
+          333.56244777361064,
+          351.13677257225805,
+          367.34519020195955,
+          0.2429212721812339
+        ]
+      ],
+      "seconds": 51.55255460739136,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "differential_z_m1",
+      "mode": "differential_z",
+      "amplitude_ft": -1.0,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          -0.13143441885247975,
+          -0.02087665291227729
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 1.0,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": -0.16372489604692067,
+        "launch_angle_translation_deg": -0.04057157412760265,
+        "reference_match_residual_ft": [
+          2.842170943040401e-14,
+          2.842170943040401e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 1.0,
+      "importance_ess": 40619.72164235306,
+      "ess_fraction": 0.5289026255514722,
+      "maximum_weight": 0.001176112338924588,
+      "tail_shape_diagnostic_k": 0.5575797238637371,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        333.12541349137757,
+        350.62653042752027,
+        367.0140319544968
+      ],
+      "fair_wall_probability": 0.22477085196918706,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.2798086733776439,
+        0.16345273404115773,
+        0.10563904500601254,
+        0.003145181176522775
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        -0.4988522488505964,
+        -0.6591487671028631,
+        -0.5686544842867534,
+        -0.027600933854767973
+      ],
+      "paired_difference_mcse": [
+        0.12999248038869526,
+        0.08450617649257808,
+        0.0738245232409607,
+        0.0016735666787985153
+      ],
+      "group_summaries": [
+        [
+          333.53408161126106,
+          350.3984582469837,
+          367.0340743218848,
+          0.23134413972116347
+        ],
+        [
+          332.7181939444264,
+          350.5442229324424,
+          367.03363281871896,
+          0.21666759354758106
+        ],
+        [
+          333.0577193102911,
+          350.88066142801443,
+          366.97651935047725,
+          0.22427020524231403
+        ],
+        [
+          333.2281569015857,
+          350.8017198197278,
+          366.99932515700976,
+          0.22672630513468045
+        ]
+      ],
+      "seconds": 46.65941500663757,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "differential_z_p0d5",
+      "mode": "differential_z",
+      "amplitude_ft": 0.5,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          0.06578331738576991,
+          0.010417898284241972
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 0.9999739583333334,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.08194479722008956,
+        "launch_angle_translation_deg": 0.02024608706524888,
+        "reference_match_residual_ft": [
+          2.842170943040401e-14,
+          0.0
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 0.9999609375,
+      "importance_ess": 65224.837026196605,
+      "ess_fraction": 0.8492817321119349,
+      "maximum_weight": 0.0005862124791205466,
+      "tail_shape_diagnostic_k": 0.5199112080859725,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        333.87460222354855,
+        351.6445194432793,
+        367.8666914520271
+      ],
+      "fair_wall_probability": 0.2666879342853134,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.4018789940980205,
+        0.1319538523656124,
+        0.13289806591278033,
+        0.004088817291387367
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        0.25033648332038183,
+        0.35884024865617903,
+        0.2840050132435863,
+        0.014316148461358369
+      ],
+      "paired_difference_mcse": [
+        0.07970497515919028,
+        0.04316287155773528,
+        0.04037385930527347,
+        0.0008097297138639041
+      ],
+      "group_summaries": [
+        [
+          334.04088565730933,
+          351.5095177448265,
+          368.0501632502312,
+          0.2732524218062346
+        ],
+        [
+          333.3238677684146,
+          351.4533791614405,
+          367.6973554886026,
+          0.2526356561912649
+        ],
+        [
+          334.0753826983874,
+          351.72608667888517,
+          367.7640645033713,
+          0.26597294175327135
+        ],
+        [
+          334.09617563410495,
+          351.8862583295139,
+          367.92325036649044,
+          0.27485297432801437
+        ]
+      ],
+      "seconds": 53.92672920227051,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "differential_z_p1",
+      "mode": "differential_z",
+      "amplitude_ft": 1.0,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          0.1316107130372028,
+          0.02082221049360062
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 0.9998828125,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.16394450174320221,
+        "launch_angle_translation_deg": 0.04046577102619995,
+        "reference_match_residual_ft": [
+          -2.842170943040401e-14,
+          -2.842170943040401e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 0.9998697916666667,
+      "importance_ess": 13285.611860268158,
+      "ess_fraction": 0.1729897377639083,
+      "maximum_weight": 0.0067934606990165776,
+      "tail_shape_diagnostic_k": 0.5529226316894885,
+      "adequate_overlap": false,
+      "distance_q05_q50_q95_ft": [
+        334.2455456951051,
+        352.1202817019484,
+        368.1365423763488
+      ],
+      "fair_wall_probability": 0.2792887683414694,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.3577800758188209,
+        0.21932621486023324,
+        0.1811274236665834,
+        0.005255118369896829
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        0.6212799548769112,
+        0.8346025073252576,
+        0.5538559375652881,
+        0.026916982517514343
+      ],
+      "paired_difference_mcse": [
+        0.11378432488631822,
+        0.16663083280005953,
+        0.10561641929900786,
+        0.002576184264356735
+      ],
+      "group_summaries": [
+        [
+          334.34023645692236,
+          352.2666392373343,
+          368.22786484125834,
+          0.2807833487347862
+        ],
+        [
+          333.56709105926865,
+          351.71203441644167,
+          367.9790640460015,
+          0.2627667772335054
+        ],
+        [
+          334.46486822169624,
+          352.0882152711619,
+          368.05495481020233,
+          0.2792070779759501
+        ],
+        [
+          334.4011147540636,
+          352.44224898037413,
+          368.30121919255345,
+          0.29430306487924185
+        ]
+      ],
+      "seconds": 42.94548726081848,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "joint_budget_m0d0833333",
+      "mode": "joint_budget",
+      "amplitude_ft": -0.08333333333333333,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          -0.07662112112843784,
+          -0.007382334473012881
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 0.9999869791666667,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": -0.09544520530677816,
+        "launch_angle_translation_deg": -0.014346788805903787,
+        "reference_match_residual_ft": [
+          5.684341886080802e-14,
+          5.684341886080802e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 0.9999739583333334,
+      "importance_ess": 62443.632485984825,
+      "ess_fraction": 0.8130681313279274,
+      "maximum_weight": 0.00042442362741079405,
+      "tail_shape_diagnostic_k": 0.3717975062857125,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        333.2702664789892,
+        350.6557803598539,
+        367.03540761685537
+      ],
+      "fair_wall_probability": 0.2345370611052957,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.28978589052592635,
+        0.14945183890379868,
+        0.13329302499323967,
+        0.0031646103437037807
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        -0.3539992612389824,
+        -0.6298988347692216,
+        -0.5472788219281597,
+        -0.017834724718659323
+      ],
+      "paired_difference_mcse": [
+        0.08413765965154102,
+        0.05965418283082729,
+        0.06998391575222573,
+        0.001027729822201981
+      ],
+      "group_summaries": [
+        [
+          333.456387734723,
+          350.4821912609604,
+          367.08016590755597,
+          0.24105634212964422
+        ],
+        [
+          333.0001157067372,
+          350.63891996527656,
+          366.8949315223188,
+          0.22492822562615977
+        ],
+        [
+          333.24667156735165,
+          350.7099396128493,
+          367.0177492342202,
+          0.23269426797111326
+        ],
+        [
+          333.42838603044254,
+          350.8356109503316,
+          367.09333487081824,
+          0.23942871264823026
+        ]
+      ],
+      "seconds": 64.15162229537964,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "joint_budget_m0d166667",
+      "mode": "joint_budget",
+      "amplitude_ft": -0.16666666666666666,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          -0.1531842847037623,
+          -0.014780657126833562
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 0.9999869791666667,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": -0.1908182141946771,
+        "launch_angle_translation_deg": -0.028724648955740666,
+        "reference_match_residual_ft": [
+          2.842170943040401e-14,
+          5.684341886080802e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 0.999921875,
+      "importance_ess": 28361.503071663603,
+      "ess_fraction": 0.3692904045789532,
+      "maximum_weight": 0.002517460761891943,
+      "tail_shape_diagnostic_k": 0.3925455281404794,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        332.87931668709297,
+        350.02675188898905,
+        366.5273033978569
+      ],
+      "fair_wall_probability": 0.2175829969928429,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.32128699736240546,
+        0.17432770018136343,
+        0.15618000990607003,
+        0.0030912824678363043
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        -0.7449490531352012,
+        -1.2589273056340744,
+        -1.0553830409266425,
+        -0.03478878883111214
+      ],
+      "paired_difference_mcse": [
+        0.153104900655309,
+        0.12229820573796676,
+        0.11613910010389768,
+        0.00243315359242497
+      ],
+      "group_summaries": [
+        [
+          332.98925172642424,
+          349.8137351851132,
+          366.51910911149423,
+          0.22628223415300075
+        ],
+        [
+          332.81621295703684,
+          350.16235523649993,
+          366.43874802735047,
+          0.21025099859213392
+        ],
+        [
+          332.63109205671515,
+          350.0884505383188,
+          366.63751758060175,
+          0.21573783497190502
+        ],
+        [
+          333.08476975812766,
+          350.07676707262397,
+          366.4924346097221,
+          0.21801700859773104
+        ]
+      ],
+      "seconds": 73.23405027389526,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "joint_budget_p0d0833333",
+      "mode": "joint_budget",
+      "amplitude_ft": 0.08333333333333333,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          0.07667908760830122,
+          0.007366383301274563
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 0.9999739583333334,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.09551741284550887,
+        "launch_angle_translation_deg": 0.014315789385195753,
+        "reference_match_residual_ft": [
+          -5.684341886080802e-14,
+          2.842170943040401e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 0.9999609375,
+      "importance_ess": 63387.07242016924,
+      "ess_fraction": 0.8253525054709537,
+      "maximum_weight": 0.0002950851134832599,
+      "tail_shape_diagnostic_k": 0.4787552519680358,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        334.04849956720676,
+        351.92298043335256,
+        368.13789442263226
+      ],
+      "fair_wall_probability": 0.2708249966222722,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.4098319819889042,
+        0.16283356023453652,
+        0.15371571172754522,
+        0.004293401752206627
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        0.42423382697859324,
+        0.6373012387294352,
+        0.5552079838487316,
+        0.018453210798317188
+      ],
+      "paired_difference_mcse": [
+        0.09072450044113785,
+        0.058985809029354436,
+        0.06940639999462159,
+        0.0010499239321152363
+      ],
+      "group_summaries": [
+        [
+          334.31647075630485,
+          351.82718485351404,
+          368.34319037862105,
+          0.279036563740046
+        ],
+        [
+          333.24450097211883,
+          351.6672652628354,
+          368.12906288403514,
+          0.2549838255929838
+        ],
+        [
+          334.27021327039444,
+          352.03436960314053,
+          367.9959116123887,
+          0.27006863687739757
+        ],
+        [
+          334.30013412580485,
+          352.18495534929707,
+          368.13775913979384,
+          0.2792258101104691
+        ]
+      ],
+      "seconds": 82.05162715911865,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "joint_budget_p0d166667",
+      "mode": "joint_budget",
+      "amplitude_ft": 0.16666666666666666,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          0.15341615068456538,
+          0.014716852356590192
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 0.9998958333333333,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.19110704442602167,
+        "launch_angle_translation_deg": 0.028600651111043006,
+        "reference_match_residual_ft": [
+          0.0,
+          0.0
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 0.9998828125,
+      "importance_ess": 26132.244115157406,
+      "ess_fraction": 0.3402635952494454,
+      "maximum_weight": 0.0031112841623830685,
+      "tail_shape_diagnostic_k": 0.49560597233147424,
+      "adequate_overlap": false,
+      "distance_q05_q50_q95_ft": [
+        334.5549423403921,
+        352.60865697929455,
+        368.7531049531939
+      ],
+      "fair_wall_probability": 0.28952048565121946,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.37138881782635713,
+        0.20924306849466087,
+        0.23376169774836505,
+        0.005834845042369461
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        0.9306766001639062,
+        1.3229777846714228,
+        1.1704185144103576,
+        0.03714869982726443
+      ],
+      "paired_difference_mcse": [
+        0.11043906551929311,
+        0.12932495471894406,
+        0.1540582441584717,
+        0.002972801154064982
+      ],
+      "group_summaries": [
+        [
+          334.7120322571491,
+          352.574597263309,
+          368.89139797604895,
+          0.298382163819265
+        ],
+        [
+          333.5650421697525,
+          352.054791832131,
+          368.73702713527973,
+          0.2683769180567927
+        ],
+        [
+          334.97244854406347,
+          352.7174744816579,
+          368.6702986194912,
+          0.2866115575732987
+        ],
+        [
+          334.82693068569296,
+          353.0899928504873,
+          368.8778068790729,
+          0.3047228828474804
+        ]
+      ],
+      "seconds": 65.59969782829285,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "shared_z_m0d5",
+      "mode": "shared_z",
+      "amplitude_ft": -0.5,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          -0.13143441885247975,
+          -0.02087665291227729
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 1.0,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": -0.16372489604692067,
+        "launch_angle_translation_deg": -0.04057157412760265,
+        "reference_match_residual_ft": [
+          2.842170943040401e-14,
+          2.842170943040401e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 1.0,
+      "importance_ess": 42275.4093396418,
+      "ess_fraction": 0.5504610591099193,
+      "maximum_weight": 0.0012174802211182489,
+      "tail_shape_diagnostic_k": 0.5012413820689423,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        333.37022151543863,
+        350.92899972631454,
+        367.32244643846855
+      ],
+      "fair_wall_probability": 0.24654884098416768,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.3053938423637406,
+        0.15755653239648845,
+        0.09809920879120541,
+        0.003322635721711119
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        -0.2540442247895385,
+        -0.35667946830858455,
+        -0.2602400003149796,
+        -0.005822944839787347
+      ],
+      "paired_difference_mcse": [
+        0.11944568106518749,
+        0.08471104627064073,
+        0.08278461323747656,
+        0.0016121310177411362
+      ],
+      "group_summaries": [
+        [
+          333.84248240095263,
+          350.72764922719523,
+          367.2972096440765,
+          0.2525383228055562
+        ],
+        [
+          332.94567229677966,
+          350.7574110960909,
+          367.3140855645817,
+          0.23758018749199983
+        ],
+        [
+          333.3865923901067,
+          351.1723957896699,
+          367.19827973770225,
+          0.24538519541050202
+        ],
+        [
+          333.3590469089448,
+          351.0861497219678,
+          367.44653749877193,
+          0.25057869279033645
+        ]
+      ],
+      "seconds": 53.65815567970276,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "shared_z_m1d5",
+      "mode": "shared_z",
+      "amplitude_ft": -1.5,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          -0.3937745227488968,
+          -0.06279407354373795
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 1.0,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": -0.49051605634099527,
+        "launch_angle_translation_deg": -0.12203366220912039,
+        "reference_match_residual_ft": [
+          1.1368683772161603e-13,
+          -2.2737367544323206e-13
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": "inference_lower",
+      "draws": 76800,
+      "finite_fraction": 1.0,
+      "importance_ess": 2747.9806043812227,
+      "ess_fraction": 0.035780997452880506,
+      "maximum_weight": 0.012006923119297765,
+      "tail_shape_diagnostic_k": 0.5682912045046917,
+      "adequate_overlap": false,
+      "distance_q05_q50_q95_ft": [
+        332.2163485364865,
+        350.4801596042448,
+        366.58932836505977
+      ],
+      "fair_wall_probability": 0.23550291995776979,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        1.1505068465340038,
+        0.27990991296600115,
+        0.34186254887837125,
+        0.006519697365501851
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        -1.407917203741647,
+        -0.8055195903783101,
+        -0.9933580737237548,
+        -0.016868865866185245
+      ],
+      "paired_difference_mcse": [
+        1.1813615337270835,
+        0.2744847536555671,
+        0.3440495086783447,
+        0.00742932870907559
+      ],
+      "group_summaries": [
+        [
+          333.8193004007991,
+          349.91586255035793,
+          366.197826353962,
+          0.234790509550676
+        ],
+        [
+          333.3007657870903,
+          350.2429709449727,
+          366.8477065412417,
+          0.23598432797514185
+        ],
+        [
+          327.29727869589027,
+          350.8487486182327,
+          366.88439044251396,
+          0.23946759384956934
+        ],
+        [
+          332.7734879925159,
+          350.6656173433054,
+          366.3239821179352,
+          0.23186551080305284
+        ]
+      ],
+      "seconds": 42.25678610801697,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "shared_z_p0d5",
+      "mode": "shared_z",
+      "amplitude_ft": 0.5,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          0.1316107130372028,
+          0.02082221049360062
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 0.9998828125,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.16394450174320221,
+        "launch_angle_translation_deg": 0.04046577102619995,
+        "reference_match_residual_ft": [
+          -2.842170943040401e-14,
+          -2.842170943040401e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 0.9998697916666667,
+      "importance_ess": 14093.632903733618,
+      "ess_fraction": 0.18351084510069815,
+      "maximum_weight": 0.006804542600682455,
+      "tail_shape_diagnostic_k": 0.5086594966409443,
+      "adequate_overlap": false,
+      "distance_q05_q50_q95_ft": [
+        333.94026905270425,
+        351.8257202708989,
+        367.7829743354946
+      ],
+      "fair_wall_probability": 0.2573687832094075,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.4511169790354239,
+        0.19129947163267824,
+        0.21643058527336578,
+        0.004802915529498244
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        0.3160033124760844,
+        0.5400410762757701,
+        0.2002878967110746,
+        0.004996997385452451
+      ],
+      "paired_difference_mcse": [
+        0.14991885181660372,
+        0.14849612261100484,
+        0.12591149714782884,
+        0.002046609844657544
+      ],
+      "group_summaries": [
+        [
+          333.928520256326,
+          351.9071431006097,
+          367.8412492283527,
+          0.25941345444318553
+        ],
+        [
+          333.4230567983755,
+          351.4698660075274,
+          367.5735544995658,
+          0.2405728436739775
+        ],
+        [
+          334.2723498502989,
+          351.8728170463425,
+          367.7499697172226,
+          0.2604181541605194
+        ],
+        [
+          334.236073763911,
+          352.06710046233866,
+          367.8962397066757,
+          0.26905569426541287
+        ]
+      ],
+      "seconds": 51.21096420288086,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "shared_z_p1d5",
+      "mode": "shared_z",
+      "amplitude_ft": 1.5,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target weighting with contact-tube interval map and width-ratio Jacobian",
+      "contact_tube_support_map": true,
+      "bounded_flight_map": {
+        "reference_EV_angle": [
+          105.35298780548906,
+          48.3270636312249
+        ],
+        "logit_translations": [
+          0.39536117430779943,
+          0.06230408732699414
+        ],
+        "bounds_unchanged": true,
+        "proposal_map_only": true
+      },
+      "tube_map_finite_fraction": 0.9990234375,
+      "constant_camera_center_translation_in_transport": false,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.49249251246118086,
+        "launch_angle_translation_deg": 0.12108142565100652,
+        "reference_match_residual_ft": [
+          -1.7053025658242404e-13,
+          -5.684341886080802e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": "inference_upper",
+      "draws": 76800,
+      "finite_fraction": 0.9990234375,
+      "importance_ess": 4005.3224955998553,
+      "ess_fraction": 0.05215263666145645,
+      "maximum_weight": 0.005569869452161931,
+      "tail_shape_diagnostic_k": 0.6379322390633271,
+      "adequate_overlap": false,
+      "distance_q05_q50_q95_ft": [
+        334.6735146493783,
+        352.83065324584373,
+        368.72236623779276
+      ],
+      "fair_wall_probability": 0.2651983327355528,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.7282463491791783,
+        0.2843232830329231,
+        0.6115272840605732,
+        0.008595973852858861
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        1.0492489091501511,
+        1.5449740512206063,
+        1.1396797990092296,
+        0.012826546911597791
+      ],
+      "paired_difference_mcse": [
+        0.4835597768419225,
+        0.2683115230062363,
+        0.5722478803198854,
+        0.006809631337156336
+      ],
+      "group_summaries": [
+        [
+          333.97563426548317,
+          352.08113538788547,
+          368.20887807016743,
+          0.273529422029725
+        ],
+        [
+          334.0745422062799,
+          352.4740834447054,
+          368.65084466112563,
+          0.23888450382731308
+        ],
+        [
+          335.441068616422,
+          353.29927821276675,
+          368.72321251369954,
+          0.2596509371694748
+        ],
+        [
+          335.23567333013574,
+          353.4210252678456,
+          369.4701627564468,
+          0.28852673040623467
+        ]
+      ],
+      "seconds": 39.11940932273865,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "4BL_H2_z_m1",
+      "mode": "4BL_H2_z",
+      "amplitude_ft": -1.0,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target importance weighting after preserved unit-Jacobian geometry/contact/camera shears",
+      "constant_camera_center_translation_in_transport": true,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.0,
+        "launch_angle_translation_deg": 0.0,
+        "reference_match_residual_ft": [
+          0.0,
+          2.842170943040401e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 1.0,
+      "importance_ess": 76325.69440002015,
+      "ess_fraction": 0.9938241458335957,
+      "maximum_weight": 1.947454102047877e-05,
+      "tail_shape_diagnostic_k": -0.03783552873883905,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        333.68651656182453,
+        351.3676831694467,
+        367.65860086724865
+      ],
+      "fair_wall_probability": 0.2579944751717939,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.34690017470848683,
+        0.13966630835417188,
+        0.10942244826544474,
+        0.003672055209850609
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        0.06225082159636486,
+        0.08200397482357857,
+        0.07591442846512564,
+        0.005622689347838883
+      ],
+      "paired_difference_mcse": [
+        0.030152868812860112,
+        0.015563495787910997,
+        0.025324875502228377,
+        0.00017502453477200725
+      ],
+      "group_summaries": [
+        [
+          333.9211864742039,
+          351.2378833844621,
+          367.78852280113426,
+          0.26481025640452216
+        ],
+        [
+          333.14520121489267,
+          351.1769220269694,
+          367.5358519528687,
+          0.2461562954554983
+        ],
+        [
+          333.8059369070491,
+          351.48393129032286,
+          367.5634347647911,
+          0.2565981466050677
+        ],
+        [
+          333.88884327400007,
+          351.5248756817324,
+          367.7116113263806,
+          0.26440120240262865
+        ]
+      ],
+      "seconds": 12.46595549583435,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "4BL_H2_z_p1",
+      "mode": "4BL_H2_z",
+      "amplitude_ft": 1.0,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target importance weighting after preserved unit-Jacobian geometry/contact/camera shears",
+      "constant_camera_center_translation_in_transport": true,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.0,
+        "launch_angle_translation_deg": 0.0,
+        "reference_match_residual_ft": [
+          0.0,
+          2.842170943040401e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 1.0,
+      "importance_ess": 76310.56736802089,
+      "ess_fraction": 0.9936271792711053,
+      "maximum_weight": 1.8123682748919235e-05,
+      "tail_shape_diagnostic_k": -0.06369691733420615,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        333.5720489728847,
+        351.2080864822164,
+        367.48833355684604
+      ],
+      "fair_wall_probability": 0.24664726996318492,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.3506934355903862,
+        0.13700595834935372,
+        0.14228357057776067,
+        0.003554653998207528
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        -0.052216767343452375,
+        -0.0775927124067266,
+        -0.09435288193748192,
+        -0.0057245158607701074
+      ],
+      "paired_difference_mcse": [
+        0.038280408948222884,
+        0.019958306119240814,
+        0.034667216725056176,
+        0.00017023819773450904
+      ],
+      "group_summaries": [
+        [
+          333.7331808941503,
+          351.0601853955345,
+          367.6416113579603,
+          0.2536586515308404
+        ],
+        [
+          333.0013812787578,
+          351.056105148294,
+          367.3487442637556,
+          0.23497315765487917
+        ],
+        [
+          333.6605372484382,
+          351.37309370797533,
+          367.39281880872466,
+          0.24621721419129688
+        ],
+        [
+          333.7580455022575,
+          351.3701847357641,
+          367.53758067043316,
+          0.25175067227341785
+        ]
+      ],
+      "seconds": 13.039987802505493,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "4BL_along_m1",
+      "mode": "4BL_along",
+      "amplitude_ft": -1.0,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target importance weighting after preserved unit-Jacobian geometry/contact/camera shears",
+      "constant_camera_center_translation_in_transport": true,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.0,
+        "launch_angle_translation_deg": 0.0,
+        "reference_match_residual_ft": [
+          0.0,
+          2.842170943040401e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 1.0,
+      "importance_ess": 73704.04415085625,
+      "ess_fraction": 0.9596880748809408,
+      "maximum_weight": 2.8304828035242585e-05,
+      "tail_shape_diagnostic_k": -0.038560896022652114,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        334.0639173505466,
+        351.80465953662866,
+        368.1119997498618
+      ],
+      "fair_wall_probability": 0.2697190373887899,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.3261088342329084,
+        0.14890653070112891,
+        0.14785882689032673,
+        0.003915180397728899
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        0.43965161031843536,
+        0.5189803420055341,
+        0.5293133110782833,
+        0.017347251564834854
+      ],
+      "paired_difference_mcse": [
+        0.052458228123719995,
+        0.030925502162199945,
+        0.05691929341386797,
+        0.0005339767128512593
+      ],
+      "group_summaries": [
+        [
+          334.32548016692124,
+          351.7159104933124,
+          368.22432999044764,
+          0.27662336018449385
+        ],
+        [
+          333.3994999563073,
+          351.6076099138735,
+          367.9107373555813,
+          0.25723741353976004
+        ],
+        [
+          334.1799942162167,
+          351.91297397239293,
+          368.0249065913822,
+          0.26784276855557265
+        ],
+        [
+          334.20445527180743,
+          351.9655628824374,
+          368.20279649644425,
+          0.2771288842638957
+        ]
+      ],
+      "seconds": 14.276646614074707,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "4BL_along_p1",
+      "mode": "4BL_along",
+      "amplitude_ft": 1.0,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target importance weighting after preserved unit-Jacobian geometry/contact/camera shears",
+      "constant_camera_center_translation_in_transport": true,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.0,
+        "launch_angle_translation_deg": 0.0,
+        "reference_match_residual_ft": [
+          0.0,
+          2.842170943040401e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 1.0,
+      "importance_ess": 73648.23783784888,
+      "ess_fraction": 0.958961430180324,
+      "maximum_weight": 3.3609359848430204e-05,
+      "tail_shape_diagnostic_k": -0.007369174825793197,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        333.25229087625684,
+        350.7611377433199,
+        367.1074032061487
+      ],
+      "fair_wall_probability": 0.23530141190137907,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.31126583051521095,
+        0.11708234491864603,
+        0.09206923712592266,
+        0.003359284332687261
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        -0.3719748639713316,
+        -0.5245414513032074,
+        -0.47528323263480843,
+        -0.01707037392257596
+      ],
+      "paired_difference_mcse": [
+        0.070289460871257,
+        0.051000551250298995,
+        0.047579327375457114,
+        0.0004772058756090784
+      ],
+      "group_summaries": [
+        [
+          333.3058947594779,
+          350.63676096920096,
+          367.2653588084268,
+          0.24215992267231506
+        ],
+        [
+          332.7018928085888,
+          350.6655153442151,
+          366.98384606216734,
+          0.22422330939425617
+        ],
+        [
+          333.3007122017478,
+          350.86737308681296,
+          367.05124996076194,
+          0.2352744982976686
+        ],
+        [
+          333.4966076673863,
+          350.9107322907253,
+          367.0863898305779,
+          0.23957692475474252
+        ]
+      ],
+      "seconds": 13.227161407470703,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "4BL_slope_z_m1",
+      "mode": "4BL_slope_z",
+      "amplitude_ft": -1.0,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target importance weighting after preserved unit-Jacobian geometry/contact/camera shears",
+      "constant_camera_center_translation_in_transport": true,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.0,
+        "launch_angle_translation_deg": 0.0,
+        "reference_match_residual_ft": [
+          0.0,
+          2.842170943040401e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 1.0,
+      "importance_ess": 76354.67219134464,
+      "ess_fraction": 0.9942014608248,
+      "maximum_weight": 1.8667525788099074e-05,
+      "tail_shape_diagnostic_k": -0.0451884951891793,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        333.6638443007742,
+        351.3483364034126,
+        367.6569408002774
+      ],
+      "fair_wall_probability": 0.25921255238121066,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.3385144679130392,
+        0.13985243113284956,
+        0.10757554458466359,
+        0.0036358929398243424
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        0.03957856054603326,
+        0.06265720878946013,
+        0.07425436149389952,
+        0.006840766557255629
+      ],
+      "paired_difference_mcse": [
+        0.028234468914963475,
+        0.01776029232624619,
+        0.027403207245584343,
+        0.0002019918779207315
+      ],
+      "group_summaries": [
+        [
+          333.905923126017,
+          351.22548905590014,
+          367.7911570979833,
+          0.26581957884921903
+        ],
+        [
+          333.12565805533956,
+          351.1676126335188,
+          367.5526308698785,
+          0.24773675877333443
+        ],
+        [
+          333.7798926625572,
+          351.46700269353124,
+          367.5190254607582,
+          0.2578747687322194
+        ],
+        [
+          333.8484286824933,
+          351.4998917588926,
+          367.70238905953096,
+          0.26539501708043495
+        ]
+      ],
+      "seconds": 13.070967435836792,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "4BL_slope_z_p1",
+      "mode": "4BL_slope_z",
+      "amplitude_ft": 1.0,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target importance weighting after preserved unit-Jacobian geometry/contact/camera shears",
+      "constant_camera_center_translation_in_transport": true,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.0,
+        "launch_angle_translation_deg": 0.0,
+        "reference_match_residual_ft": [
+          0.0,
+          2.842170943040401e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 1.0,
+      "importance_ess": 76347.04390878817,
+      "ess_fraction": 0.9941021342290126,
+      "maximum_weight": 1.785255192589463e-05,
+      "tail_shape_diagnostic_k": -0.04581932928304316,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        333.58811533199713,
+        351.2212333809576,
+        367.48803374745626
+      ],
+      "fair_wall_probability": 0.2453589304427915,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.3525411214598706,
+        0.14469712984164537,
+        0.14773623933329164,
+        0.0035906398521981173
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        -0.036150408231037545,
+        -0.06444581366554303,
+        -0.09465269132726917,
+        -0.00701285538116353
+      ],
+      "paired_difference_mcse": [
+        0.03936646467558168,
+        0.017559044511525845,
+        0.03540931212521821,
+        0.0001935486892492062
+      ],
+      "group_summaries": [
+        [
+          333.7649724622482,
+          351.0682471698234,
+          367.637271071938,
+          0.25253958445884106
+        ],
+        [
+          333.0296921208102,
+          351.0585169312905,
+          367.3388330597413,
+          0.23333640654570081
+        ],
+        [
+          333.6798441924348,
+          351.3948190802814,
+          367.40975548040217,
+          0.24490480775145718
+        ],
+        [
+          333.8129542154364,
+          351.3928433812803,
+          367.5394541609295,
+          0.2506822626811409
+        ]
+      ],
+      "seconds": 14.589476346969604,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "4BL_transverse_m1",
+      "mode": "4BL_transverse",
+      "amplitude_ft": -1.0,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target importance weighting after preserved unit-Jacobian geometry/contact/camera shears",
+      "constant_camera_center_translation_in_transport": true,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.0,
+        "launch_angle_translation_deg": 0.0,
+        "reference_match_residual_ft": [
+          0.0,
+          2.842170943040401e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 1.0,
+      "importance_ess": 69298.13625538927,
+      "ess_fraction": 0.9023194824920477,
+      "maximum_weight": 6.302008404840215e-05,
+      "tail_shape_diagnostic_k": 0.1249969917570718,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        332.98061567534285,
+        350.4451661228458,
+        366.8822565965937
+      ],
+      "fair_wall_probability": 0.24328524420425687,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.32467662581883,
+        0.12722520867259127,
+        0.09483471622980057,
+        0.0032435672430010634
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        -0.6436500648853212,
+        -0.840513071777309,
+        -0.7004298421898056,
+        -0.009086541619698157
+      ],
+      "paired_difference_mcse": [
+        0.0780015686963092,
+        0.049932340744996265,
+        0.06098142932223365,
+        0.0007471286014184213
+      ],
+      "group_summaries": [
+        [
+          333.02160614833315,
+          350.3197821733762,
+          367.05627937311647,
+          0.2492869686992748
+        ],
+        [
+          332.45707236177725,
+          350.34456481780546,
+          366.7961384242924,
+          0.23392086941474013
+        ],
+        [
+          333.10522271949424,
+          350.50598265011797,
+          366.73569555727374,
+          0.24220050193341555
+        ],
+        [
+          333.2671357644411,
+          350.6117930417593,
+          366.9066214140162,
+          0.24773109209933677
+        ]
+      ],
+      "seconds": 15.148921489715576,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "4BL_transverse_p1",
+      "mode": "4BL_transverse",
+      "amplitude_ft": 1.0,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target importance weighting after preserved unit-Jacobian geometry/contact/camera shears",
+      "constant_camera_center_translation_in_transport": true,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.0,
+        "launch_angle_translation_deg": 0.0,
+        "reference_match_residual_ft": [
+          0.0,
+          2.842170943040401e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 1.0,
+      "importance_ess": 69881.00723775066,
+      "ess_fraction": 0.9099089484082117,
+      "maximum_weight": 4.761788837308608e-05,
+      "tail_shape_diagnostic_k": 0.05802735793390956,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        334.2956870870226,
+        352.1508454281951,
+        368.39912800230184
+      ],
+      "fair_wall_probability": 0.2610536608016907,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.360431226963515,
+        0.12965113044510254,
+        0.19376792325472672,
+        0.004107161405866682
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        0.6714213467944319,
+        0.8651662335719834,
+        0.8164415635183104,
+        0.008681874977735649
+      ],
+      "paired_difference_mcse": [
+        0.06422327349223547,
+        0.04729698664036272,
+        0.0964871233048929,
+        0.0007725014725851494
+      ],
+      "group_summaries": [
+        [
+          334.60648013726257,
+          352.0830671655705,
+          368.43767203282573,
+          0.2688826155886515
+        ],
+        [
+          333.67375382187765,
+          351.950901673705,
+          368.1457169113859,
+          0.24753943575644155
+        ],
+        [
+          334.3918175447123,
+          352.34514525466176,
+          368.46980577507395,
+          0.2603327801921855
+        ],
+        [
+          334.4289362349399,
+          352.2160522578442,
+          368.50624166712595,
+          0.2674775871879618
+        ]
+      ],
+      "seconds": 13.226358890533447,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "4BL_z_m1",
+      "mode": "4BL_z",
+      "amplitude_ft": -1.0,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target importance weighting after preserved unit-Jacobian geometry/contact/camera shears",
+      "constant_camera_center_translation_in_transport": true,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.0,
+        "launch_angle_translation_deg": 0.0,
+        "reference_match_residual_ft": [
+          0.0,
+          2.842170943040401e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 1.0,
+      "importance_ess": 71210.3413696008,
+      "ess_fraction": 0.9272179865833439,
+      "maximum_weight": 4.757677433287496e-05,
+      "tail_shape_diagnostic_k": 0.003595300967023639,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        333.8877893595613,
+        351.5839777208153,
+        367.90387206939573
+      ],
+      "fair_wall_probability": 0.2744206895940138,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.3518867228124847,
+        0.12840576872532813,
+        0.111681417376493,
+        0.0038364841998620113
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        0.26352361933311386,
+        0.298298526192184,
+        0.32118563061220584,
+        0.022048903770058748
+      ],
+      "paired_difference_mcse": [
+        0.04627127461006565,
+        0.03760585643590281,
+        0.057471996008215176,
+        0.0006945811265079017
+      ],
+      "group_summaries": [
+        [
+          334.1253871595286,
+          351.4719507048211,
+          368.0453789234989,
+          0.2806637236425092
+        ],
+        [
+          333.2845374943596,
+          351.4103111118861,
+          367.7611743537679,
+          0.26283420406938907
+        ],
+        [
+          334.0566102777353,
+          351.6806607784806,
+          367.7804748671652,
+          0.2716902896131896
+        ],
+        [
+          334.0460771992074,
+          351.7902865579013,
+          368.0669946243753,
+          0.2824355998325516
+        ]
+      ],
+      "seconds": 14.842689990997314,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    },
+    {
+      "case": "4BL_z_p1",
+      "mode": "4BL_z",
+      "amplitude_ft": 1.0,
+      "hypothetical_diagnostic_only": true,
+      "measured_deformation": false,
+      "validated_physical_bound": false,
+      "geometry_prior_assigned": false,
+      "method": "Exact target importance weighting after preserved unit-Jacobian geometry/contact/camera shears",
+      "constant_camera_center_translation_in_transport": true,
+      "constant_flight_transport": {
+        "fixed_reference_time_s": 3.0,
+        "reference_segment_fraction": 0.6273062039862006,
+        "EV_translation_mph": 0.0,
+        "launch_angle_translation_deg": 0.0,
+        "reference_match_residual_ft": [
+          0.0,
+          2.842170943040401e-14
+        ],
+        "jacobian_determinant": 1.0,
+        "proposal_map_only": true
+      },
+      "first_camera_recalibrated_or_preserved_matching_fit": true,
+      "second_camera_pose_and_focal_transported_and_reweighted": true,
+      "reference_case_inputs_reused": null,
+      "draws": 76800,
+      "finite_fraction": 1.0,
+      "importance_ess": 71185.32770658542,
+      "ess_fraction": 0.9268922878461643,
+      "maximum_weight": 4.079276036486038e-05,
+      "tail_shape_diagnostic_k": -0.015110872103246565,
+      "adequate_overlap": true,
+      "distance_q05_q50_q95_ft": [
+        333.4288685569917,
+        351.00409549994,
+        367.2981149225006
+      ],
+      "fair_wall_probability": 0.2298209348428739,
+      "chain_jackknife_mcse_q05_q50_q95_probability": [
+        0.31728612861601896,
+        0.13360923868181845,
+        0.09514469250154801,
+        0.0034269875143664247
+      ],
+      "difference_from_preserved_baseline_q05_q50_q95_probability": [
+        -0.19539718323648003,
+        -0.2815836946831496,
+        -0.28457151628293786,
+        -0.022550850981081144
+      ],
+      "paired_difference_mcse": [
+        0.05174522685308386,
+        0.03740644435967348,
+        0.05160495668895911,
+        0.0005897641945108921
+      ],
+      "group_summaries": [
+        [
+          333.52506332161727,
+          350.8549348227529,
+          367.4175616929135,
+          0.23718204122659586
+        ],
+        [
+          332.89172180233174,
+          350.88592456640794,
+          367.15852281091105,
+          0.2183139258341116
+        ],
+        [
+          333.4787549824964,
+          351.19418862577544,
+          367.27476052595483,
+          0.23050052000240906
+        ],
+        [
+          333.6779939873297,
+          351.13723693991614,
+          367.2736493378353,
+          0.2333362522887707
+        ]
+      ],
+      "seconds": 13.664248704910278,
+      "scope": "Scenario-conditional reconstruction only, not an updated event estimate or a geometry-averaged posterior."
+    }
+  ],
+  "caveats": [
+    "The grid is not a measured displacement range or a probability distribution.",
+    "One-at-a-time accuracy limits do not apply simultaneously.",
+    "Linear threshold crossings outside tested amplitudes are planning extrapolations, not certified tolerances.",
+    "Finite contact and prior-support boundaries are audited; importance diagnostics do not prove global posterior coverage.",
+    "The second-camera coordinates remain nuisance parameters; importance weights include their priors and all preserved pixel likelihoods.",
+    "The first camera uses the existing conditional calibration model and 48 Laplace draws; residual/error scales remain conditional.",
+    "A parabolic bow is one diagnostic shape, not a structural model or bound on all possible strand shapes."
+  ]
+}

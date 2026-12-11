@@ -1,0 +1,26 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.5.3",
+  "scipy": "1.17.0",
+  "numba": "0.68.0",
+  "file_sha256": {
+    "project/src/camera_uncertainty_model.py": "5d5f4b36a9c1c0dd0be6ca42cc3b67fcf41cd0b183f8eb26446a3e85e49a73ec",
+    "project/src/summarize_camera_uncertainty.py": "b67c725216322d31bac045ebcccf7a30bfd5493c32b4e0f76365fd33d15a53fd",
+    "analysis/measured_flight_model.py": "bc3137eba026d5587aed0730354a86bfea133cd671371e0abf29c3c26a1c25d4",
+    "analysis/marginal_flight_model.py": "42e5d0d0d58e5ebc837b0dcb1bb29eac69db3375ec0df4106457f976d4ffa023",
+    "analysis/camera_line_coordinates.py": "eb48675f9a3f901ded7f828b357b5af8c117f4e14e9ce2b4a1f4b5879ab734f9",
+    "analysis/polynomial_transport.py": "9a4cd923ee53b88ac47b65557004b9db8c06b60ff4fc54164bb6f12edce318be",
+    "analysis/run_independence_sampler.py": "3ff0a6c79d28d3ec3108839fac68d184300725f2b9dfd0e5b259bbeb281496ab",
+    "results/inference_primary_extended/inputs.npz": "2e56b66cc9241cad3a2eb4a6ba5f75422c9464ded92515211c9c2f26e0ef82e6",
+    "results/inference_primary_extended/distance_density.npz": "875369e1bf3a27f23091b0dd75f4f69970be98ff736aa388479dd0e1afef68d0",
+    "results/inference_primary_extended/structural_inputs.npz": "3765b082e88e8a9ebef377c83827e05cd76213789d1443636a84b1ecff4a4a95",
+    "results/inference_primary_extended/manual_motion_covariance.npz": "5e27d4f8cce024de23799533a6bb7119b15bdf9239ca95ffae0a8ef541d9e3ab",
+    "results/sampling_followup/transport_proposal_8.npz": "996f0ce93034d501f449422348abd72a01de5573300016ead19fe46a14ce1b28",
+    "results/sampling_followup/triangular_transport.npz": "432406ebd5450d19748e06d97fec19559eb46d7393cfca91687477c12cdbc544"
+  },
+  "pre_followup_measured_result_files_checked": 125,
+  "changed_pre_followup_measured_results": [],
+  "checkpoint_69_files": 221,
+  "recorded_target_distance_used": false,
+  "observations_or_roof_geometry_changed_by_sampling_followup": false
+}

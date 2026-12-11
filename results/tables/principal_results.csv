@@ -1,0 +1,3 @@
+reconstruction,q05_ft,median_ft,q95_ft,joint_fair_wall_probability,installed_geometry_uncertainty_included
+No camera,278.3150473629712,313.1342098916043,343.77990553505094,0.0040003838918073594,False
+Nominal geometry + cameras,333.62465685229495,351.2856791946168,367.5826167596641,0.25237178582394,False

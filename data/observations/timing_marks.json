@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "video_sha256": "b97ba6912471482807304bfe6aafb5b65becacf49a989345f23d70f3e0ce7715",
+  "frame_index_convention": "zero-based decoded source frame",
+  "time_coordinate": "video presentation timestamp only",
+  "physical_seconds_per_video_second": null,
+  "marks": {
+    "first_pitch_release": {
+      "event": "first_pitch_release",
+      "status": "bracketed_by_user",
+      "before_frame_index": 0,
+      "after_frame_index": 1,
+      "before_pts_s": 0.029,
+      "after_pts_s": 0.045444,
+      "video_interval_width_s": 0.016443999999999997,
+      "before_candidate_exposure": 0,
+      "after_candidate_exposure": 0,
+      "same_candidate_exposure": true,
+      "interpretation": "Observed video-frame bracket. Exposure duration, replay timing, and physical time remain uncalibrated.",
+      "review_warning": "Both marks share a heuristic exposure group. Check the saved frames before using this bracket."
+    },
+    "first_bat_contact": {
+      "event": "first_bat_contact",
+      "status": "bracketed_by_user",
+      "before_frame_index": 41,
+      "after_frame_index": 42,
+      "before_pts_s": 0.725056,
+      "after_pts_s": 0.742411,
+      "video_interval_width_s": 0.01735500000000001,
+      "before_candidate_exposure": 1,
+      "after_candidate_exposure": 1,
+      "same_candidate_exposure": true,
+      "interpretation": "Observed video-frame bracket. Exposure duration, replay timing, and physical time remain uncalibrated.",
+      "review_warning": "Both marks share a heuristic exposure group. Check the saved frames before using this bracket."
+    },
+    "first_roof_contact": {
+      "event": "first_roof_contact",
+      "status": "bracketed_by_user",
+      "before_frame_index": 371,
+      "after_frame_index": 372,
+      "before_pts_s": 6.2284,
+      "after_pts_s": 6.243711,
+      "video_interval_width_s": 0.015311000000000519,
+      "before_candidate_exposure": 170,
+      "after_candidate_exposure": 171,
+      "same_candidate_exposure": false,
+      "interpretation": "Observed video-frame bracket. Exposure duration, replay timing, and physical time remain uncalibrated."
+    },
+    "replay_bat_contact": {
+      "event": "replay_bat_contact",
+      "status": "bracketed_by_user",
+      "before_frame_index": 855,
+      "after_frame_index": 856,
+      "before_pts_s": 14.300589,
+      "after_pts_s": 14.317467,
+      "video_interval_width_s": 0.01687800000000017,
+      "before_candidate_exposure": 459,
+      "after_candidate_exposure": 460,
+      "same_candidate_exposure": false,
+      "interpretation": "Observed video-frame bracket. Exposure duration, replay timing, and physical time remain uncalibrated."
+    },
+    "replay_roof_contact": {
+      "event": "replay_roof_contact",
+      "status": "bracketed_by_user",
+      "before_frame_index": 1245,
+      "after_frame_index": 1246,
+      "before_pts_s": 20.798544,
+      "after_pts_s": 20.815367,
+      "video_interval_width_s": 0.0168229999999987,
+      "before_candidate_exposure": 594,
+      "after_candidate_exposure": 595,
+      "same_candidate_exposure": false,
+      "interpretation": "Observed video-frame bracket. Exposure duration, replay timing, and physical time remain uncalibrated."
+    }
+  }
+}

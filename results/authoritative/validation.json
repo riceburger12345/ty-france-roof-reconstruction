@@ -1,0 +1,61 @@
+{
+  "run": "results/sampling_followup/runs/transport_extended_202610196.npz",
+  "physical_target_unchanged": true,
+  "full_trace_draws": 76800,
+  "numerical_stress_check_states": 2353,
+  "stress_selection": "2048 randomly selected states plus distance and impact-time extremes; validation only, not reweighting the estimate",
+  "distance_q05_q10_q50_q90_q95_ft": [
+    333.62465685229495,
+    337.2593887211147,
+    351.2856791946168,
+    364.0814796139716,
+    367.5826167596641
+  ],
+  "fair_wall_clearance_probability": 0.25237178582394,
+  "wall_diagnostics_81point": {
+    "rank_folded_split_rhat": 1.0016472773718001,
+    "bulk_ess": 23687.597444764986,
+    "tail_ess": 23243.513720520186,
+    "mean_ess": 24216.731915832625,
+    "mean_mcse": 0.0026736060344616872,
+    "mean": 0.25237178582394
+  },
+  "wall_probability_by_initial_group": [
+    0.25928360819504115,
+    0.24059838022786625,
+    0.2514684317035359,
+    0.2581367231693167
+  ],
+  "quadrature_probability_difference_81_minus_21": -3.489072754907926e-06,
+  "quadrature_max_per_trajectory_difference": 0.04152653422524066,
+  "finer_wall_dt_probability_difference_in_stress_subset": 9.238465469764475e-06,
+  "all_stress_states_valid_at_dt_0_01": true,
+  "finer_contact_valid_fraction": 1.0,
+  "max_finer_contact_time_difference_s": 0.00021532239566601774,
+  "max_finer_distance_difference_ft": 0.00011981690568063641,
+  "finer_log_target_change_q01_q50_q99": [
+    -0.005788129246451206,
+    -9.771607543029859e-05,
+    0.0031937197514596964
+  ],
+  "incoming_contact_fraction": 1.0,
+  "earlier_other_tie_fraction": 0.0,
+  "earlier_hanger_envelope_fraction": 0.0,
+  "neighbor_screen_scope": "2BL/3BL/4BL ties through H6 and conservative vertical hanger envelopes; not a complete roof mesh",
+  "first_second_pixel_vector_rms_q05_q50_q95": [
+    [
+      10.917325004236375,
+      81.1112694328656
+    ],
+    [
+      13.316493636109037,
+      122.31335780549307
+    ],
+    [
+      17.742573470539536,
+      193.41959589420497
+    ]
+  ],
+  "accepted_final_event_estimate": false,
+  "remaining_structural_limitation": "Loaded 3BL H2-H3 cable centerline and S603B profile reference are not certified by this numerical check."
+}

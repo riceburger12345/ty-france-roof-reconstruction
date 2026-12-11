@@ -1,0 +1,36 @@
+{
+  "run": "results/sampling_followup/runs/transport_extended_202610196.npz",
+  "retained_draws": 76800,
+  "finite_at_halved_contact_step": 76791,
+  "invalid_at_halved_contact_step": 9,
+  "invalid_fraction": 0.0001171875,
+  "importance_ess": 76790.7630079763,
+  "importance_ess_fraction": 0.9998797266663582,
+  "maximum_weight": 1.3996753678484522e-05,
+  "nominal_distance_q05_q50_q95": [
+    333.62426574022817,
+    351.2856791946231,
+    367.5826864387835
+  ],
+  "halved_step_reweighted_distance_q05_q50_q95": [
+    333.62385212277417,
+    351.28534944477354,
+    367.576536504764
+  ],
+  "distance_quantile_change_ft": [
+    -0.0004136174540008142,
+    -0.00032974984958400455,
+    -0.006149934019504144
+  ],
+  "nominal_wall_probability": 0.25237527489669487,
+  "halved_step_reweighted_wall_probability": 0.252400318078398,
+  "wall_probability_change": 2.5043181703154893e-05,
+  "log_target_change_q001_q50_q999": [
+    -0.01615973578973687,
+    -8.514801845649345e-05,
+    0.011272484781635275
+  ],
+  "halved_step_invalid_states_valid_at_quarter_step": 0,
+  "adequate_overlap": true,
+  "interpretation": "Numerical sensitivity check only. Tiny contact-support changes are disclosed; no states are silently deleted from the nominal posterior."
+}

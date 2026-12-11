@@ -1,0 +1,25 @@
+Copyright (c) 2026 Evan Su
+
+This repository uses licenses with different file and contribution scopes:
+
+* MIT License for original code and original software configuration.
+  Complete text: LICENSES/MIT.txt
+* Creative Commons Attribution 4.0 International (CC BY 4.0) for original
+  report prose, documentation and figures, and for original derived-data
+  contributions only to the extent Evan Su holds applicable rights.
+  Complete text: LICENSES/CC-BY-4.0.txt
+
+See LICENSE_SCOPE.md for the scope and exclusions and LICENSE_MAP.json for
+an explicit listing of every delivered file. These are file-specific grants,
+not an unrestricted choice of either license for every file.
+
+No ownership of bare facts and no license to third-party source material is
+claimed. Third-party notices and exclusions remain applicable. In particular,
+the DejaVu font notice in third_party/DejaVu_font_license.txt is retained under
+its own terms. The complete license texts are not modified by this summary.
+
+Licensing applied with the author's approval on 2026-11-15. This is not a
+publication date. Repository:
+https://github.com/riceburger12345/ty-france-roof-reconstruction
+See CITATION.cff and the dated preparation/release records. No actual release
+date is assigned in this preparation.

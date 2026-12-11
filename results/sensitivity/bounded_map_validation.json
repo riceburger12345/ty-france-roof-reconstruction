@@ -1,0 +1,74 @@
+[
+  {
+    "case": "3BL_z_p0",
+    "states": 512,
+    "finite_map_fraction": 1.0,
+    "finite_target_fraction": 1.0,
+    "defined_both_directions_fraction": 1.0,
+    "roundtrip_max_parameter_error": 1.7763568394002505e-15,
+    "forward_reverse_max_log_jacobian_sum": 8.881784197001251e-16,
+    "reversibility_pass_on_defined_maps": true,
+    "undefined_map_fraction_is_recorded_not_discarded": true,
+    "flight_map_log_jacobian_finite_difference_max_error": 6.348276347029084e-10
+  },
+  {
+    "case": "differential_z_p1",
+    "states": 512,
+    "finite_map_fraction": 1.0,
+    "finite_target_fraction": 1.0,
+    "defined_both_directions_fraction": 1.0,
+    "roundtrip_max_parameter_error": 2.842170943040401e-14,
+    "forward_reverse_max_log_jacobian_sum": 9.900934239137626e-16,
+    "reversibility_pass_on_defined_maps": true,
+    "undefined_map_fraction_is_recorded_not_discarded": true,
+    "flight_map_log_jacobian_finite_difference_max_error": 1.5316236473550404e-09
+  },
+  {
+    "case": "3BL_H2_z_m1",
+    "states": 512,
+    "finite_map_fraction": 1.0,
+    "finite_target_fraction": 1.0,
+    "defined_both_directions_fraction": 1.0,
+    "roundtrip_max_parameter_error": 2.842170943040401e-14,
+    "forward_reverse_max_log_jacobian_sum": 8.604228440844963e-16,
+    "reversibility_pass_on_defined_maps": true,
+    "undefined_map_fraction_is_recorded_not_discarded": true,
+    "flight_map_log_jacobian_finite_difference_max_error": 1.46522761632073e-09
+  },
+  {
+    "case": "3BL_transverse_p1",
+    "states": 512,
+    "finite_map_fraction": 1.0,
+    "finite_target_fraction": 1.0,
+    "defined_both_directions_fraction": 1.0,
+    "roundtrip_max_parameter_error": 2.842170943040401e-14,
+    "forward_reverse_max_log_jacobian_sum": 8.856576496490964e-16,
+    "reversibility_pass_on_defined_maps": true,
+    "undefined_map_fraction_is_recorded_not_discarded": true,
+    "flight_map_log_jacobian_finite_difference_max_error": 1.6264087819573003e-09
+  },
+  {
+    "case": "3BL_along_p1",
+    "states": 512,
+    "finite_map_fraction": 0.99609375,
+    "finite_target_fraction": 0.99609375,
+    "defined_both_directions_fraction": 0.99609375,
+    "roundtrip_max_parameter_error": 2.842170943040401e-14,
+    "forward_reverse_max_log_jacobian_sum": 1.2455314557513475e-15,
+    "reversibility_pass_on_defined_maps": true,
+    "undefined_map_fraction_is_recorded_not_discarded": true,
+    "flight_map_log_jacobian_finite_difference_max_error": 1.52932204400269e-09
+  },
+  {
+    "case": "3BL_bow_z_p0d25",
+    "states": 512,
+    "finite_map_fraction": 1.0,
+    "finite_target_fraction": 1.0,
+    "defined_both_directions_fraction": 1.0,
+    "roundtrip_max_parameter_error": 2.842170943040401e-14,
+    "forward_reverse_max_log_jacobian_sum": 7.216449660063518e-16,
+    "reversibility_pass_on_defined_maps": true,
+    "undefined_map_fraction_is_recorded_not_discarded": true,
+    "flight_map_log_jacobian_finite_difference_max_error": 1.5657307533833986e-09
+  }
+]
